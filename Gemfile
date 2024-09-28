@@ -18,7 +18,8 @@ gem "thruster", require: false
 group :development, :test do
   gem "debug"
   gem "brakeman", require: false
-  gem "rubocop-rails-omakase", require: false
+  gem "standard"
+  gem "standard-rails"
 end
 
 group :development do
