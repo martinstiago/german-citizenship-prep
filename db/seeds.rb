@@ -1,9 +1,22 @@
-# This file should ensure the existence of records required to run the application in every environment (production,
-# development, test). The code here should be idempotent so that it can be executed at any point in every environment.
-# The data can then be loaded with the bin/rails db:seed command (or created alongside the database with db:setup).
-#
-# Example:
-#
-#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
-#     MovieGenre.find_or_create_by!(name: genre_name)
-#   end
+require "csv"
+
+CSV.foreach(Rails.root.join("db/seeds/questions.csv"), headers: true) do |row|
+  question = Question.new(
+    number: row["Number"],
+    state: row["State"].presence,
+    body: row["Question"]
+  )
+
+  question.save!
+
+  [1, 2, 3, 4].each do |alternative_number|
+    alternative = Alternative.new(
+      question: question,
+      number: alternative_number,
+      body: row["Answer #{alternative_number}"],
+      correct: row["Correct answer"].to_i == alternative_number
+    )
+
+    alternative.save!
+  end
+end

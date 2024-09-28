@@ -22,6 +22,6 @@ class AlternativeTest < ActiveSupport::TestCase
   test "should validate presence of correct" do
     @alternative.correct = nil
     assert_not @alternative.valid?
-    assert_includes @alternative.errors[:correct], "can't be blank"
+    assert_includes @alternative.errors[:correct], "is not included in the list"
   end
 end
