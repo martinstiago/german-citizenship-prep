@@ -14,6 +14,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 gem "kamal", ">= 2.0.0.rc2", require: false
 gem "thruster", require: false
+gem "tailwindcss-rails"
 
 group :development, :test do
   gem "debug"

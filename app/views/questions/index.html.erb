@@ -1,0 +1,30 @@
+<h1 class="text-3xl font-bold underline">
+  Questions List
+</h1>
+
+<div>
+  <table class="min-w-full divide-y divide-gray-200">
+    <thead class="bg-gray-50">
+      <tr>
+        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
+          Number
+        </th>
+        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
+          Body
+        </th>
+      </tr>
+    </thead>
+    <tbody class="bg-white divide-y divide-gray-200">
+      <% @questions.each do |question| %>
+        <tr class="hover:bg-gray-100 cursor-pointer" onclick="window.location='<%= question_path(question) %>'">
+          <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+            <%= question.number %>
+          </td>
+          <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+            <%= question.body %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
