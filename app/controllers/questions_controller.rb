@@ -6,4 +6,11 @@ class QuestionsController < ApplicationController
   def show
     @question = Question.includes(:alternatives).find(params[:id])
   end
+
+  def check
+    @question = Question.find(params[:id])
+    @alternative = @question.alternatives.find(params[:alternative_id])
+
+    turbo_stream
+  end
 end

@@ -1,0 +1,21 @@
+<%= form_with url: check_question_path(@question), method: :post, id: "#{dom_id(@question)}_form" do |form| %>
+  <div>
+    <ul class="space-y-4">
+      <% @question.alternatives.order(:number).each do |alternative| %>
+        <% %>
+
+        <li class="p-4 rounded-lg flex <%= alternative_background(alternative, selected_alternative) %>">
+          <div class="px-4">
+            <%= form.radio_button :alternative_id, alternative.id, checked: alternative == selected_alternative %>
+          </div>
+
+          <span class="text-gray-800"><%= alternative.body %></span>
+        </li>
+      <% end %>
+    </ul>
+  </div>
+
+  <div class="mt-6">
+    <%= form.submit "Save", class: "px-4 py-2 bg-blue-500 text-white rounded-lg" %>
+  </div>
+<% end %>
