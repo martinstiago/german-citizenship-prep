@@ -1,15 +1,12 @@
 <%= form_with url: check_question_path(@question), method: :post, id: "#{dom_id(@question)}_form" do |form| %>
   <div>
     <ul class="space-y-4">
-      <% @question.alternatives.order(:number).each do |alternative| %>
-        <% %>
-
+      <% @alternatives.each do |alternative| %>
         <li class="p-4 rounded-lg flex <%= alternative_background(alternative, selected_alternative) %>">
-          <div class="px-4">
-            <%= form.radio_button :alternative_id, alternative.id, checked: alternative == selected_alternative %>
-          </div>
-
-          <span class="text-gray-800"><%= alternative.body %></span>
+          <%= form.label "alternative_id_#{alternative.id}" do %>
+            <%= form.radio_button :alternative_id, alternative.id, checked: alternative == selected_alternative, class: "cursor-pointer" %>
+            <span class="px-4 text-gray-800 cursor-pointer"><%= alternative.body %></span>
+          <% end %>
         </li>
       <% end %>
     </ul>

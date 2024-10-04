@@ -3,9 +3,9 @@ module QuestionsHelper
     return "bg-gray-100" unless selected_alternative
 
     if alternative.correct?
-      "bg-green-500"
+      "bg-green-300"
     elsif alternative == selected_alternative
-      "bg-red-500"
+      "bg-red-300"
     else
       "bg-gray-100"
     end
