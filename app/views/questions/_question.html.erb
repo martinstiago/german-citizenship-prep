@@ -3,9 +3,13 @@
     <ul class="space-y-4">
       <% @alternatives.each do |alternative| %>
         <li class="p-4 rounded-lg flex <%= alternative_background(alternative, selected_alternative) %>">
-          <%= form.label "alternative_id_#{alternative.id}" do %>
-            <%= form.radio_button :alternative_id, alternative.id, checked: alternative == selected_alternative, class: "cursor-pointer" %>
-            <span class="px-4 text-gray-800 cursor-pointer"><%= alternative.body %></span>
+          <%= form.label "alternative_id_#{alternative.id}", class: "#{'cursor-pointer' unless selected_alternative}" do %>
+            <% if selected_alternative %>
+              <i class="text-gray-800 <%= alternative_icon_class(alternative, selected_alternative) %>"></i>
+            <% else %>
+              <%= form.radio_button :alternative_id, alternative.id, class: "#{'cursor-pointer' unless selected_alternative}" %>
+            <% end %>
+            <span class="px-4 text-gray-800"><%= alternative.body %></span>
           <% end %>
         </li>
       <% end %>
