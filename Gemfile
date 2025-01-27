@@ -1,9 +1,9 @@
 source "https://rubygems.org"
 
-gem "rails", "~> 8.0.0.beta1"
+gem "rails", "~> 8.0.0"
 gem "propshaft"
-gem "sqlite3", ">= 2.1"
-gem "puma", ">= 5.0"
+gem "sqlite3"
+gem "puma"
 gem "importmap-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
@@ -12,7 +12,7 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 gem "bootsnap", require: false
-gem "kamal", ">= 2.0.0.rc2", require: false
+gem "kamal", require: false
 gem "thruster", require: false
 gem "tailwindcss-rails"
 
