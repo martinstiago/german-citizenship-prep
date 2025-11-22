@@ -1,13 +1,2 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-/*
-
-@layer components {
-  .btn-primary {
-    @apply py-2 px-4 bg-blue-200;
-  }
-}
-
-*/
+/* Tailwind CSS v4 is now configured in app/assets/tailwind/application.css */
+@import "../tailwind/application.css";

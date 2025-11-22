@@ -10,22 +10,22 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2024_09_28_153939) do
+ActiveRecord::Schema[8.1].define(version: 2025_11_22_102134) do
   create_table "alternatives", force: :cascade do |t|
-    t.integer "question_id", null: false
     t.text "body"
-    t.integer "number", null: false
     t.boolean "correct", null: false
     t.datetime "created_at", null: false
+    t.integer "number", null: false
+    t.integer "question_id", null: false
     t.datetime "updated_at", null: false
     t.index ["question_id"], name: "index_alternatives_on_question_id"
   end
 
   create_table "questions", force: :cascade do |t|
     t.text "body", null: false
-    t.string "state"
-    t.integer "number", null: false
     t.datetime "created_at", null: false
+    t.integer "number", null: false
+    t.string "state"
     t.datetime "updated_at", null: false
     t.index ["number", "state"], name: "index_questions_on_number_and_state", unique: true
   end

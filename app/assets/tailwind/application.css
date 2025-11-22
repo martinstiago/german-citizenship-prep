@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom theme configuration for Tailwind CSS v4 */
+  --font-family-sans: "Inter var", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Custom components can be added here */

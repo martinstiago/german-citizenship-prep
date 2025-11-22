@@ -1,6 +1,7 @@
 source "https://rubygems.org"
 
-gem "rails", "~> 8.0.0"
+gem "rails"
+gem "csv"
 gem "propshaft"
 gem "sqlite3"
 gem "puma"
