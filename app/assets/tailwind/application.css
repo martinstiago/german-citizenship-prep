@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-family-sans: "Inter var", ui-sans-serif, system-ui, sans-serif;
+}

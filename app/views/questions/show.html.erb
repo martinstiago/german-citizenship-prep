@@ -8,7 +8,7 @@
     <%= render "question", selected_alternative: nil %>
 
     <div class="mt-6">
-      <%= link_to "Back to Questions", questions_path, class: "inline-block px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-700" %>
+      <%= link_to "Back to Questions", questions_path, class: "inline-block px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-700", data: { turbo_frame: "_top" } %>
     </div>
   </div>
 <% end %>
