@@ -1,0 +1,20 @@
+<%# Result styling is driven by data-result + group-data/peer variants, so the classes stay static. %>
+<% result = answer_result(alternative, answer) %>
+<label class="group/alt relative flex cursor-pointer items-start gap-3 rounded-xl border border-line bg-surface p-4 transition-colors motion-safe:transition-colors hover:border-accent has-[:checked]:border-accent has-[:checked]:ring-2 has-[:checked]:ring-accent has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-accent data-[result=correct]:cursor-default data-[result=correct]:border-success data-[result=correct]:bg-success-soft data-[result=wrong]:cursor-default data-[result=wrong]:border-danger data-[result=wrong]:bg-danger-soft data-[result=dim]:cursor-default data-[result=dim]:opacity-60" data-result="<%= result %>">
+  <%= radio_button_tag :answer, alternative.number, answer == alternative.number, id: "answer_#{alternative.number}", class: "peer sr-only", disabled: result.present? %>
+
+  <span class="grid size-8 shrink-0 place-items-center rounded-full border border-line text-sm font-semibold tabular-nums peer-checked:border-accent peer-checked:text-accent group-data-[result=correct]/alt:border-success group-data-[result=correct]/alt:text-success group-data-[result=wrong]/alt:border-danger group-data-[result=wrong]/alt:text-danger" aria-hidden="true"><%= alternative.number %></span>
+
+  <span class="flex-1 space-y-3">
+    <% if alternative.image.present? %>
+      <%= image_tag alternative.image, alt: t("questions.show.answer_image_alt", number: alternative.number), loading: "lazy", class: "w-full rounded-md" %>
+    <% end %>
+    <% if alternative.body.present? %>
+      <span class="block leading-snug"><%= alternative.body %></span>
+    <% end %>
+    <span class="sr-only"><%= t("questions.show.answer", number: alternative.number) %></span>
+  </span>
+
+  <%= icon :check, css: "hidden size-6 shrink-0 text-success group-data-[result=correct]/alt:block" %>
+  <%= icon :x_mark, css: "hidden size-6 shrink-0 text-danger group-data-[result=wrong]/alt:block" %>
+</label>

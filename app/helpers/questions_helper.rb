@@ -1,23 +1,27 @@
 module QuestionsHelper
-  def alternative_background(alternative, selected_alternative)
-    return "bg-gray-100" unless selected_alternative
+  # Returns the data-result value for an alternative once an answer has been given (nil before that).
+  def answer_result(alternative, answer)
+    return if answer.nil?
+    return "correct" if alternative.correct?
+    return "wrong" if alternative.number == answer
 
-    if alternative.correct?
-      "bg-green-300"
-    elsif alternative == selected_alternative
-      "bg-red-300"
-    else
-      "bg-gray-100"
-    end
+    "dim"
   end
 
-  def alternative_icon_class(alternative, selected_alternative)
-    if alternative.correct?
-      "fa-solid fa-check"
-    elsif alternative == selected_alternative
-      "fa-solid fa-xmark"
-    else
-      "fa-regular fa-circle"
-    end
+  def feedback_result(question, answer)
+    return if answer.nil?
+
+    (answer == question.correct_alternative.number) ? "correct" : "wrong"
+  end
+
+  def feedback_text(question, answer)
+    return if answer.nil?
+    return t("questions.feedback.correct") if answer == question.correct_alternative.number
+
+    t("questions.feedback.wrong", number: question.correct_alternative.number)
+  end
+
+  def scope_label(question)
+    question.general? ? t("questions.show.general") : question.state
   end
 end
