@@ -291,6 +291,10 @@ GEM
       rack (>= 1.1)
       rubocop (>= 1.75.0, < 2.0)
       rubocop-ast (>= 1.44.0, < 2.0)
+    ruby-lsp (0.26.11)
+      language_server-protocol (~> 3.17.0)
+      prism (>= 1.2, < 2.0)
+      rbs (>= 3, < 5)
     ruby-progressbar (1.13.0)
     rubyzip (3.7.0)
     securerandom (0.4.1)
@@ -418,6 +422,7 @@ DEPENDENCIES
   propshaft
   puma
   rails (~> 8.1.0)
+  ruby-lsp
   selenium-webdriver
   solid_cable
   solid_cache

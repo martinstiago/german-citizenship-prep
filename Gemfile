@@ -22,6 +22,7 @@ group :development, :test do
   gem "brakeman", require: false
   gem "standard"
   gem "standard-rails"
+  gem "ruby-lsp", require: false
 end
 
 group :development do
