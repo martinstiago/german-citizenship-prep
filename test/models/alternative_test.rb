@@ -1,27 +1,28 @@
 require "test_helper"
+
 class AlternativeTest < ActiveSupport::TestCase
-  def setup
-    @question = Question.create!(body: "Sample question", state: "active", number: 1)
-    @alternative = Alternative.new(number: 1, correct: true, question: @question)
+  setup do
+    @alternative = alternatives(:general_one_1).dup
   end
 
-  test "should be valid with valid attributes" do
+  test "is valid with fixture attributes" do
     assert @alternative.valid?
   end
 
-  test "should belong to question" do
-    assert_respond_to @alternative, :question
+  test "requires a number between 1 and 4" do
+    @alternative.number = 5
+    assert_not @alternative.valid?
   end
 
-  test "should validate presence of number" do
-    @alternative.number = nil
-    assert_not @alternative.valid?
-    assert_includes @alternative.errors[:number], "can't be blank"
+  test "allows an image-only answer" do
+    @alternative.body = nil
+    @alternative.image = "questions/general/2-a1.png"
+    assert @alternative.valid?
   end
 
-  test "should validate presence of correct" do
-    @alternative.correct = nil
+  test "requires a body or an image" do
+    @alternative.body = nil
     assert_not @alternative.valid?
-    assert_includes @alternative.errors[:correct], "is not included in the list"
+    assert_includes @alternative.errors[:body], "or image must be present"
   end
 end

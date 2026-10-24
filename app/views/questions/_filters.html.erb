@@ -1,0 +1,16 @@
+<%# Plain GET form: works without JS. Stimulus auto-submit adds live search and turbo-frame updates. %>
+<%= form_with url: questions_path, method: :get, class: "grid gap-3 sm:grid-cols-[1fr_auto_auto]",
+      data: {controller: "auto-submit", turbo_frame: "questions", turbo_action: "advance"} do |form| %>
+  <div class="relative">
+    <%= icon :search, css: "pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2 text-ink-muted" %>
+    <%= form.search_field :q, value: @query, placeholder: t("questions.filters.search_placeholder"),
+          "aria-label": t("questions.filters.search_label"), class: "w-full rounded-xl border-line bg-surface py-2.5 pl-10 pr-3 text-base focus:border-accent focus:ring-accent",
+          data: {action: "input->auto-submit#submit"} %>
+  </div>
+
+  <%= form.select :state, options_for_select(Question::STATES, @state), {include_blank: t("questions.filters.state_blank")},
+        "aria-label": t("questions.filters.state_label"), class: "rounded-xl border-line bg-surface py-2.5 text-base focus:border-accent focus:ring-accent",
+        data: {action: "change->auto-submit#submit"} %>
+
+  <%= form.submit t("questions.filters.submit"), name: nil, class: "cursor-pointer rounded-xl bg-accent px-5 py-2.5 font-medium text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
+<% end %>

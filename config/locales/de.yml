@@ -1,0 +1,41 @@
+de:
+  app:
+    name: Einbürgerungstest-Training
+  nav:
+    catalogue: Fragenkatalog
+  theme:
+    toggle: Helles oder dunkles Design wechseln
+  footer:
+    source: "Quelle: BAMF-Fragenkatalog „Leben in Deutschland“, Stand %{stand}"
+    source_link: oet.bamf.de
+  questions:
+    index:
+      title: Fragenkatalog
+      heading: Fragenkatalog
+      general: Allgemeine Fragen
+      state: "Fragen für %{state}"
+      empty: Keine Treffer.
+    filters:
+      search_label: Frage suchen
+      search_placeholder: Stichwort oder Nummer
+      state_label: Bundesland
+      state_blank: Nur allgemeine Fragen
+      submit: Suchen
+    show:
+      title: "Frage %{number}"
+      heading: "Frage %{number}"
+      general: Allgemeine Frage
+      back: Zur Übersicht
+      previous: Zurück
+      next: Weiter
+      position: "Frage %{position} von %{total}"
+      choose: Wählen Sie eine Antwort
+      submit: Antwort prüfen
+      image_alt: "Bild zur Frage %{number}"
+      close_image: Bild schließen
+      answer: "Antwort %{number}"
+      answer_image_alt: "Bild zu Antwort %{number}"
+      keyboard_hint: "Tasten 1–4 wählen, Enter prüft, ← und → blättern"
+    feedback:
+      correct: Richtig!
+      wrong: "Leider falsch – richtig ist Antwort %{number}."

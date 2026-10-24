@@ -1,0 +1,37 @@
+require "application_system_test_case"
+
+class ThemeTest < ApplicationSystemTestCase
+  def emulate_color_scheme(value)
+    page.driver.browser.execute_cdp("Emulation.setEmulatedMedia", features: [{name: "prefers-color-scheme", value: value}])
+  end
+
+  setup {
+    begin
+      evaluate_script("localStorage.clear()")
+    rescue
+      nil
+    end
+  }
+
+  test "follows a dark system setting by default" do
+    emulate_color_scheme("dark")
+    visit questions_path
+    assert_selector "html.dark"
+  end
+
+  test "follows a light system setting by default" do
+    emulate_color_scheme("light")
+    visit questions_path
+    assert_no_selector "html.dark"
+  end
+
+  test "the toggle overrides the system setting and is remembered" do
+    emulate_color_scheme("dark")
+    visit questions_path
+    find("button[data-action='theme#toggle']").click
+    assert_no_selector "html.dark"
+
+    visit questions_path
+    assert_no_selector "html.dark"
+  end
+end

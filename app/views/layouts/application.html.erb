@@ -1,31 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
   <head>
-    <title><%= content_for(:title) || "German Citizenship Prep" %></title>
+    <script>
+      // Apply the theme before first paint: the visitor's saved choice, otherwise their system setting.
+      const saved = localStorage.getItem("theme")
+      const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches
+      if (dark) document.documentElement.classList.add("dark")
+    </script>
+    <title><%= content_for(:title) ? "#{yield(:title)} · #{t("app.name")}" : t("app.name") %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Üben Sie den Einbürgerungstest mit dem offiziellen BAMF-Fragenkatalog.">
+    <meta name="theme-color" content="#f5f5f4">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
     <%= yield :head %>
 
-    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
-    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
-
     <link rel="icon" href="/icon.png" type="image/png">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
 
-    <%# Includes all stylesheet files in app/views/stylesheets %>
     <%= stylesheet_link_tag "tailwind", "data-turbo-track": "reload" %>
-    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
 
-  <body>
-    <main class="container mx-auto mt-28 px-5 flex">
+  <body class="flex min-h-dvh flex-col bg-page font-sans text-ink antialiased">
+    <header class="sticky top-0 z-10 border-b border-line bg-surface/90 backdrop-blur">
+      <nav class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3" aria-label="Hauptnavigation">
+        <%= link_to t("app.name"), root_path, class: "font-semibold tracking-tight text-ink hover:text-accent" %>
+        <div class="flex items-center gap-4">
+          <%= link_to t("nav.catalogue"), questions_path, class: "text-sm font-medium text-ink-muted hover:text-accent" %>
+          <button type="button" data-controller="theme" data-action="theme#toggle" aria-label="<%= t("theme.toggle") %>" title="<%= t("theme.toggle") %>"
+                  class="grid size-9 place-items-center rounded-full border border-line text-ink-muted hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-accent">
+            <span class="dark:hidden"><%= icon :moon, css: "size-5" %></span>
+            <span class="hidden dark:block"><%= icon :sun, css: "size-5" %></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
       <%= yield %>
     </main>
+
+    <footer class="border-t border-line bg-surface">
+      <p class="mx-auto max-w-5xl px-4 py-4 text-sm text-ink-muted">
+        <%= t("footer.source", stand: CATALOG_META["stand"]) %> ·
+        <%= link_to t("footer.source_link"), CATALOG_META["source_url"], class: "underline underline-offset-2 hover:text-accent", rel: "noopener" %>
+      </p>
+    </footer>
   </body>
 </html>

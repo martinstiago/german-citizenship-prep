@@ -1,0 +1,71 @@
+general_one_1:
+  question: general_one
+  number: 1
+  body: Bonn
+  correct: false
+
+general_one_2:
+  question: general_one
+  number: 2
+  body: Berlin
+  correct: true
+
+general_one_3:
+  question: general_one
+  number: 3
+  body: München
+  correct: false
+
+general_one_4:
+  question: general_one
+  number: 4
+  body: Hamburg
+  correct: false
+
+general_two_1:
+  question: general_two
+  number: 1
+  body: Waffenbesitz
+  correct: false
+
+general_two_2:
+  question: general_two
+  number: 2
+  body: Faustrecht
+  correct: false
+
+general_two_3:
+  question: general_two
+  number: 3
+  body: Meinungsfreiheit
+  correct: true
+
+general_two_4:
+  question: general_two
+  number: 4
+  body: Selbstjustiz
+  correct: false
+
+berlin_one_1:
+  question: berlin_one
+  number: 1
+  body: 1990
+  correct: false
+
+berlin_one_2:
+  question: berlin_one
+  number: 2
+  body: 1949
+  correct: false
+
+berlin_one_3:
+  question: berlin_one
+  number: 3
+  body: 1871
+  correct: false
+
+berlin_one_4:
+  question: berlin_one
+  number: 4
+  body: 1871 oder 1990
+  correct: true

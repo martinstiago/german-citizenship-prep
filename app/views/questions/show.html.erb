@@ -1,14 +1,78 @@
-<%= turbo_frame_tag "question_frame" do %>
-  <div class="max-w-4xl mx-auto p-6 bg-white rounded-lg shadow-lg">
-    <div class="mb-6">
-      <h1 class="text-2xl font-bold text-gray-800 mb-4">Question <%= @question.number %></h1>
-      <p class="text-gray-700 text-lg"><%= @question.body %></p>
+<% content_for :title, t("questions.show.title", number: @question.number) %>
+
+<%= turbo_frame_tag "question" do %>
+  <article data-controller="keyboard" data-keyboard-answered-value="<%= @answer.present? %>" data-action="keydown@window->keyboard#handle" class="space-y-6">
+    <div class="space-y-3">
+      <div class="flex items-center justify-between gap-4 text-sm text-ink-muted">
+        <%= link_to questions_path(state: @question.state), class: "inline-flex items-center gap-1 hover:text-accent" do %>
+          <%= icon :chevron_left, css: "size-4" %>
+          <%= t("questions.show.back") %>
+        <% end %>
+        <span class="tabular-nums"><%= t("questions.show.position", position: @position, total: @total) %></span>
+      </div>
+      <div class="h-1.5 overflow-hidden rounded-full bg-line" role="progressbar" aria-valuemin="1" aria-valuemax="<%= @total %>" aria-valuenow="<%= @position %>">
+        <div class="h-full rounded-full bg-accent motion-safe:transition-[width]" style="width: <%= (@position * 100.0 / @total).round(1) %>%"></div>
+      </div>
     </div>
 
-    <%= render "question", selected_alternative: nil %>
+    <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8">
+      <p class="text-sm font-medium uppercase tracking-wide text-accent"><%= scope_label(@question) %></p>
+      <h1 class="mt-1 text-2xl font-bold tracking-tight"><%= t("questions.show.heading", number: @question.number) %></h1>
+      <p class="mt-4 text-lg leading-relaxed"><%= @question.body %></p>
 
-    <div class="mt-6">
-      <%= link_to "Back to Questions", questions_path, class: "inline-block px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-700", data: { turbo_frame: "_top" } %>
-    </div>
-  </div>
+      <% if @question.image.present? %>
+        <div data-controller="lightbox" class="mt-6">
+          <%= link_to asset_path(@question.image), data: {action: "lightbox#open"}, class: "mx-auto block w-fit cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" do %>
+            <%= image_tag @question.image, alt: t("questions.show.image_alt", number: @question.number), loading: "lazy", class: "max-h-80 w-auto rounded-lg" %>
+          <% end %>
+
+          <dialog data-lightbox-target="dialog" data-action="click->lightbox#backdrop" aria-label="<%= t("questions.show.image_alt", number: @question.number) %>"
+                  class="m-auto max-h-none max-w-[95vw] bg-transparent p-0 backdrop:bg-black/80">
+            <div class="relative">
+              <%= image_tag @question.image, alt: t("questions.show.image_alt", number: @question.number), class: "h-[92vh] w-[95vw] object-contain rounded-lg bg-surface" %>
+              <button type="button" data-action="lightbox#close" aria-label="<%= t("questions.show.close_image") %>"
+                      class="absolute right-2 top-2 grid size-10 place-items-center rounded-full bg-surface/90 text-ink shadow focus-visible:outline-2 focus-visible:outline-accent">
+                <%= icon :x_mark, css: "size-6" %>
+              </button>
+            </div>
+          </dialog>
+        </div>
+      <% end %>
+
+      <%= form_with url: question_path(@question), method: :get, class: "mt-8 space-y-6",
+            data: {turbo_frame: "question", turbo_action: "advance"}, id: "answer_form" do |form| %>
+        <fieldset class="space-y-3">
+          <legend class="mb-3 text-base font-semibold"><%= t("questions.show.choose") %></legend>
+          <div class="grid gap-3 sm:grid-cols-2">
+            <% @question.alternatives.each do |alternative| %>
+              <%= render "questions/alternative", alternative: alternative, answer: @answer %>
+            <% end %>
+          </div>
+        </fieldset>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <%= form.submit t("questions.show.submit"), name: nil, class: "cursor-pointer rounded-xl bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
+          <p class="hidden text-sm text-ink-muted sm:block"><%= t("questions.show.keyboard_hint") %></p>
+        </div>
+      <% end %>
+
+      <p role="status" aria-live="polite" class="mt-6 min-h-6 text-lg font-semibold empty:hidden <%= "text-success" if feedback_result(@question, @answer) == "correct" %> <%= "text-danger" if feedback_result(@question, @answer) == "wrong" %>"><%= feedback_text(@question, @answer) %></p>
+    </section>
+
+    <nav class="grid grid-cols-2 gap-3" aria-label="Fragen blättern">
+      <% if @previous %>
+        <%= link_to question_path(@previous), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+          <%= icon :chevron_left, css: "size-5" %> <%= t("questions.show.previous") %>
+        <% end %>
+      <% else %>
+        <span></span>
+      <% end %>
+
+      <% if @next %>
+        <%= link_to question_path(@next), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+          <%= t("questions.show.next") %> <%= icon :chevron_right, css: "size-5" %>
+        <% end %>
+      <% end %>
+    </nav>
+  </article>
 <% end %>

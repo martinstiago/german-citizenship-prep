@@ -1,5 +1,37 @@
 @import "tailwindcss";
 
 @plugin "@tailwindcss/forms";
-@plugin "@tailwindcss/typography";
 
+/* Class-based dark mode: the theme toggle adds .dark to <html>. Light is the default. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-page: #f5f5f4;
+  --color-surface: #ffffff;
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534e;
+  --color-line: #d6d3d1;
+  --color-accent: #b91c1c;
+  --color-accent-ink: #ffffff;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  --radius-card: 1rem;
+}
+
+/* Semantic colours. Dark values use Tailwind's default gray scale, softer than near-black. */
+.dark {
+  color-scheme: dark;
+  --color-page: var(--color-gray-900);
+  --color-surface: var(--color-gray-800);
+  --color-ink: var(--color-gray-100);
+  --color-ink-muted: var(--color-gray-400);
+  --color-line: var(--color-gray-700);
+  --color-accent: var(--color-red-400);
+  --color-accent-ink: var(--color-gray-900);
+  --color-success: var(--color-green-400);
+  --color-success-soft: color-mix(in oklab, var(--color-green-500) 25%, var(--color-gray-800));
+  --color-danger: var(--color-red-400);
+  --color-danger-soft: color-mix(in oklab, var(--color-red-500) 25%, var(--color-gray-800));
+}

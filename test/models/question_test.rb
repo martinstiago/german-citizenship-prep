@@ -1,34 +1,62 @@
 require "test_helper"
 
 class QuestionTest < ActiveSupport::TestCase
-  def setup
-    @question = Question.new(body: "Sample question", number: 1)
+  test "general scope excludes state questions" do
+    assert_equal %w[1 2], Question.general.order(:number).pluck(:number).map(&:to_s)
   end
 
-  test "should be valid with valid attributes" do
-    assert @question.valid?
+  test "for_state scope returns only that state" do
+    assert_equal ["Berlin"], Question.for_state("Berlin").pluck(:state).uniq
   end
 
-  test "should have many alternatives" do
-    assert_respond_to @question, :alternatives
+  test "catalogue_order puts general questions first, then by state and number" do
+    numbers = Question.catalogue_order.map { |q| [q.state, q.number] }
+    assert_equal [[nil, 1], [nil, 2], ["Berlin", 1]], numbers
   end
 
-  test "should validate presence of body" do
-    @question.body = nil
-    assert_not @question.valid?
-    assert_includes @question.errors[:body], "can't be blank"
+  test "matching searches the body and matches numbers exactly" do
+    assert_equal [questions(:general_two)], Question.general.matching("grundrechte").to_a
+    assert_equal [questions(:general_one)], Question.general.matching("1").to_a
   end
 
-  test "should validate presence of number" do
-    @question.number = nil
-    assert_not @question.valid?
-    assert_includes @question.errors[:number], "can't be blank"
+  test "matching escapes LIKE wildcards" do
+    assert_empty Question.matching("%")
   end
 
-  test "should validate uniqueness of number scoped to state" do
-    duplicate_question = @question.dup
-    @question.save
-    assert_not duplicate_question.valid?
-    assert_includes duplicate_question.errors[:number], "has already been taken"
+  test "correct_alternative returns the single correct answer" do
+    assert_equal 2, questions(:general_one).correct_alternative.number
+  end
+
+  test "neighbours_in returns previous and next within the scope" do
+    previous, following = questions(:general_two).neighbours_in(Question.general)
+    assert_equal questions(:general_one), previous
+    assert_nil following
+  end
+
+  test "neighbours_in returns nil at the boundaries" do
+    assert_equal [nil, questions(:general_two)], questions(:general_one).neighbours_in(Question.general)
+  end
+
+  test "position_in is one-based within the scope" do
+    assert_equal 2, questions(:general_two).position_in(Question.general)
+  end
+
+  test "requires a body" do
+    question = Question.new(number: 9, body: nil)
+    assert_not question.valid?
+  end
+
+  test "number is unique per state" do
+    duplicate = Question.new(number: 1, state: nil, body: "x")
+    assert_not duplicate.valid?
+    assert_empty Question.new(number: 1, state: "Bayern", body: "x").tap(&:valid?).errors[:number]
+  end
+
+  test "requires exactly one correct alternative" do
+    question = Question.new(number: 9, body: "Frage")
+    question.alternatives.build(number: 1, body: "a", correct: true)
+    question.alternatives.build(number: 2, body: "b", correct: true)
+    assert_not question.valid?
+    assert_includes question.errors[:alternatives], "must include exactly one correct answer"
   end
 end

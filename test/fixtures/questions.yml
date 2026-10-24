@@ -1,0 +1,13 @@
+general_one:
+  number: 1
+  body: Was ist die Hauptstadt der Bundesrepublik Deutschland?
+
+general_two:
+  number: 2
+  body: Welches Recht gehört zu den Grundrechten?
+  image: questions/general/21.png
+
+berlin_one:
+  number: 1
+  state: Berlin
+  body: Seit wann ist Berlin die Hauptstadt Deutschlands?

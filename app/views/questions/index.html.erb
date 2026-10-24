@@ -1,30 +1,23 @@
-<h1 class="text-3xl font-bold underline">
-  Questions List
-</h1>
+<% content_for :title, t("questions.index.title") %>
 
-<div>
-  <table class="min-w-full divide-y divide-gray-200">
-    <thead class="bg-gray-50">
-      <tr>
-        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-          Number
-        </th>
-        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-          Body
-        </th>
-      </tr>
-    </thead>
-    <tbody class="bg-white divide-y divide-gray-200">
-      <% @questions.each do |question| %>
-        <tr class="hover:bg-gray-100 cursor-pointer" onclick="window.location='<%= question_path(question) %>'">
-          <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-            <%= question.number %>
-          </td>
-          <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-            <%= question.body %>
-          </td>
-        </tr>
-      <% end %>
-    </tbody>
-  </table>
-</div>
+<h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("questions.index.heading") %></h1>
+
+<%= render "questions/filters" %>
+
+<%= turbo_frame_tag "questions", class: "mt-6 block space-y-8" do %>
+  <section aria-labelledby="general-heading" class="space-y-3">
+    <h2 id="general-heading" class="text-lg font-semibold"><%= t("questions.index.general") %> <span class="font-normal text-ink-muted tabular-nums">(<%= @general.size %>)</span></h2>
+    <%= render partial: "questions/row", collection: @general, as: :question %>
+  </section>
+
+  <% if @state %>
+    <section aria-labelledby="state-heading" class="space-y-3">
+      <h2 id="state-heading" class="text-lg font-semibold"><%= t("questions.index.state", state: @state) %> <span class="font-normal text-ink-muted tabular-nums">(<%= @state_questions.size %>)</span></h2>
+      <%= render partial: "questions/row", collection: @state_questions, as: :question %>
+    </section>
+  <% end %>
+
+  <% if @general.empty? && @state_questions.empty? %>
+    <p class="text-ink-muted"><%= t("questions.index.empty") %></p>
+  <% end %>
+<% end %>
