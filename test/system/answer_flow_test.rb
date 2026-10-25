@@ -7,7 +7,8 @@ class AnswerFlowTest < ApplicationSystemTestCase
     find("label", text: "München").click
     click_on "Antwort prüfen"
 
-    assert_text "Leider falsch – richtig ist Antwort 2."
+    assert_selector "label[data-result=correct]", text: "Berlin"
+    assert_button "Antwort prüfen", disabled: true
     click_on "Weiter"
 
     assert_selector "h1", text: "Frage 2"

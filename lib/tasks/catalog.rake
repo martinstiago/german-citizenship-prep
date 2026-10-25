@@ -1,7 +1,22 @@
 require "csv"
 
+def import_topics
+  topics = YAML.load_file(Rails.root.join("db/seeds/topics.yml"))
+  topics.each do |attributes|
+    Topic.find_or_initialize_by(slug: attributes.fetch("slug")).update!(attributes.slice("name", "area", "position"))
+  end
+  Topic.where.not(slug: topics.pluck("slug")).destroy_all
+
+  # Assignments are rebuilt from the CSV on every run, so the join table always mirrors it.
+  QuestionTopic.delete_all
+  CSV.read(Rails.root.join("db/seeds/question_topics.csv"), headers: true).each do |row|
+    question = Question.find_by!(state: row["State"].presence, number: Integer(row["Number"]))
+    QuestionTopic.create!(question: question, topic: Topic.find_by!(slug: row["Topic"]))
+  end
+end
+
 namespace :catalog do
-  desc "Idempotently import db/seeds/questions.csv (keyed by state + number)"
+  desc "Idempotently import db/seeds/questions.csv, topics.yml and question_topics.csv"
   task import: :environment do
     rows = CSV.read(Rails.root.join("db/seeds/questions.csv"), headers: true)
 
@@ -30,6 +45,7 @@ namespace :catalog do
         question.destroy! unless seen_keys.include?([question.state, question.number])
       end
 
+      import_topics
       puts "Imported #{rows.size} questions (#{Question.general.count} general, #{Question.where.not(state: nil).count} state)"
     end
   end

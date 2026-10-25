@@ -1,0 +1,29 @@
+<% if @pages > 1 %>
+  <nav aria-label="<%= t("questions.pagination.label") %>" class="flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+    <ul class="flex flex-wrap items-center gap-1">
+      <li>
+        <% if @page > 1 %>
+          <%= link_to t("questions.pagination.previous"), page_path(@page - 1), rel: "prev", class: "rounded-lg px-3 py-1.5 text-sm font-medium text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+        <% else %>
+          <span class="px-3 py-1.5 text-sm text-ink-muted" aria-disabled="true"><%= t("questions.pagination.previous") %></span>
+        <% end %>
+      </li>
+      <% page_numbers(@page, @pages).each do |number| %>
+        <% if number.nil? %>
+          <li><span class="px-2 text-ink-muted" aria-hidden="true">…</span></li>
+        <% elsif number == @page %>
+          <li><span class="<%= page_button_class(true) %>" aria-current="page"><%= number %></span></li>
+        <% else %>
+          <li><%= link_to number, page_path(number), class: page_button_class(false), "aria-label": t("questions.pagination.page", page: number) %></li>
+        <% end %>
+      <% end %>
+      <li>
+        <% if @page < @pages %>
+          <%= link_to t("questions.pagination.next"), page_path(@page + 1), rel: "next", class: "rounded-lg px-3 py-1.5 text-sm font-medium text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+        <% else %>
+          <span class="px-3 py-1.5 text-sm text-ink-muted" aria-disabled="true"><%= t("questions.pagination.next") %></span>
+        <% end %>
+      </li>
+    </ul>
+  </nav>
+<% end %>

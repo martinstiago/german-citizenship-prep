@@ -3,23 +3,54 @@ de:
     name: Einbürgerungstest-Training
   nav:
     catalogue: Fragenkatalog
+    mock_test: Probetest
   theme:
     toggle: Helles oder dunkles Design wechseln
   footer:
     source: "Quelle: BAMF-Fragenkatalog „Leben in Deutschland“, Stand %{stand}"
     source_link: oet.bamf.de
   questions:
+    home:
+      title: Start
+      heading: Fragen üben
+      intro: "Der offizielle Fragenkatalog des BAMF: 300 allgemeine Fragen und 10 für jedes Bundesland. Wählen Sie ein Thema oder Ihr Bundesland, um loszulegen."
+      topics_heading: Nach Thema
+      topics_hint: Jede allgemeine Frage gehört zu einem Thema.
+      all_questions: Alle Fragen
+      all_questions_hint:
+        one: "%{count} Frage in einer Liste"
+        other: "%{count} Fragen in einer Liste"
+      topic_count:
+        one: "%{count} Frage"
+        other: "%{count} Fragen"
+      state_heading: Nach Bundesland
+      state_hint: "Jedes Bundesland hat 10 eigene Fragen. Sie erscheinen nur, wenn Sie ein Bundesland wählen."
+      mock_heading: Probetest
+      mock_hint: "%{total} Fragen unter Prüfungsbedingungen. Das Ergebnis gibt es erst am Ende."
+      mock_submit: Probetest starten
     index:
       title: Fragenkatalog
       heading: Fragenkatalog
-      general: Allgemeine Fragen
-      state: "Fragen für %{state}"
+      mock_test: Probetest starten
       empty: Keine Treffer.
+      showing: "Zeige %{from}–%{to} von %{total} Fragen"
+      active_filters: Aktive Filter
+      query_chip: "Suche: %{query}"
+      remove_filter: entfernen
+      reset: Alle Filter zurücksetzen
+    pagination:
+      label: Seiten
+      previous: Zurück
+      next: Weiter
+      page: "Seite %{page}"
+    topics:
+      label: Themen
+      all: Alle Themen
+      summary: Themen
+      state_group: Bundesland
     filters:
       search_label: Frage suchen
-      search_placeholder: Stichwort oder Nummer
-      state_label: Bundesland
-      state_blank: Nur allgemeine Fragen
+      search_placeholder: Stichwort, Antwort oder Nummer
       submit: Suchen
     show:
       title: "Frage %{number}"
@@ -29,13 +60,46 @@ de:
       previous: Zurück
       next: Weiter
       position: "Frage %{position} von %{total}"
+      topics: Themen dieser Frage
       choose: Wählen Sie eine Antwort
       submit: Antwort prüfen
       image_alt: "Bild zur Frage %{number}"
       close_image: Bild schließen
       answer: "Antwort %{number}"
       answer_image_alt: "Bild zu Antwort %{number}"
-      keyboard_hint: "Tasten 1–4 wählen, Enter prüft, ← und → blättern"
     feedback:
       correct: Richtig!
-      wrong: "Leider falsch – richtig ist Antwort %{number}."
+  mock_test:
+    new:
+      title: Probetest
+      heading: Probetest
+      intro: "Der Probetest besteht aus %{total} Fragen: %{general} allgemeinen Fragen und %{state} Fragen zu Ihrem Bundesland. Sie erhalten erst am Ende das Ergebnis."
+      state_label: Bundesland
+      state_prompt: Bundesland wählen
+      submit: Probetest starten
+    show:
+      title: "Probetest, Frage %{position}"
+      position: "Frage %{position} von %{total}"
+      answered:
+        one: "%{count} beantwortet"
+        other: "%{count} beantwortet"
+      previous: Zurück
+      save_next: Speichern und weiter
+      finish: Speichern und auswerten
+      overview: Auswertung anzeigen
+    result:
+      title: Probetest-Ergebnis
+      heading: Ergebnis
+      score: "%{score} von %{total} richtig"
+      pass_mark: "Bestanden ab %{pass_mark} von %{total} richtigen Antworten"
+      missed:
+        one: "%{count} Frage falsch oder unbeantwortet"
+        other: "%{count} Fragen falsch oder unbeantwortet"
+      perfect: Alle Fragen richtig beantwortet.
+      position: "Frage %{position} · %{section}"
+      your_answer: Ihre Antwort
+      no_answer: keine Antwort
+      correct_answer: Richtige Antwort
+      image_answer: "Bild %{number}"
+      continue: Zur ersten Frage
+      restart: Neuer Probetest

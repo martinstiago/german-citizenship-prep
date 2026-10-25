@@ -1,0 +1,11 @@
+general_one_wahlen:
+  question: general_one
+  topic: wahlen
+
+general_two_grundrechte:
+  question: general_two
+  topic: grundrechte
+
+berlin_one_landeskunde:
+  question: berlin_one
+  topic: landeskunde

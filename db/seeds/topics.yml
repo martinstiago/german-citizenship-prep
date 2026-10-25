@@ -1,0 +1,51 @@
+# Subject tags for the question catalogue. BAMF publishes no per-question topics, so the
+# assignments in question_topics.csv are our own grouping. Areas follow BAMF's three
+# headings for the general questions; state questions all belong to "Landeskunde".
+- slug: grundrechte
+  name: Grundgesetz und Grundrechte
+  area: Leben in der Demokratie
+  position: 1
+- slug: wahlen
+  name: Wahlen und Parteien
+  area: Leben in der Demokratie
+  position: 2
+- slug: staat
+  name: Staatsaufbau und Verfassungsorgane
+  area: Leben in der Demokratie
+  position: 3
+- slug: recht
+  name: Rechtsstaat und Gerichte
+  area: Leben in der Demokratie
+  position: 4
+- slug: europa
+  name: Europa und Internationales
+  area: Leben in der Demokratie
+  position: 5
+- slug: nationalsozialismus
+  name: Nationalsozialismus und Weltkrieg
+  area: Geschichte und Verantwortung
+  position: 6
+- slug: nachkriegszeit
+  name: Nachkriegszeit, DDR und Wiedervereinigung
+  area: Geschichte und Verantwortung
+  position: 7
+- slug: judentum
+  name: Jüdisches Leben und Verantwortung für Israel
+  area: Geschichte und Verantwortung
+  position: 8
+- slug: wirtschaft
+  name: Arbeit, Wirtschaft und Sozialstaat
+  area: Mensch und Gesellschaft
+  position: 9
+- slug: gesellschaft
+  name: Familie, Alltag und Zusammenleben
+  area: Mensch und Gesellschaft
+  position: 10
+- slug: religion
+  name: Religion, Feste und Kultur
+  area: Mensch und Gesellschaft
+  position: 11
+- slug: landeskunde
+  name: Bundesland-Fragen
+  area: Bundesland
+  position: 12

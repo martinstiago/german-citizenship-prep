@@ -1,23 +1,45 @@
 <% content_for :title, t("questions.index.title") %>
 
-<h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("questions.index.heading") %></h1>
+<div class="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:items-start lg:gap-10">
+  <aside class="sticky top-24 hidden max-h-[calc(100dvh-7rem)] overflow-y-auto pb-6 lg:block" aria-label="<%= t("questions.topics.label") %>">
+    <%= render "questions/topic_nav" %>
+  </aside>
 
-<%= render "questions/filters" %>
+  <div class="min-w-0 space-y-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("questions.index.heading") %></h1>
+      <%= link_to t("questions.index.mock_test"), new_mock_test_path, class: "rounded-xl border border-line bg-surface px-4 py-2 text-sm font-medium hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+    </div>
 
-<%= turbo_frame_tag "questions", class: "mt-6 block space-y-8" do %>
-  <section aria-labelledby="general-heading" class="space-y-3">
-    <h2 id="general-heading" class="text-lg font-semibold"><%= t("questions.index.general") %> <span class="font-normal text-ink-muted tabular-nums">(<%= @general.size %>)</span></h2>
-    <%= render partial: "questions/row", collection: @general, as: :question %>
-  </section>
+    <details class="group rounded-card border border-line bg-surface p-4 lg:hidden" <%= "open" if @topic || @state %>>
+      <summary class="flex cursor-pointer list-none items-center justify-between font-medium">
+        <span><%= t("questions.topics.summary") %></span>
+        <%= icon :chevron_right, css: "size-5 text-ink-muted transition-transform group-open:rotate-90" %>
+      </summary>
+      <div class="mt-4">
+        <%= render "questions/topic_nav" %>
+      </div>
+    </details>
 
-  <% if @state %>
-    <section aria-labelledby="state-heading" class="space-y-3">
-      <h2 id="state-heading" class="text-lg font-semibold"><%= t("questions.index.state", state: @state) %> <span class="font-normal text-ink-muted tabular-nums">(<%= @state_questions.size %>)</span></h2>
-      <%= render partial: "questions/row", collection: @state_questions, as: :question %>
-    </section>
-  <% end %>
+    <%= render "questions/filters" %>
+    <%= turbo_frame_tag "catalogue", class: "block space-y-6" do %>
+      <%= render "questions/active_filters" %>
 
-  <% if @general.empty? && @state_questions.empty? %>
-    <p class="text-ink-muted"><%= t("questions.index.empty") %></p>
-  <% end %>
-<% end %>
+      <p class="text-sm text-ink-muted tabular-nums" aria-live="polite">
+        <% if @total.zero? %>
+          <%= t("questions.index.empty") %>
+        <% else %>
+          <%= t("questions.index.showing", from: @from, to: @to, total: @total) %>
+        <% end %>
+      </p>
+
+      <ol class="space-y-3">
+        <% @questions.each do |question| %>
+          <li><%= render "questions/row", question: question %></li>
+        <% end %>
+      </ol>
+
+      <%= render "questions/pagination" %>
+    <% end %>
+  </div>
+</div>

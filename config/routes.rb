@@ -5,5 +5,9 @@ Rails.application.routes.draw do
 
   resources :questions, only: [:index, :show]
 
-  root "questions#index"
+  # A practice test lives in the session; answering it is the only write in the app.
+  resource :mock_test, only: [:new, :create, :show, :update]
+  get "mock_test/result", to: "mock_tests#result", as: :mock_test_result
+
+  root "questions#home"
 end

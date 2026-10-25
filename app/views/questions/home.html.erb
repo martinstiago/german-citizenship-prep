@@ -1,0 +1,61 @@
+<% content_for :title, t("questions.home.title") %>
+
+<div class="space-y-12">
+  <header class="space-y-3">
+    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("questions.home.heading") %></h1>
+    <p class="max-w-2xl leading-relaxed text-ink-muted"><%= t("questions.home.intro") %></p>
+  </header>
+
+  <section aria-labelledby="topics-heading" class="space-y-6">
+    <div class="space-y-1">
+      <h2 id="topics-heading" class="text-lg font-semibold"><%= t("questions.home.topics_heading") %></h2>
+      <p class="text-sm text-ink-muted"><%= t("questions.home.topics_hint") %></p>
+    </div>
+
+    <%= link_to questions_path, class: tile_class do %>
+      <span class="font-semibold group-hover:text-accent"><%= t("questions.home.all_questions") %></span>
+      <span class="text-sm text-ink-muted tabular-nums"><%= t("questions.home.all_questions_hint", count: Question.general.count) %></span>
+    <% end %>
+
+    <% @topics.group_by(&:area).each do |area, topics| %>
+      <div class="space-y-3">
+        <h3 class="text-xs font-semibold uppercase tracking-wide text-ink-muted"><%= area %></h3>
+        <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <% topics.each do |topic| %>
+            <li>
+              <%= link_to questions_path(tag: topic.slug), class: tile_class do %>
+                <span class="font-semibold group-hover:text-accent"><%= topic.name %></span>
+                <span class="text-sm text-ink-muted tabular-nums"><%= t("questions.home.topic_count", count: @topic_counts.fetch(topic.id, 0)) %></span>
+              <% end %>
+            </li>
+          <% end %>
+        </ul>
+      </div>
+    <% end %>
+  </section>
+
+  <section aria-labelledby="state-heading" class="space-y-6">
+    <div class="space-y-1">
+      <h2 id="state-heading" class="text-lg font-semibold"><%= t("questions.home.state_heading") %></h2>
+      <p class="text-sm text-ink-muted"><%= t("questions.home.state_hint") %></p>
+    </div>
+    <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <% Question::STATES.each do |state| %>
+        <li>
+          <%= link_to questions_path(tag: state.parameterize), class: tile_class do %>
+            <span class="font-semibold group-hover:text-accent"><%= state %></span>
+            <span class="text-sm text-ink-muted tabular-nums"><%= t("questions.home.topic_count", count: @state_counts.fetch(state, 0)) %></span>
+          <% end %>
+        </li>
+      <% end %>
+    </ul>
+  </section>
+
+  <section aria-labelledby="mock-heading" class="flex flex-col gap-4 rounded-card border border-line bg-surface p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+    <div class="space-y-1">
+      <h2 id="mock-heading" class="text-lg font-semibold"><%= t("questions.home.mock_heading") %></h2>
+      <p class="text-sm text-ink-muted"><%= t("questions.home.mock_hint", total: MockTest::TOTAL) %></p>
+    </div>
+    <%= link_to t("questions.home.mock_submit"), new_mock_test_path, class: "rounded-xl bg-accent px-5 py-2.5 text-center font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
+  </section>
+</div>

@@ -1,0 +1,26 @@
+<% if @topic || @state || @query.present? %>
+  <div class="flex flex-wrap items-center gap-2" aria-label="<%= t("questions.index.active_filters") %>">
+    <% if @query.present? %>
+      <%= link_to catalogue_path(q: nil), class: filter_chip_class do %>
+        <%= t("questions.index.query_chip", query: @query) %>
+        <%= icon :x_mark, css: "size-4 text-ink-muted" %>
+        <span class="sr-only"><%= t("questions.index.remove_filter") %></span>
+      <% end %>
+    <% end %>
+    <% if @topic %>
+      <%= link_to catalogue_path(tag: nil), class: filter_chip_class do %>
+        <%= @topic.name %>
+        <%= icon :x_mark, css: "size-4 text-ink-muted" %>
+        <span class="sr-only"><%= t("questions.index.remove_filter") %></span>
+      <% end %>
+    <% end %>
+    <% if @state %>
+      <%= link_to catalogue_path(tag: nil), class: filter_chip_class do %>
+        <%= @state %>
+        <%= icon :x_mark, css: "size-4 text-ink-muted" %>
+        <span class="sr-only"><%= t("questions.index.remove_filter") %></span>
+      <% end %>
+    <% end %>
+    <%= link_to t("questions.index.reset"), questions_path, class: "text-sm text-ink-muted underline underline-offset-2 hover:text-accent" %>
+  </div>
+<% end %>

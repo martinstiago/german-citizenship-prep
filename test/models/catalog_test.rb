@@ -4,10 +4,14 @@ require "csv"
 # Guards the mirrored BAMF catalogue (db/seeds/questions.csv) against regressions and data corruption.
 class CatalogTest < ActiveSupport::TestCase
   CSV_PATH = Rails.root.join("db/seeds/questions.csv")
+  TOPICS_CSV_PATH = Rails.root.join("db/seeds/question_topics.csv")
+  TOPICS_PATH = Rails.root.join("db/seeds/topics.yml")
   STATES = Question::STATES
   # Lost line breaks show up as a lowercase letter directly followed by an uppercase one, e.g. "BundesrepubliknDeutschland".
   LINE_BREAK_ARTEFACT = /[a-zäöüß]n[A-ZÄÖÜ]/
   ROWS = CSV.read(CSV_PATH, headers: true).map(&:to_h).freeze
+  TOPIC_ROWS = CSV.read(TOPICS_CSV_PATH, headers: true).map(&:to_h).freeze
+  TOPIC_SLUGS = YAML.load_file(TOPICS_PATH).pluck("slug").freeze
 
   test "contains 300 general questions and 10 per Bundesland" do
     general = ROWS.select { |row| row["State"].blank? }
@@ -50,6 +54,22 @@ class CatalogTest < ActiveSupport::TestCase
         assert Rails.root.join("app/assets/images", path).exist?, "missing image #{path}"
       end
     end
+  end
+
+  test "every question is assigned exactly one topic from topics.yml" do
+    questions = ROWS.map { |row| [row["State"].to_s, row["Number"].to_i] }.sort
+    assignments = TOPIC_ROWS.map { |row| [row["State"].to_s, row["Number"].to_i] }.sort
+    assert_equal questions, assignments, "question_topics.csv must list each question exactly once"
+
+    TOPIC_ROWS.each do |row|
+      assert_includes TOPIC_SLUGS, row["Topic"], "unknown topic #{row["Topic"]} for #{row["State"].presence || "general"} #{row["Number"]}"
+    end
+  end
+
+  test "state questions are all filed under Landeskunde" do
+    state_rows = TOPIC_ROWS.select { |row| row["State"].present? }
+    assert_equal 160, state_rows.size
+    assert state_rows.all? { |row| row["Topic"] == "landeskunde" }
   end
 
   test "catalog metadata records source and version" do

@@ -1,0 +1,17 @@
+grundrechte:
+  slug: grundrechte
+  name: Grundgesetz und Grundrechte
+  area: Leben in der Demokratie
+  position: 1
+
+wahlen:
+  slug: wahlen
+  name: Wahlen und Parteien
+  area: Leben in der Demokratie
+  position: 2
+
+landeskunde:
+  slug: landeskunde
+  name: Bundesland-Fragen
+  area: Bundesland
+  position: 3

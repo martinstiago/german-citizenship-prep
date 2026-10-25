@@ -1,0 +1,48 @@
+<% content_for :title, t("mock_test.result.title") %>
+
+<div class="space-y-8">
+  <header class="space-y-4">
+    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("mock_test.result.heading") %></h1>
+    <p class="text-4xl font-bold tabular-nums"><%= t("mock_test.result.score", score: @mock_test.score, total: MockTest::TOTAL) %></p>
+
+    <p class="flex items-center gap-2 text-base">
+      <%= pass_status_icon(@mock_test.score >= MockTest::PASS_MARK) %>
+      <span><%= t("mock_test.result.pass_mark", pass_mark: MockTest::PASS_MARK, total: MockTest::TOTAL) %></span>
+    </p>
+  </header>
+
+  <section class="space-y-3" aria-labelledby="missed-heading">
+    <h2 id="missed-heading" class="text-lg font-semibold">
+      <%= t("mock_test.result.missed", count: @mock_test.missed_positions.size) %>
+    </h2>
+
+    <% if @mock_test.missed_positions.empty? %>
+      <p class="text-ink-muted"><%= t("mock_test.result.perfect") %></p>
+    <% end %>
+
+    <ol class="space-y-3">
+      <% @mock_test.missed_positions.each do |position| %>
+        <% question = @mock_test.question_at(position) %>
+        <% given = question.alternatives.find { |alternative| alternative.number == @mock_test.answer_at(position) } %>
+        <% correct = question.correct_alternative %>
+        <li class="rounded-card border border-line bg-surface p-4">
+          <%= link_to question_path(question), class: "group block space-y-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" do %>
+            <span class="text-sm text-ink-muted"><%= t("mock_test.result.position", position: position, section: scope_label(question)) %></span>
+            <span class="block font-medium group-hover:text-accent"><%= question.body %></span>
+          <% end %>
+          <dl class="grid gap-1 text-sm sm:grid-cols-[auto_1fr] sm:gap-x-3">
+            <dt class="text-ink-muted"><%= t("mock_test.result.your_answer") %></dt>
+            <dd class="<%= given ? "text-danger" : "text-ink-muted" %>"><%= given ? (given.body.presence || t("mock_test.result.image_answer", number: given.number)) : t("mock_test.result.no_answer") %></dd>
+            <dt class="text-ink-muted"><%= t("mock_test.result.correct_answer") %></dt>
+            <dd class="text-success"><%= correct.body.presence || t("mock_test.result.image_answer", number: correct.number) %></dd>
+          </dl>
+        </li>
+      <% end %>
+    </ol>
+  </section>
+
+  <div class="flex flex-wrap gap-3">
+    <%= link_to t("mock_test.result.continue"), mock_test_path(position: 1), class: "rounded-xl border border-line bg-surface px-5 py-2.5 font-medium hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+    <%= link_to t("mock_test.result.restart"), new_mock_test_path, class: "rounded-xl bg-accent px-5 py-2.5 font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
+  </div>
+</div>

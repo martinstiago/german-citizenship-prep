@@ -1,3 +1,5 @@
 source_url: https://oet.bamf.de/ords/oetut/f?p=514:1
 stand: "07.05.2025"
 retrieved_on: "2026-10-24"
+verified_on: "2026-10-25"
+verification: "All 460 questions compared with the BAMF catalogue in a browser (answer texts, answer order, correct answer, answer images, question text and question images). No differences found; one gap marker (' ...') in general question 14 is shown by BAMF as a blank."

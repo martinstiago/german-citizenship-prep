@@ -23,6 +23,23 @@ class QuestionTest < ActiveSupport::TestCase
     assert_empty Question.matching("%")
   end
 
+  test "matching also searches the answers" do
+    assert_equal [questions(:general_two)], Question.general.matching("Meinungsfreiheit").to_a
+  end
+
+  test "tagged returns the questions with that topic" do
+    assert_equal [questions(:general_one)], Question.tagged("wahlen").to_a
+  end
+
+  test "filtered combines topic and search" do
+    assert_equal [questions(:general_one)], Question.filtered(topic: "wahlen", query: "Hauptstadt").to_a
+    assert_empty Question.filtered(topic: "grundrechte", query: "Hauptstadt")
+  end
+
+  test "filtered without arguments keeps every question" do
+    assert_equal Question.count, Question.filtered.count
+  end
+
   test "correct_alternative returns the single correct answer" do
     assert_equal 2, questions(:general_one).correct_alternative.number
   end

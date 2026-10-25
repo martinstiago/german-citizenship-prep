@@ -1,0 +1,16 @@
+<% content_for :title, t("mock_test.new.title") %>
+
+<div class="mx-auto max-w-xl space-y-6">
+  <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("mock_test.new.heading") %></h1>
+  <p class="text-ink-muted leading-relaxed"><%= t("mock_test.new.intro", general: MockTest::GENERAL_COUNT, state: MockTest::STATE_COUNT, total: MockTest::TOTAL) %></p>
+
+  <%= form_with url: mock_test_path, method: :post, class: "space-y-4", id: "mock_test_form" do |form| %>
+    <div class="space-y-2">
+      <%= form.label :state, t("mock_test.new.state_label"), class: "block font-medium" %>
+      <%= form.select :state, options_for_select(Question::STATES, @state), {prompt: t("mock_test.new.state_prompt")},
+            required: true, class: "w-full rounded-xl border-line bg-surface py-2.5 text-base focus:border-accent focus:ring-accent" %>
+    </div>
+
+    <%= form.submit t("mock_test.new.submit"), name: nil, class: "cursor-pointer rounded-xl bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
+  <% end %>
+</div>
