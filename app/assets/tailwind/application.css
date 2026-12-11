@@ -5,6 +5,22 @@
 /* Class-based dark mode: the theme toggle adds .dark to <html>. Light is the default. */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Foldables with a hinge: only when the window is spanned across two screens. Panes line up with the segments. */
+@custom-variant dual-screen (@media (horizontal-viewport-segments: 2));
+/* Short landscape viewports (phones on their side): there is no room for a sticky header. */
+@custom-variant short (@media (max-height: 30rem));
+
+/* Two columns, one per screen segment, with the hinge as the gap between them. */
+@utility grid-cols-segments {
+  grid-template-columns: env(viewport-segment-width 0 0) env(viewport-segment-width 1 0);
+  column-gap: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0));
+}
+
+/* Notches and rounded corners (viewport-fit=cover): keep content inside the safe area. */
+@utility px-safe {
+  padding-inline: max(1rem, env(safe-area-inset-left), env(safe-area-inset-right));
+}
+
 @theme {
   --color-page: #f5f5f4;
   --color-surface: #ffffff;

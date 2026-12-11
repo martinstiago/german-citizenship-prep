@@ -54,21 +54,35 @@ module QuestionsHelper
   end
 
   def nav_link_class(active)
-    base = "flex items-center justify-between gap-3 rounded-lg px-3 py-2 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+    base = "flex items-center justify-between gap-3 rounded-lg px-3 py-2 text-sm transition-colors pointer-coarse:min-h-11 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     return "#{base} bg-accent font-medium text-accent-ink" if active
 
     "#{base} text-ink hover:bg-page"
   end
 
   def filter_chip_class
-    "inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-sm hover:border-accent focus-visible:outline-2 focus-visible:outline-accent"
+    "inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-1 text-sm pointer-coarse:min-h-11 pointer-coarse:px-4 hover:border-accent focus-visible:outline-2 focus-visible:outline-accent"
   end
 
   def page_button_class(current)
-    base = "grid min-w-9 place-items-center rounded-lg border px-3 py-1.5 text-sm font-medium tabular-nums focus-visible:outline-2 focus-visible:outline-accent"
+    base = "grid min-w-9 place-items-center rounded-lg border px-3 py-1.5 text-sm font-medium tabular-nums pointer-coarse:min-h-11 pointer-coarse:min-w-11 focus-visible:outline-2 focus-visible:outline-accent"
     return "#{base} border-accent bg-accent text-accent-ink" if current
 
     "#{base} border-line bg-surface hover:border-accent"
+  end
+
+  # Previous/next in the pagination: text links, as tall as the page buttons.
+  def page_step_class
+    "grid place-items-center rounded-lg px-3 py-1.5 text-sm font-medium text-ink hover:text-accent pointer-coarse:min-h-11 focus-visible:outline-2 focus-visible:outline-accent"
+  end
+
+  def page_step_disabled_class
+    "grid place-items-center px-3 py-1.5 text-sm text-ink-muted pointer-coarse:min-h-11"
+  end
+
+  # Small text links ("Zur Übersicht", "Filter zurücksetzen"): a comfortable tap height on touch screens.
+  def text_link_class
+    "inline-flex items-center text-ink-muted underline underline-offset-2 hover:text-accent pointer-coarse:min-h-11"
   end
 
   def tile_class

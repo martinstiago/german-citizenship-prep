@@ -3,9 +3,9 @@
     <ul class="flex flex-wrap items-center gap-1">
       <li>
         <% if @page > 1 %>
-          <%= link_to t("questions.pagination.previous"), page_path(@page - 1), rel: "prev", class: "rounded-lg px-3 py-1.5 text-sm font-medium text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+          <%= link_to t("questions.pagination.previous"), page_path(@page - 1), rel: "prev", class: page_step_class %>
         <% else %>
-          <span class="px-3 py-1.5 text-sm text-ink-muted" aria-disabled="true"><%= t("questions.pagination.previous") %></span>
+          <span class="<%= page_step_disabled_class %>" aria-disabled="true"><%= t("questions.pagination.previous") %></span>
         <% end %>
       </li>
       <% page_numbers(@page, @pages).each do |number| %>
@@ -19,9 +19,9 @@
       <% end %>
       <li>
         <% if @page < @pages %>
-          <%= link_to t("questions.pagination.next"), page_path(@page + 1), rel: "next", class: "rounded-lg px-3 py-1.5 text-sm font-medium text-ink hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+          <%= link_to t("questions.pagination.next"), page_path(@page + 1), rel: "next", class: page_step_class %>
         <% else %>
-          <span class="px-3 py-1.5 text-sm text-ink-muted" aria-disabled="true"><%= t("questions.pagination.next") %></span>
+          <span class="<%= page_step_disabled_class %>" aria-disabled="true"><%= t("questions.pagination.next") %></span>
         <% end %>
       </li>
     </ul>

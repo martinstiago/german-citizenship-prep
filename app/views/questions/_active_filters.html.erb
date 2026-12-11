@@ -21,6 +21,6 @@
         <span class="sr-only"><%= t("questions.index.remove_filter") %></span>
       <% end %>
     <% end %>
-    <%= link_to t("questions.index.reset"), questions_path, class: "text-sm text-ink-muted underline underline-offset-2 hover:text-accent" %>
+    <%= link_to t("questions.index.reset"), questions_path, class: "text-sm #{text_link_class}" %>
   </div>
 <% end %>

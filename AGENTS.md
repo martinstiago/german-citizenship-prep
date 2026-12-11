@@ -49,6 +49,12 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 - Tailwind: CSS-first config in `app/assets/tailwind/application.css` (`@theme`), utilities in ERB,
   extract repetition into partials/helpers (not `@apply`). Never interpolate class names; helpers return
   complete class strings. Prefer CSS variants (`has-[:checked]:`, `data-[result=…]:`, `peer-*`) over JS.
+- Mobile first: phones, tablets and foldables are supported. Touch targets must be >=44px (`pointer-coarse:min-h-11`;
+  desktop stays dense), pages never scroll sideways, and content respects safe areas (`px-safe`, `env(safe-area-inset-*)`,
+  `viewport-fit=cover`). Use `dvh`/`dvw`, never `vh`/`vw`.
+- Foldables: `dual-screen:` is a variant for a window spanned across a hinge (`horizontal-viewport-segments: 2`) and
+  `grid-cols-segments` puts one pane on each screen with the hinge as the gap. Nothing may straddle the hinge.
+  `short:` targets short landscape viewports. All defined in `app/assets/tailwind/application.css`.
 - Icons: `icon(:name)` helper renders inline SVGs from `app/views/icons/`.
 - Everything must work without JS; Stimulus controllers are progressive enhancement only.
 - Answering is a side-effect-free GET (`/questions/:id?answer=N`). The mock test (kept in the session) is the
@@ -62,6 +68,7 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 ## Testing
 
 - Minitest with fixtures in `test/fixtures`; `CatalogBuilder` in `test/test_helper.rb` builds valid questions.
+- `test/system/responsive_test.rb` emulates phones, tablets and a hinge (CDP) and checks overflow, 44px targets and the fold.
 - System tests run headless Chrome. `test/application_system_test_case.rb` works around Capybara 3.40 vs
   Chrome 159 (`* is not a valid URL`); remove that override once Capybara fixes it.
 - Add or update tests for the behaviour you change.

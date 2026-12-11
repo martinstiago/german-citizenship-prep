@@ -1,6 +1,7 @@
 de:
   app:
     name: Einbürgerungstest-Training
+    short_name: Einbürgerungstest
   nav:
     catalogue: Fragenkatalog
     mock_test: Probetest

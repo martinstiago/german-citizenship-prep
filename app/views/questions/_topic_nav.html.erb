@@ -24,7 +24,7 @@
   <% end %>
 
   <details class="group space-y-1" <%= "open" if @state %>>
-    <summary class="flex cursor-pointer list-none items-center justify-between px-3 text-xs font-semibold uppercase tracking-wide text-ink-muted">
+    <summary class="flex cursor-pointer list-none items-center justify-between px-3 text-xs pointer-coarse:min-h-11 font-semibold uppercase tracking-wide text-ink-muted">
       <span><%= t("questions.topics.state_group") %></span>
       <%= icon :chevron_right, css: "size-4 transition-transform group-open:rotate-90" %>
     </summary>

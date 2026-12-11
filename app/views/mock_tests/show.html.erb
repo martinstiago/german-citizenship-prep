@@ -1,7 +1,7 @@
 <% content_for :title, t("mock_test.show.title", position: @position) %>
 
-<article class="space-y-6">
-  <div class="space-y-3">
+<article class="space-y-6 dual-screen:grid dual-screen:grid-cols-segments dual-screen:gap-y-6 dual-screen:space-y-0">
+  <div class="space-y-3 dual-screen:col-span-2 dual-screen:px-4">
     <div class="flex items-center justify-between gap-4 text-sm text-ink-muted">
       <span class="tabular-nums"><%= t("mock_test.show.position", position: @position, total: MockTest::TOTAL) %></span>
       <span class="tabular-nums"><%= t("mock_test.show.answered", count: @mock_test.answered_count) %></span>
@@ -11,7 +11,8 @@
     </div>
   </div>
 
-  <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8">
+  <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8 md:p-10 dual-screen:col-span-2 dual-screen:grid dual-screen:grid-cols-segments dual-screen:rounded-none dual-screen:border-x-0 dual-screen:p-0 dual-screen:shadow-none">
+    <div class="dual-screen:p-8">
     <p class="text-sm font-medium uppercase tracking-wide text-accent"><%= @position <= MockTest::GENERAL_COUNT ? t("questions.show.general") : @mock_test.state %></p>
     <p class="mt-4 text-lg leading-relaxed"><%= @question.body %></p>
 
@@ -21,10 +22,13 @@
       </div>
     <% end %>
 
-    <%= form_with url: mock_test_path(position: @position), method: :patch, class: "mt-8 space-y-6", id: "mock_answer_form" do |form| %>
+    </div>
+
+    <div class="dual-screen:p-8">
+    <%= form_with url: mock_test_path(position: @position), method: :patch, class: "mt-8 space-y-6 dual-screen:mt-0", id: "mock_answer_form" do |form| %>
       <fieldset class="space-y-3">
         <legend class="mb-3 text-base font-semibold"><%= t("questions.show.choose") %></legend>
-        <div class="grid gap-3 sm:grid-cols-2">
+        <div class="grid gap-3 sm:grid-cols-2 dual-screen:grid-cols-1">
           <% @question.alternatives.each do |alternative| %>
             <%= render "mock_tests/alternative", alternative: alternative, answer: @answer %>
           <% end %>
@@ -40,9 +44,10 @@
         <%= form.button(@position == MockTest::TOTAL ? t("mock_test.show.finish") : t("mock_test.show.save_next"), name: "move", value: "next", type: "submit", class: "cursor-pointer rounded-xl bg-accent px-6 py-3 font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent") %>
       </div>
     <% end %>
+    </div>
   </section>
 
-  <p class="text-center text-sm">
-    <%= link_to t("mock_test.show.overview"), mock_test_result_path, class: "text-ink-muted underline underline-offset-2 hover:text-accent" %>
+  <p class="text-center text-sm dual-screen:col-span-2">
+    <%= link_to t("mock_test.show.overview"), mock_test_result_path, class: text_link_class %>
   </p>
 </article>

@@ -1,10 +1,10 @@
 <% content_for :title, t("questions.show.title", number: @question.number) %>
 
 <%= turbo_frame_tag "question" do %>
-  <article data-controller="keyboard" data-keyboard-answered-value="<%= @answer.present? %>" data-action="keydown@window->keyboard#handle" class="space-y-6">
-    <div class="space-y-3">
+  <article data-controller="keyboard" data-keyboard-answered-value="<%= @answer.present? %>" data-action="keydown@window->keyboard#handle" class="space-y-6 dual-screen:space-y-0 dual-screen:grid dual-screen:grid-cols-segments dual-screen:gap-y-6">
+    <div class="space-y-3 dual-screen:col-span-2 dual-screen:px-4">
       <div class="flex items-center justify-between gap-4 text-sm text-ink-muted">
-        <%= link_to questions_path({tag: @question.general? ? params[:tag].presence : @question.state.parameterize, q: params[:q].presence}.compact), data: {turbo_frame: "_top"}, class: "inline-flex items-center gap-1 hover:text-accent" do %>
+        <%= link_to questions_path({tag: @question.general? ? params[:tag].presence : @question.state.parameterize, q: params[:q].presence}.compact), data: {turbo_frame: "_top"}, class: "inline-flex items-center gap-1 hover:text-accent pointer-coarse:min-h-11" do %>
           <%= icon :chevron_left, css: "size-4" %>
           <%= t("questions.show.back") %>
         <% end %>
@@ -15,7 +15,8 @@
       </div>
     </div>
 
-    <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8">
+    <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8 md:p-10 dual-screen:col-span-2 dual-screen:grid dual-screen:grid-cols-segments dual-screen:rounded-none dual-screen:border-x-0 dual-screen:p-0 dual-screen:shadow-none">
+      <div class="dual-screen:p-8">
       <p class="text-sm font-medium uppercase tracking-wide text-accent"><%= scope_label(@question) %></p>
       <h1 class="mt-1 text-2xl font-bold tracking-tight"><%= t("questions.show.heading", number: @question.number) %></h1>
       <p class="mt-4 text-lg leading-relaxed"><%= @question.body %></p>
@@ -24,7 +25,7 @@
         <ul class="mt-4 flex flex-wrap gap-2" aria-label="<%= t("questions.show.topics") %>">
           <% @question.topics.each do |topic| %>
             <li>
-              <%= link_to topic.name, questions_path(tag: topic.slug), data: {turbo_frame: "_top"}, class: "rounded-full bg-page px-3 py-1 text-sm text-ink-muted hover:text-accent focus-visible:outline-2 focus-visible:outline-accent" %>
+              <%= link_to topic.name, questions_path(tag: topic.slug), data: {turbo_frame: "_top"}, class: "inline-flex items-center rounded-full bg-page px-3 py-1 text-sm text-ink-muted hover:text-accent pointer-coarse:min-h-11 pointer-coarse:px-4 focus-visible:outline-2 focus-visible:outline-accent" %>
             </li>
           <% end %>
         </ul>
@@ -37,9 +38,9 @@
           <% end %>
 
           <dialog data-lightbox-target="dialog" data-action="click->lightbox#backdrop" aria-label="<%= t("questions.show.image_alt", number: @question.number) %>"
-                  class="m-auto max-h-none max-w-[95vw] bg-transparent p-0 backdrop:bg-black/80">
+                  class="m-auto max-h-none max-w-[95dvw] bg-transparent p-0 backdrop:bg-black/80">
             <div class="relative">
-              <%= image_tag @question.image, alt: t("questions.show.image_alt", number: @question.number), class: "h-[92vh] w-[95vw] object-contain rounded-lg bg-surface" %>
+              <%= image_tag @question.image, alt: t("questions.show.image_alt", number: @question.number), class: "h-[92dvh] w-[95dvw] object-contain rounded-lg bg-surface" %>
               <button type="button" data-action="lightbox#close" aria-label="<%= t("questions.show.close_image") %>"
                       class="absolute right-2 top-2 grid size-10 place-items-center rounded-full bg-surface/90 text-ink shadow focus-visible:outline-2 focus-visible:outline-accent">
                 <%= icon :x_mark, css: "size-6" %>
@@ -49,13 +50,16 @@
         </div>
       <% end %>
 
-      <%= form_with url: question_path(@question), method: :get, class: "mt-8 space-y-6",
+      </div>
+
+      <div class="dual-screen:p-8">
+      <%= form_with url: question_path(@question), method: :get, class: "mt-8 space-y-6 dual-screen:mt-0",
             data: {turbo_frame: "question", turbo_action: "advance"}, id: "answer_form" do |form| %>
           <%= hidden_field_tag :tag, params[:tag], id: nil if params[:tag].present? %>
           <%= hidden_field_tag :q, params[:q], id: nil if params[:q].present? %>
         <fieldset class="space-y-3">
           <legend class="mb-3 text-base font-semibold"><%= t("questions.show.choose") %></legend>
-          <div class="grid gap-3 sm:grid-cols-2">
+          <div class="grid gap-3 sm:grid-cols-2 dual-screen:grid-cols-1">
             <% @question.alternatives.each do |alternative| %>
               <%= render "questions/alternative", alternative: alternative, answer: @answer %>
             <% end %>
@@ -68,11 +72,12 @@
       <% end %>
 
       <p role="status" aria-live="polite" class="mt-6 min-h-6 text-lg font-semibold empty:hidden <%= "text-success" if feedback_result(@question, @answer) == "correct" %> <%= "text-danger" if feedback_result(@question, @answer) == "wrong" %>"><%= feedback_text(@question, @answer) %></p>
+      </div>
     </section>
 
-    <nav class="grid grid-cols-2 gap-3" aria-label="Fragen blättern">
+    <nav class="grid grid-cols-2 gap-3 dual-screen:grid-cols-segments dual-screen:*:mx-4" aria-label="Fragen blättern">
       <% if @previous %>
-        <%= link_to question_path(@previous, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+        <%= link_to question_path(@previous, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
           <%= icon :chevron_left, css: "size-5" %> <%= t("questions.show.previous") %>
         <% end %>
       <% else %>
@@ -80,7 +85,7 @@
       <% end %>
 
       <% if @next %>
-        <%= link_to question_path(@next, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+        <%= link_to question_path(@next, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
           <%= t("questions.show.next") %> <%= icon :chevron_right, css: "size-5" %>
         <% end %>
       <% end %>
