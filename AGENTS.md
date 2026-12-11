@@ -26,6 +26,16 @@ For the product overview see `README.md`.
   just calls it).
 - Images: `app/assets/images/questions/<general|state-slug>/<number>[-a<n>].png`.
 
+## Deployment
+
+- Kamal to a single Docker host, HTTP only, local registry (`localhost:5555`). The target is read from the
+  environment (`KAMAL_SERVER`, optional `KAMAL_SSH_USER`); ask the user for them, and **never write server
+  addresses, usernames or other personal/infrastructure details into the repo, docs or commits** (it is open source).
+- `bin/kamal setup` once, then `bin/kamal deploy`. Needs local Docker + buildx and the git-ignored
+  `config/master.key`. Commit first: the image is built from a clean git checkout.
+- `bin/kamal config` prints secrets: never show its output. Don't run `bin/kamal remove` without asking.
+- After changing catalogue data: `bin/kamal app exec "bin/rails catalog:import"` (`db:prepare` only seeds a new DB).
+
 ## Catalogue sync
 
 The question catalogue must mirror https://oet.bamf.de/ords/oetut/f?p=514:1 exactly.

@@ -52,9 +52,29 @@ When BAMF publishes a new "Stand", update the data and `catalog.yml`, then run
 
 ## Deployment
 
-The app ships with a `Dockerfile` and [Kamal](https://kamal-deploy.org) config. `config/deploy.yml` is still the
-generated template (placeholder image, host and server), so fill those in before deploying. Keep the
-`RUBY_VERSION` in the `Dockerfile` equal to `.ruby-version`.
+Deployed with [Kamal](https://kamal-deploy.org) to a single Docker host, plain HTTP by default (see
+`config/deploy.yml` for HTTPS with Let's Encrypt). Nothing machine-specific is committed: the target comes from your
+environment.
+
+Prerequisites on the machine you deploy from: Docker with buildx, key-based SSH access to the server (the SSH user
+needs to be in the server's `docker` group, or be root), and `config/master.key` (git-ignored; keep a backup, the
+encrypted credentials can't be read without it). Commit your changes first: the image is built from a clean git
+checkout, so uncommitted work isn't deployed.
+
+```bash
+export KAMAL_SERVER=<hostname or IP>   # the server to deploy to
+export KAMAL_SSH_USER=<ssh user>       # optional, defaults to root
+
+bin/kamal setup     # first time: boots kamal-proxy on port 80, builds, pushes and starts the app
+bin/kamal deploy    # every later release
+bin/kamal logs      # tail logs (aliases: console, shell, dbc)
+```
+
+Put the two `export` lines in your shell profile or a git-ignored `.envrc` so they stay out of the repo.
+
+The database lives in the `german_citizenship_prep_storage` volume and is seeded when it is first created. After
+changing catalogue data, run `bin/kamal app exec "bin/rails catalog:import"`.
+Keep the `RUBY_VERSION` in the `Dockerfile` equal to `.ruby-version`.
 
 ## Contributing and AI agents
 

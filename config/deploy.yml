@@ -2,32 +2,32 @@
 service: german_citizenship_prep
 
 # Name of the container image.
-image: your-user/german_citizenship_prep
+image: german_citizenship_prep
 
 # Deploy to these servers.
+# The target machine comes from your environment so no personal details live in the repo:
+#   export KAMAL_SERVER=<hostname or IP>  KAMAL_SSH_USER=<ssh user>
 servers:
   web:
-    - 192.168.0.1
+    - <%= ENV.fetch("KAMAL_SERVER") %>
   # job:
   #   hosts:
   #     - 192.168.0.1
   #   cmd: bin/jobs
 
-# Enable SSL auto certification via Let's Encrypt (and allow for multiple apps on one server).
-# Set ssl: false if using something like Cloudflare to terminate SSL (but keep host!).
+# Kamal logs in as root by default. A non-root user must be in the server's docker group.
+ssh:
+  user: <%= ENV.fetch("KAMAL_SSH_USER", "root") %>
+
+# Plain HTTP on port 80 (private network). For HTTPS via Let's Encrypt set `ssl: true` and `host: <domain>`
+# (needs a public domain and ports 80/443 forwarded to the server).
 proxy:
-  ssl: true
-  host: app.example.com
+  ssl: false
 
-# Credentials for your image host.
+# A registry on localhost makes Kamal start a temporary local registry and push the image there;
+# the server pulls it through an SSH tunnel. No account or token needed for a single server.
 registry:
-  # Specify the registry server, if you're not using Docker Hub
-  # server: registry.digitalocean.com / ghcr.io / ...
-  username: your-user
-
-  # Always use an access token rather than real password when possible.
-  password:
-    - KAMAL_REGISTRY_PASSWORD
+  server: localhost:5555
 
 # Inject ENV variables into containers (secrets come from .kamal/secrets).
 env:
