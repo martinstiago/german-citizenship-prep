@@ -26,6 +26,7 @@
   </head>
 
   <body class="flex min-h-dvh flex-col bg-page font-sans text-ink antialiased">
+    <% unless hotwire_native_app? %>
     <header class="sticky top-0 z-10 border-b border-line bg-surface/90 pt-[env(safe-area-inset-top)] backdrop-blur short:static">
       <nav class="mx-auto flex max-w-5xl items-center justify-between gap-2 px-safe py-2 sm:gap-4 md:max-w-6xl dual-screen:max-w-none" aria-label="Hauptnavigation">
         <%= link_to root_path, class: "flex min-h-11 shrink-0 items-center truncate min-[26rem]:min-w-0 min-[26rem]:shrink font-semibold tracking-tight text-ink hover:text-accent" do %>
@@ -45,16 +46,19 @@
         </div>
       </nav>
     </header>
+    <% end %>
 
     <main class="mx-auto w-full max-w-5xl flex-1 px-safe py-6 sm:py-8 md:max-w-6xl dual-screen:max-w-none dual-screen:px-0">
       <%= yield %>
     </main>
 
+    <% unless hotwire_native_app? %>
     <footer class="border-t border-line bg-surface pb-[env(safe-area-inset-bottom)]">
       <p class="mx-auto max-w-5xl px-safe py-4 text-sm text-ink-muted md:max-w-6xl">
         <%= t("footer.source", stand: CATALOG_META["stand"]) %> ·
         <%= link_to t("footer.source_link"), CATALOG_META["source_url"], class: "inline-flex items-center py-2 underline underline-offset-2 hover:text-accent pointer-coarse:min-h-11", rel: "noopener" %>
       </p>
     </footer>
+    <% end %>
   </body>
 </html>

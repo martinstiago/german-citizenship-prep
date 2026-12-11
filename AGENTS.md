@@ -60,6 +60,10 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 - Answering is a side-effect-free GET (`/questions/:id?answer=N`). The mock test (kept in the session) is the
   only write in the app.
 - User-facing strings go in `config/locales/de.yml`, in German.
+- Native apps (Hotwire Native, `native/`): the same pages are served to them. Use `hotwire_native_app?` to drop web
+  chrome (header/footer are already hidden). Behaviour comes from the path configuration in
+  `public/configurations/{android,ios}_v1.json` (keep both identical; bump to `_v2` for incompatible changes, apps in
+  the wild still read `_v1`). The service worker is not registered inside the apps.
 - PWA: `app/views/pwa/` (manifest + service worker, routed in `config/routes.rb`), icons in `public/icon*`, service
   worker registered in `app/javascript/application.js`. It is progressive enhancement and only active on HTTPS or
   localhost. Bump `VERSION` in `service-worker.js` when its caching strategy changes. Answers (`?answer=`) and the
