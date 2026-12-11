@@ -1,0 +1,59 @@
+# AGENTS.md
+
+Rails 8.1 app (SQLite, Propshaft, importmap, Turbo/Stimulus, tailwindcss-rails v4, no JS build step): a better
+alternative to the BAMF "Leben in Deutschland" Online-Testcenter. UI text is German (`config/locales/de.yml`).
+For the product overview see `README.md`.
+
+## Setup and commands
+
+- Toolchain is [rv](https://rv.dev): `rv clean-install` installs Ruby (from `.ruby-version`) and the gems from
+  `Gemfile.lock`. If a download resets the connection, use `rv clean-install --max-concurrent-requests 4`.
+- Don't install gems with `bundle install`. To change dependencies use `bundle update` / `bundle lock`
+  (rv doesn't resolve yet), then `rv clean-install`.
+- `.ruby-version` is the source of truth for Ruby; keep `ARG RUBY_VERSION` in the `Dockerfile` in step with it.
+- `bin/setup` prepares the database; `bin/dev` runs the app (`Procfile.dev`: Puma + Tailwind watcher).
+- `bin/ci` runs everything: standardrb, importmap audit, brakeman, seeds, Rails tests, system tests.
+  It must pass before you commit. Fix style with `bin/standardrb --fix`.
+- One test: `bin/rails test test/models/question_test.rb:12`. System tests only: `bin/rails test:system`.
+
+## Layout
+
+- `app/models`: `Question` (state `nil` = general), `Alternative`, `Topic`, `MockTest` (33 questions: 30 general +
+  3 for the chosen Bundesland, pass mark 17). `app/controllers`: `questions`, `mock_tests`.
+- `app/views/icons/` inline SVGs, `app/javascript/controllers/` Stimulus, `app/assets/tailwind/application.css`.
+- Data: `db/seeds/questions.csv`, `question_topics.csv`, `topics.yml`, `catalog.yml`, imported by
+  `bin/rails catalog:import` (`lib/tasks/catalog.rake`; idempotent, keyed by `(state, number)`; `db/seeds.rb`
+  just calls it).
+- Images: `app/assets/images/questions/<general|state-slug>/<number>[-a<n>].png`.
+
+## Catalogue sync
+
+The question catalogue must mirror https://oet.bamf.de/ords/oetut/f?p=514:1 exactly.
+**On every build, before UI work, have an agent verify the CSV/DB against oet.bamf.de**: 300 general
+questions + 10 per each of the 16 Bundesländer, exact texts, correct answers and images. If BAMF
+published a new "Stand", update `questions.csv`, the images and `catalog.yml` (`stand`, `retrieved_on`),
+then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test.rb`.
+
+## Conventions
+
+- Tailwind: CSS-first config in `app/assets/tailwind/application.css` (`@theme`), utilities in ERB,
+  extract repetition into partials/helpers (not `@apply`). Never interpolate class names; helpers return
+  complete class strings. Prefer CSS variants (`has-[:checked]:`, `data-[result=…]:`, `peer-*`) over JS.
+- Icons: `icon(:name)` helper renders inline SVGs from `app/views/icons/`.
+- Everything must work without JS; Stimulus controllers are progressive enhancement only.
+- Answering is a side-effect-free GET (`/questions/:id?answer=N`). The mock test (kept in the session) is the
+  only write in the app.
+- User-facing strings go in `config/locales/de.yml`, in German.
+
+## Testing
+
+- Minitest with fixtures in `test/fixtures`; `CatalogBuilder` in `test/test_helper.rb` builds valid questions.
+- System tests run headless Chrome. `test/application_system_test_case.rb` works around Capybara 3.40 vs
+  Chrome 159 (`* is not a valid URL`); remove that override once Capybara fixes it.
+- Add or update tests for the behaviour you change.
+
+## Boundaries
+
+- Don't edit `questions.csv` or the question images without verifying against BAMF.
+- Never commit secrets (`config/master.key`, `.env*`). Don't push or open PRs unless asked.
+- Commits: short imperative subject, as in the existing history.
