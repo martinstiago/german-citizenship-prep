@@ -3,6 +3,8 @@
 Rails 8.1 app (SQLite, Propshaft, importmap, Turbo/Stimulus, tailwindcss-rails v4) — a better
 alternative to the BAMF "Leben in Deutschland" Online-Testcenter. UI text is German (`config/locales/de.yml`).
 
+- Toolchain: Ruby and gems come from [rv](https://rv.dev) (`rv clean-install`; `.ruby-version` is the source
+  of truth — keep the `Dockerfile` `RUBY_VERSION` in step with it). Don't install gems with `bundle install`.
 - Run: `bin/dev` · CI: `bin/ci` (standardrb, brakeman, importmap audit, seeds, tests, system tests)
 - Data: `db/seeds/questions.csv` + `db/seeds/catalog.yml` → imported by `bin/rails catalog:import`
   (idempotent, keyed by `(state, number)`); `db/seeds.rb` just calls it.
