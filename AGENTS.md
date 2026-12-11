@@ -54,6 +54,10 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 - Answering is a side-effect-free GET (`/questions/:id?answer=N`). The mock test (kept in the session) is the
   only write in the app.
 - User-facing strings go in `config/locales/de.yml`, in German.
+- PWA: `app/views/pwa/` (manifest + service worker, routed in `config/routes.rb`), icons in `public/icon*`, service
+  worker registered in `app/javascript/application.js`. It is progressive enhancement and only active on HTTPS or
+  localhost. Bump `VERSION` in `service-worker.js` when its caching strategy changes. Answers (`?answer=`) and the
+  mock test are never cached.
 
 ## Testing
 
