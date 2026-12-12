@@ -85,6 +85,15 @@ module QuestionsHelper
     "inline-flex items-center text-ink-muted underline underline-offset-2 hover:text-accent pointer-coarse:min-h-11"
   end
 
+  # Moving between questions and checking an answer only swaps the "question" frame in a browser. The native apps
+  # take a full visit instead, replacing the current screen, so their bar shows the new title and Back still
+  # returns to the list rather than to every question seen.
+  def question_step_data
+    return {turbo_frame: "_top", turbo_action: "replace"} if hotwire_native_app?
+
+    {turbo_frame: "question", turbo_action: "advance"}
+  end
+
   def tile_class
     "group flex flex-col gap-1 rounded-card border border-line bg-surface p-4 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
   end

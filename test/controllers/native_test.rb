@@ -20,6 +20,19 @@ class NativeTest < ActionDispatch::IntegrationTest
     assert_select "h1", "Fragen üben"
   end
 
+  test "native apps step between questions with full replacing visits, browsers swap the frame" do
+    question = questions(:general_one)
+
+    get question_path(question)
+    assert_select "a[data-turbo-frame=question][data-turbo-action=advance]"
+    assert_select "[data-turbo-frame=_top][data-turbo-action=replace]", false
+
+    get question_path(question), headers: NATIVE_UA
+    assert_select "a[data-turbo-frame=_top][data-turbo-action=replace]"
+    assert_select "form#answer_form[data-turbo-frame=_top][data-turbo-action=replace]"
+    assert_select "[data-turbo-frame=question]", false
+  end
+
   %w[android ios].each do |platform|
     test "the #{platform} path configuration is served as JSON with rules" do
       get "/configurations/#{platform}_v1.json"

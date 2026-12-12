@@ -53,3 +53,15 @@ Create emulators for a phone, a tablet and a foldable (`pixel_8`, `pixel_tablet`
 layouts, including the two-pane layout on a spanned fold.
 
 A signed release build needs your own keystore, which must never be committed (`*.jks` and `*.keystore` are ignored).
+
+### What has been checked on the emulators
+
+Phone (Pixel 8), tablet (Pixel Tablet) and foldable (Pixel Fold) images: tabs, catalogue, opening a question, checking
+an answer and stepping with Weiter/Zurück (each question replaces the previous screen, so the bar shows the right title
+and Back returns to the list), dark mode following the system, and rotation (the page is kept).
+
+The two-pane layout for a window spanned across a hinge (`dual-screen:` in the web CSS) cannot be seen in the Android
+app: the Android WebView reports no viewport segments, even in the half-opened posture, so the apps show the regular
+wide layout on foldables. It is covered by the Chrome-based system tests (`test/system/responsive_test.rb`) and applies
+in Chrome-family browsers on dual-screen devices.
+

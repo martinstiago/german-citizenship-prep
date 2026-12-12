@@ -54,7 +54,7 @@
 
       <div class="dual-screen:p-8">
       <%= form_with url: question_path(@question), method: :get, class: "mt-8 space-y-6 dual-screen:mt-0",
-            data: {turbo_frame: "question", turbo_action: "advance"}, id: "answer_form" do |form| %>
+            data: question_step_data, id: "answer_form" do |form| %>
           <%= hidden_field_tag :tag, params[:tag], id: nil if params[:tag].present? %>
           <%= hidden_field_tag :q, params[:q], id: nil if params[:q].present? %>
         <fieldset class="space-y-3">
@@ -77,7 +77,7 @@
 
     <nav class="grid grid-cols-2 gap-3 dual-screen:grid-cols-segments dual-screen:*:mx-4" aria-label="Fragen blättern">
       <% if @previous %>
-        <%= link_to question_path(@previous, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+        <%= link_to question_path(@previous, catalogue_filter_params), data: question_step_data, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
           <%= icon :chevron_left, css: "size-5" %> <%= t("questions.show.previous") %>
         <% end %>
       <% else %>
@@ -85,7 +85,7 @@
       <% end %>
 
       <% if @next %>
-        <%= link_to question_path(@next, catalogue_filter_params), data: {turbo_frame: "question", turbo_action: "advance"}, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
+        <%= link_to question_path(@next, catalogue_filter_params), data: question_step_data, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
           <%= t("questions.show.next") %> <%= icon :chevron_right, css: "size-5" %>
         <% end %>
       <% end %>
