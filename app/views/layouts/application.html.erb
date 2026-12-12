@@ -3,9 +3,13 @@
   <head>
     <script>
       // Apply the theme before first paint: the visitor's saved choice, otherwise their system setting.
+      const system = matchMedia("(prefers-color-scheme: dark)")
       const saved = localStorage.getItem("theme")
-      const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches
-      if (dark) document.documentElement.classList.add("dark")
+      document.documentElement.classList.toggle("dark", saved ? saved === "dark" : system.matches)
+      // Follow later system changes too (the native apps keep the page open), unless a choice was saved.
+      system.addEventListener("change", () => {
+        if (!localStorage.getItem("theme")) document.documentElement.classList.toggle("dark", system.matches)
+      })
     </script>
     <%# The native apps show the title in their own bar, so the app name is redundant there. %>
     <title><%= content_for(:title) ? (hotwire_native_app? ? yield(:title) : "#{yield(:title)} · #{t("app.name")}") : t("app.name") %></title>

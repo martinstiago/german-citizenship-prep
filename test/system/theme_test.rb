@@ -34,4 +34,19 @@ class ThemeTest < ApplicationSystemTestCase
     visit questions_path
     assert_no_selector "html.dark"
   end
+
+  test "follows a system change while the page is open, unless a theme was chosen" do
+    emulate_color_scheme("light")
+    visit questions_path
+    assert_no_selector "html.dark"
+
+    emulate_color_scheme("dark")
+    assert_selector "html.dark"
+
+    find("button[data-action='theme#toggle']").click
+    assert_no_selector "html.dark"
+    emulate_color_scheme("light")
+    emulate_color_scheme("dark")
+    assert_no_selector "html.dark"
+  end
 end

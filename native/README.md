@@ -98,6 +98,11 @@ it; that flag must not be used for the app itself.
 ### What has been checked
 
 iPhone 18 Pro simulator (iOS 27.2): launch, the three tabs, catalogue, opening a question, checking an answer
-("Richtig!"), Weiter twice (titles Frage 2 and Frage 3) and Back to the catalogue. Not checked: iPad, dark mode,
-rotation, a physical device, and the app icon (there is none yet). iOS has no dual-screen layout (that CSS is
-Chromium-only).
+("Richtig!"), Weiter twice (titles Frage 2 and Frage 3) and Back to the catalogue; dark mode (also switched while the
+app is open) and landscape (iPhone landscape is enabled in `Info.plist`, xtool's default is portrait only). iPad Pro 11
+simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalogue with the topic sidebar, a question in
+dark mode, and landscape. Dark mode is switched with `simbox turbo env <device> --appearance dark`.
+
+Known: on the iPad the floating top tab bar partly covers the page's own heading on some pages (the tab already names
+the page). Not checked: a physical device, split view/Stage Manager, and the app icon (there is none yet). iOS has no
+dual-screen layout (that CSS is Chromium-only).
