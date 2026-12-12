@@ -50,15 +50,16 @@ $ANDROID_HOME/platform-tools/adb shell am start -n org.example.einbuergerungstes
 ```
 
 Create emulators for a phone, a tablet and a foldable (`pixel_8`, `pixel_tablet`, `pixel_fold`) to see the responsive
-layouts, including the two-pane layout on a spanned fold.
+layouts (see below for what a foldable does and does not show).
 
 A signed release build needs your own keystore, which must never be committed (`*.jks` and `*.keystore` are ignored).
 
 ### What has been checked on the emulators
 
-Phone (Pixel 8), tablet (Pixel Tablet) and foldable (Pixel Fold) images: tabs, catalogue, opening a question, checking
-an answer and stepping with Weiter/Zurück (each question replaces the previous screen, so the bar shows the right title
-and Back returns to the list), dark mode following the system, and rotation (the page is kept).
+Phone (Pixel 8): tabs, catalogue, opening a question, checking an answer, stepping with Weiter/Zurück. Tablet
+(Pixel Tablet): the same, plus dark mode following the system and rotation to portrait (the page is kept). Foldable
+(Pixel Fold): launch and the wide unfolded layout. Each question replaces the previous screen, so the bar shows the
+right title and Back returns to the list.
 
 The two-pane layout for a window spanned across a hinge (`dual-screen:` in the web CSS) cannot be seen in the Android
 app: the Android WebView reports no viewport segments, even in the half-opened posture, so the apps show the regular
