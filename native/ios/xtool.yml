@@ -1,0 +1,6 @@
+version: 1
+# Placeholder id: change it before publishing to the App Store.
+bundleID: org.example.einbuergerungstest
+infoPath: Info.plist
+resources:
+  - Resources/path-configuration.json

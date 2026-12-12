@@ -64,6 +64,9 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
   chrome (header/footer are already hidden). Behaviour comes from the path configuration in
   `public/configurations/{android,ios}_v1.json` (keep both identical; bump to `_v2` for incompatible changes, apps in
   the wild still read `_v1`). The service worker is not registered inside the apps.
+- iOS app (`native/ios`, xtool + simbox on Linux, see `native/README.md`): `Resources/path-configuration.json` must be a
+  real copy of `public/configurations/ios_v1.json` (a symlink breaks installation; a test checks it). Don't put a server
+  address in `Info.plist` beyond the `localhost` default.
 - PWA: `app/views/pwa/` (manifest + service worker, routed in `config/routes.rb`), icons in `public/icon*`, service
   worker registered in `app/javascript/application.js`. It is progressive enhancement and only active on HTTPS or
   localhost. Bump `VERSION` in `service-worker.js` when its caching strategy changes. Answers (`?answer=`) and the

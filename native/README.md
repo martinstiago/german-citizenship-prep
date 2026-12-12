@@ -66,3 +66,38 @@ app: the Android WebView reports no viewport segments, even in the half-opened p
 wide layout on foldables. It is covered by the Chrome-based system tests (`test/system/responsive_test.rb`) and applies
 in Chrome-family browsers on dual-screen devices.
 
+## iOS
+
+A SwiftUI app hosting Hotwire Native's `HotwireTabBarController` (tabs Üben, Fragenkatalog, Probetest). It is a Swift
+package built with [xtool](https://github.com/xtool-org/xtool) (`xtool.yml`), so no Xcode project is needed. The server
+address is `HotwireBaseURL` in `ios/Info.plist` (default `http://localhost:3000`, which the iOS Simulator reaches;
+`NSAllowsLocalNetworking` permits plain HTTP to local hosts only). Use an `https://` address for anything else.
+`ios/Resources/path-configuration.json` is a copy of `public/configurations/ios_v1.json`; a test fails if the copies
+drift apart. (It must be a real file: a symlink makes the install fail.) The tab bar floats above the page on iOS, so
+Rails adds bottom padding for it (`native_ios_app?`).
+
+### Building and running on Linux with simbox
+
+[simbox](https://github.com/anshpay/simbox) runs Apple's own simulators on Linux. You supply `Xcode.xip` yourself
+(Apple ID download; Apple's licence ties Xcode and macOS to Apple hardware, which is your responsibility). After
+`simbox native setup-xcode`, `simbox native runtime fetch` and `simbox dev setup all` (see its README):
+
+```sh
+bin/dev                                           # repository root
+simbox dev build native/ios                       # native/ios/xtool/Einbuergerungstest.app
+simbox native boot iphone18                       # first boot takes a few minutes
+simbox native install iphone18 native/ios/xtool/Einbuergerungstest.app
+simbox native launch iphone18 org.example.einbuergerungstest   # the first launch can take a minute
+simbox native screenshot iphone18 --out shot.png
+```
+
+On Fedora 45 `simbox dev setup` failed building xtool, because Swift Build runs `/usr/sbin/ld -version_details` (macOS
+only). Building xtool by hand with `swift build -c release --build-system native -Xswiftc -use-ld=lld` worked around
+it; that flag must not be used for the app itself.
+
+### What has been checked
+
+iPhone 18 Pro simulator (iOS 27.2): launch, the three tabs, catalogue, opening a question, checking an answer
+("Richtig!"), Weiter twice (titles Frage 2 and Frage 3) and Back to the catalogue. Not checked: iPad, dark mode,
+rotation, a physical device, and the app icon (there is none yet). iOS has no dual-screen layout (that CSS is
+Chromium-only).

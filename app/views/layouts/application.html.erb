@@ -49,7 +49,7 @@
     </header>
     <% end %>
 
-    <main class="mx-auto w-full max-w-5xl flex-1 px-safe py-6 sm:py-8 md:max-w-6xl dual-screen:max-w-none dual-screen:px-0">
+    <main class="mx-auto w-full max-w-5xl flex-1 px-safe py-6 sm:py-8 md:max-w-6xl dual-screen:max-w-none dual-screen:px-0 <%= "pb-32" if native_ios_app? %>">
       <%= yield %>
     </main>
 

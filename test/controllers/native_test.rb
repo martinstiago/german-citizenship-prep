@@ -33,6 +33,19 @@ class NativeTest < ActionDispatch::IntegrationTest
     assert_select "[data-turbo-frame=question]", false
   end
 
+  test "only the iOS app gets room for its floating tab bar" do
+    ios = {"User-Agent" => "Einbuergerungstest; Hotwire Native iOS; Turbo Native iOS; bridge-components: []"}
+
+    get root_path, headers: ios
+    assert_select "main.pb-32"
+
+    get root_path, headers: NATIVE_UA
+    assert_select "main.pb-32", false
+
+    get root_path
+    assert_select "main.pb-32", false
+  end
+
   %w[android ios].each do |platform|
     test "the #{platform} path configuration is served as JSON with rules" do
       get "/configurations/#{platform}_v1.json"
@@ -44,6 +57,13 @@ class NativeTest < ActionDispatch::IntegrationTest
       assert config["rules"].all? { |rule| rule["patterns"].is_a?(Array) && rule["properties"].is_a?(Hash) }
       assert_equal false, config["rules"].find { |rule| rule["patterns"] == ["^/mock_test"] }.dig("properties", "pull_to_refresh_enabled")
     end
+  end
+
+  test "the apps bundle the same path configuration the server serves" do
+    served = Rails.public_path.join("configurations/ios_v1.json").read
+
+    assert_equal served, Rails.root.join("native/ios/Resources/path-configuration.json").read
+    assert_equal served, Rails.public_path.join("configurations/android_v1.json").read
   end
 
   test "both platforms share the same rules" do
