@@ -74,7 +74,7 @@ address is `HotwireBaseURL` in `ios/Info.plist` (default `http://localhost:3000`
 `NSAllowsLocalNetworking` permits plain HTTP to local hosts only). Use an `https://` address for anything else.
 `ios/Resources/path-configuration.json` is a copy of `public/configurations/ios_v1.json`; a test fails if the copies
 drift apart. (It must be a real file: a symlink makes the install fail.) The tab bar floats above the page on iOS, so
-Rails adds bottom padding for it (`native_ios_app?`).
+Rails adds bottom padding for it on iPhone and top padding on iPad (`native_main_class`); the app tells Rails it is on an iPad through the user agent prefix, because an iPad web view otherwise looks like a Mac.
 
 ### Building and running on Linux with simbox
 
@@ -103,6 +103,5 @@ app is open) and landscape (iPhone landscape is enabled in `Info.plist`, xtool's
 simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalogue with the topic sidebar, a question in
 dark mode, and landscape. Dark mode is switched with `simbox turbo env <device> --appearance dark`.
 
-Known: on the iPad the floating top tab bar partly covers the page's own heading on some pages (the tab already names
-the page). Not checked: a physical device, split view/Stage Manager, and the app icon (there is none yet). iOS has no
+Not checked: a physical device, split view/Stage Manager, and the app icon (there is none yet). iOS has no
 dual-screen layout (that CSS is Chromium-only).

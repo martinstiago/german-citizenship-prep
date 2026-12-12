@@ -34,7 +34,10 @@ private func configureHotwire() {
     Hotwire.loadPathConfiguration(from: sources)
 
     // The Rails app recognises the shell by this prefix (plus the "Hotwire Native iOS" part Hotwire adds).
-    Hotwire.config.applicationUserAgentPrefix = "Einbuergerungstest;"
+    // An iPad web view pretends to be a Mac, so say so: the iPad's tab bar floats over the top of the page and
+    // Rails makes room for it (`native_ipad_app?`).
+    let isPad = UIDevice.current.userInterfaceIdiom == .pad
+    Hotwire.config.applicationUserAgentPrefix = isPad ? "Einbuergerungstest; iPad;" : "Einbuergerungstest;"
     Hotwire.config.backButtonDisplayMode = .minimal
     #if DEBUG
     Hotwire.config.debugLoggingEnabled = true
