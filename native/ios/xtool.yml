@@ -1,6 +1,10 @@
 version: 1
-# Placeholder id: change it before publishing to the App Store.
-bundleID: org.example.einbuergerungstest
+# Permanent: this is the app's identity for AltStore/SideStore users. Never change it once released.
+bundleID: dev.tiago_araujo.einbuergerungstest
 infoPath: Info.plist
 resources:
   - Resources/path-configuration.json
+  - Resources/AppIcon60x60@2x.png
+  - Resources/AppIcon60x60@3x.png
+  - Resources/AppIcon76x76@2x~ipad.png
+  - Resources/AppIcon83.5x83.5@2x~ipad.png

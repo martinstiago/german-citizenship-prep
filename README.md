@@ -14,6 +14,20 @@ The question catalogue mirrors the official one at
 the 16 Bundesländer, with the original images. The catalogue "Stand" and when it was last verified are recorded
 in [`db/seeds/catalog.yml`](db/seeds/catalog.yml).
 
+## Install
+
+Use it in any browser, or install an app (all free; none of them is on an official store yet):
+
+- **Android**: download the signed APK from the [latest release](https://github.com/martinstiago/german-citizenship-prep/releases/latest)
+  (F-Droid is pending).
+- **iPhone / iPad**: apps outside the App Store need a sideloading tool. Install [AltStore](https://altstore.io) or
+  [SideStore](https://sidestore.io), then add this source and install the app from it:
+  `https://raw.githubusercontent.com/martinstiago/german-citizenship-prep/main/native/ios/altstore/source.json`.
+  The tool re-signs the app with your own free Apple ID, so Apple's limits apply: the app must be refreshed every 7 days
+  (SideStore can do that in the background) and a free account may sideload 3 apps. Requires iOS 17 or later.
+- **Home Screen web app (iOS and Android, no account, no expiry)**: open the site in Safari or Chrome and choose "Add to
+  Home Screen".
+
 ## Features
 
 - **Fragenkatalog**: browse all 460 questions, search by text or number, filter by Bundesland or subject, paginated.

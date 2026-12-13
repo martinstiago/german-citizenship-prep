@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# Builds the unsigned device IPA that AltStore / SideStore install (they re-sign it with the user's own Apple ID).
+#
+#   native/ios/bin/build-ipa https://your.host
+#
+# Output (git-ignored): native/ios/dist/einbuergerungstest-<version>.ipa and .ipa.sha256. The server address is a
+# build input and is never committed. Needs xtool and the Swift toolchain from simbox (`simbox dev setup`); this
+# script loads them through `simbox dev env`. Override the simbox location with SIMBOX.
+set -euo pipefail
+
+url="${1:-}"
+case "$url" in
+  https://?*) ;;
+  *) echo "usage: $0 https://your.host   (release builds must use HTTPS)" >&2; exit 64 ;;
+esac
+
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+if ! command -v swift >/dev/null 2>&1 || ! command -v xtool >/dev/null 2>&1; then
+  simbox="${SIMBOX:-$HOME/.local/share/simbox/venv/bin/simbox}"
+  export SIMBOX_HOME="${SIMBOX_HOME:-$HOME/.local/share/simbox/home}"
+  eval "$("$simbox" dev env)"
+fi
+
+rm -rf "$here/dist"
+BUILD="xtool dev build -c release --ipa" "$here/bin/build-release" "$url"
+
+python3 -I - "$here" "${url%/}" <<'PY'
+import hashlib, plistlib, re, shutil, struct, sys, zipfile
+from pathlib import Path
+from urllib.parse import urlparse
+
+here, url = Path(sys.argv[1]), sys.argv[2]
+ipa = next(here.joinpath("dist").glob("*.ipa"))
+expected_id = re.search(r"^bundleID:\s*(\S+)", (here / "xtool.yml").read_text(), re.M).group(1)
+
+def fail(message):
+    sys.exit(f"build-ipa: {message}")
+
+with zipfile.ZipFile(ipa) as z:
+    names = z.namelist()
+    apps = {n.split("/")[1] for n in names if n.startswith("Payload/") and n.count("/") >= 2}
+    if len(apps) != 1:
+        fail(f"expected one .app in Payload/, found {sorted(apps)}")
+    app = f"Payload/{apps.pop()}"
+    info = plistlib.loads(z.read(f"{app}/Info.plist"))
+    if info["CFBundleIdentifier"] != expected_id:
+        fail(f"bundle id {info['CFBundleIdentifier']} is not {expected_id}")
+    host = urlparse(info.get("HotwireBaseURL", "")).hostname
+    if not info.get("HotwireBaseURL", "").startswith("https://") or host in (None, "localhost", "127.0.0.1"):
+        fail("HotwireBaseURL must be a public https address")
+    if info["HotwireBaseURL"].rstrip("/") != url:
+        fail("HotwireBaseURL does not match the address given")
+    if any("_CodeSignature" in n or n.endswith("embedded.mobileprovision") for n in names):
+        fail("the IPA is signed; AltStore needs an unsigned one")
+    header = z.read(f"{app}/{info['CFBundleExecutable']}")[:8]
+    magic, cputype = struct.unpack("<II", header)
+    if magic != 0xFEEDFACF or cputype != 0x0100000C:
+        fail("the executable is not a 64-bit arm64 Mach-O")
+    icons = [n for n in names if re.search(r"/AppIcon[^/]*\.png$", n)]
+    if len(icons) < 4:
+        fail(f"app icons missing from the IPA ({len(icons)} found)")
+    version = info["CFBundleShortVersionString"]
+    build = info["CFBundleVersion"]
+    minos = info["MinimumOSVersion"]
+
+target = ipa.with_name(f"einbuergerungstest-{version}.ipa")
+shutil.move(ipa, target)
+digest = hashlib.sha256(target.read_bytes()).hexdigest()
+target.with_name(target.name + ".sha256").write_text(f"{digest}  {target.name}\n")
+print(f"OK {target.name}: {target.stat().st_size} bytes, version {version} ({build}), min iOS {minos}, sha256 {digest}")
+PY

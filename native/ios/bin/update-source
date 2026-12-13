@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# Adds (or replaces) the entry for a built IPA in altstore/source.json, newest version first, so the file is never
+# edited by hand. Run it after bin/build-ipa and before tagging:
+#
+#   native/ios/bin/update-source native/ios/dist/einbuergerungstest-1.0.0.ipa
+#
+# The download URL points at the GitHub release `ios-v<version>` of this repository (see "website" in source.json).
+set -euo pipefail
+
+ipa="${1:-}"
+[ -f "$ipa" ] || { echo "usage: $0 path/to/einbuergerungstest-<version>.ipa" >&2; exit 64; }
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+python3 -I - "$ipa" "$here/altstore/source.json" <<'PY'
+import datetime, json, plistlib, sys, zipfile
+from pathlib import Path
+
+ipa, source_path = Path(sys.argv[1]), Path(sys.argv[2])
+with zipfile.ZipFile(ipa) as z:
+    app = next(n for n in z.namelist() if n.endswith(".app/Info.plist"))
+    info = plistlib.loads(z.read(app))
+
+source = json.loads(source_path.read_text())
+entry = source["apps"][0]
+if info["CFBundleIdentifier"] != entry["bundleIdentifier"]:
+    sys.exit(f"update-source: IPA bundle id {info['CFBundleIdentifier']} differs from source.json")
+
+version = info["CFBundleShortVersionString"]
+repo = source["website"].rstrip("/")
+new = {
+    "version": version,
+    "buildVersion": info["CFBundleVersion"],
+    "date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+    "downloadURL": f"{repo}/releases/download/ios-v{version}/{ipa.name}",
+    "size": ipa.stat().st_size,
+    "minOSVersion": info["MinimumOSVersion"],
+}
+entry["versions"] = [new] + [v for v in entry["versions"] if v["version"] != version]
+source_path.write_text(json.dumps(source, ensure_ascii=False, indent=2) + "\n")
+print(f"source.json: {version} ({new['buildVersion']}), {new['size']} bytes -> {new['downloadURL']}")
+PY

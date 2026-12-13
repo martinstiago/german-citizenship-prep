@@ -1,0 +1,19 @@
+#!/usr/bin/env -S python3 -I
+"""Regenerates the loose app icon PNGs in Resources/ from public/icon.png (opaque, full-bleed: iOS rounds the corners).
+
+    native/ios/bin/make-icons
+"""
+from pathlib import Path
+from PIL import Image
+
+root = Path(__file__).resolve().parents[1]
+source = Image.open(root.parents[1] / "public" / "icon.png").convert("RGB")
+sizes = {
+    "AppIcon60x60@2x.png": 120,  # iPhone
+    "AppIcon60x60@3x.png": 180,
+    "AppIcon76x76@2x~ipad.png": 152,  # iPad
+    "AppIcon83.5x83.5@2x~ipad.png": 167,  # iPad Pro
+}
+for name, px in sizes.items():
+    source.resize((px, px), Image.LANCZOS).save(root / "Resources" / name, optimize=True)
+    print(f"Resources/{name} {px}x{px}")

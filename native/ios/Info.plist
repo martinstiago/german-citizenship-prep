@@ -4,6 +4,11 @@
 <dict>
     <key>CFBundleDisplayName</key>
     <string>Einbürgerungstest</string>
+    <!-- Bump both for every release; the git tag is ios-v<CFBundleShortVersionString>. -->
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
     <!-- The web app the shell loads. Debug default: the Rails dev server on this machine (the simulator shares
          localhost). Ship a build for a real server by changing this to its https:// address. -->
     <key>HotwireBaseURL</key>
@@ -13,6 +18,29 @@
     <dict>
         <key>NSAllowsLocalNetworking</key>
         <true/>
+    </dict>
+    <!-- Loose icon files in Resources/ (generate with bin/make-icons); no asset catalog needed. -->
+    <key>CFBundleIcons</key>
+    <dict>
+        <key>CFBundlePrimaryIcon</key>
+        <dict>
+            <key>CFBundleIconFiles</key>
+            <array>
+                <string>AppIcon60x60</string>
+            </array>
+        </dict>
+    </dict>
+    <key>CFBundleIcons~ipad</key>
+    <dict>
+        <key>CFBundlePrimaryIcon</key>
+        <dict>
+            <key>CFBundleIconFiles</key>
+            <array>
+                <string>AppIcon60x60</string>
+                <string>AppIcon76x76</string>
+                <string>AppIcon83.5x83.5</string>
+            </array>
+        </dict>
     </dict>
     <key>UILaunchScreen</key>
     <dict/>

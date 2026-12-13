@@ -15,7 +15,7 @@ so there is one file to edit. Rails detects the apps through their user agent (`
 web header and footer, since the apps have their own bar and tabs.
 
 The Android application id is `dev.tiago_araujo.einbuergerungstest`. It is permanent: never change it once an
-app is published. (The iOS bundle id is still the placeholder `org.example.einbuergerungstest`.)
+app is published. The iOS bundle id is the same and just as permanent (`native/ios/xtool.yml`).
 
 ## Which server the app talks to
 
@@ -105,13 +105,33 @@ bin/dev                                           # repository root
 simbox dev build native/ios                       # native/ios/xtool/Einbuergerungstest.app
 simbox native boot iphone18                       # first boot takes a few minutes
 simbox native install iphone18 native/ios/xtool/Einbuergerungstest.app
-simbox native launch iphone18 org.example.einbuergerungstest   # the first launch can take a minute
+simbox native launch iphone18 dev.tiago_araujo.einbuergerungstest   # the first launch can take a minute
 simbox native screenshot iphone18 --out shot.png
 ```
 
 On Fedora 45 `simbox dev setup` failed building xtool, because Swift Build runs `/usr/sbin/ld -version_details` (macOS
 only). Building xtool by hand with `swift build -c release --build-system native -Xswiftc -use-ld=lld` worked around
 it; that flag must not be used for the app itself.
+
+### Releasing the iOS app (free, AltStore / SideStore)
+
+Apple's App Store and TestFlight need a paid developer account, so iOS users sideload through
+[AltStore](https://altstore.io) or [SideStore](https://sidestore.io): they add the source
+`native/ios/altstore/source.json` (raw GitHub URL, see the root README) and their app re-signs the app with their own free
+Apple ID. So the IPA we publish is **unsigned** and the source lists the app's permissions (none).
+
+1. Bump `CFBundleShortVersionString` and `CFBundleVersion` in `ios/Info.plist`. The bundle id in `ios/xtool.yml` is
+   permanent.
+2. `native/ios/bin/build-ipa https://your.host` (loads xtool and Swift through `simbox dev env`; the address is a build
+   input, never committed). It builds a release IPA for a real device and checks it: bundle id, version, https address,
+   arm64, unsigned, icons present. Result: `native/ios/dist/einbuergerungstest-<version>.ipa` and `.sha256`.
+3. `native/ios/bin/update-source native/ios/dist/einbuergerungstest-<version>.ipa` adds the version (newest first) to
+   `ios/altstore/source.json`. Commit, push, then tag `ios-v<version>` (not `v...`: that is the Android scheme F-Droid
+   follows) and attach the IPA and its `.sha256` to a GitHub release of that tag.
+4. Check without logging in that the source file and the IPA URL both answer 200.
+
+Screenshots for the listing are in `ios/altstore/screenshots/` (simulator, against the live site). Icons are generated
+from `public/icon.png` by `bin/make-icons`.
 
 ### What has been checked
 
@@ -121,5 +141,6 @@ app is open) and landscape (iPhone landscape is enabled in `Info.plist`, xtool's
 simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalogue with the topic sidebar, a question in
 dark mode, and landscape. Dark mode is switched with `simbox turbo env <device> --appearance dark`.
 
-Not checked: a physical device, split view/Stage Manager, and the app icon (there is none yet). iOS has no
+Not checked: a physical device (so also installing through AltStore/SideStore and the 7-day refresh), and split
+view/Stage Manager. The app icon (loose PNGs, `bin/make-icons`) was checked on the simulator home screen. iOS has no
 dual-screen layout (that CSS is Chromium-only).

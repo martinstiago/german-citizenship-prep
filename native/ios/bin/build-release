@@ -4,7 +4,8 @@
 #
 #   native/ios/bin/build-release https://your.host
 #
-# The default builder is `simbox dev build` (simulator build on Linux). Override it with BUILD, for example
+# The default builder is `simbox dev build .` (simulator build on Linux). Override it with BUILD (the whole command,
+# run inside the copy), as bin/build-ipa does:
 #   BUILD="xtool dev build -c release --ipa" native/ios/bin/build-release https://your.host
 set -euo pipefail
 
@@ -31,7 +32,7 @@ with open(path, "wb") as f:
     plistlib.dump(info, f)
 PY
 
-(cd "$work/app" && ${BUILD:-simbox dev build} .)
+(cd "$work/app" && ${BUILD:-simbox dev build .})
 
 mkdir -p "$here/dist"
 cp -R "$work/app/xtool/." "$here/dist/"

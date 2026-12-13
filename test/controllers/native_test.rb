@@ -77,4 +77,38 @@ class NativeTest < ActionDispatch::IntegrationTest
 
     assert_equal android, ios
   end
+
+  # The AltStore/SideStore source (native/ios/altstore/source.json) is how iOS users get the app, so it must stay in
+  # step with the app itself, and must not leak private addresses.
+  test "the AltStore source matches the iOS app" do
+    source = JSON.parse(Rails.root.join("native/ios/altstore/source.json").read)
+    app = source["apps"].first
+    plist = Rails.root.join("native/ios/Info.plist").read
+    bundle_id = Rails.root.join("native/ios/xtool.yml").read[/^bundleID:\s*(\S+)/, 1]
+    version = plist[/CFBundleShortVersionString<\/key>\s*<string>([^<]+)</, 1]
+
+    assert_equal bundle_id, app["bundleIdentifier"]
+    assert_equal version, app["versions"].first["version"], "run native/ios/bin/update-source after bumping the version"
+    assert_equal({"entitlements" => [], "privacy" => {}}, app["appPermissions"])
+    assert app["versions"].all? { |v| v["downloadURL"].start_with?("https://github.com/") && v["size"].to_i > 0 }
+
+    urls = JSON.generate(source).scan(%r{https?://[^"\s]+})
+    assert urls.all? { |url| url.start_with?("https://") }, "all source URLs must be https"
+    assert_no_match(/localhost|127\.0\.0\.1|192\.168\.|10\.0\.2\.2/, JSON.generate(source))
+    app["screenshots"]["iphone"].each do |shot|
+      path = shot["imageURL"].sub(%r{\Ahttps://raw\.githubusercontent\.com/[^/]+/[^/]+/main/}, "")
+      assert Rails.root.join(path).file?, "#{path} is referenced by the source but missing"
+    end
+  end
+
+  test "the iOS app declares its icons and version" do
+    plist = Rails.root.join("native/ios/Info.plist").read
+    config = Rails.root.join("native/ios/xtool.yml").read
+
+    assert_match(/CFBundleVersion<\/key>\s*<string>\d+</, plist)
+    %w[AppIcon60x60@2x.png AppIcon60x60@3x.png AppIcon76x76@2x~ipad.png AppIcon83.5x83.5@2x~ipad.png].each do |icon|
+      assert_includes config, "Resources/#{icon}"
+      assert Rails.root.join("native/ios/Resources", icon).file?
+    end
+  end
 end
