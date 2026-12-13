@@ -3,6 +3,12 @@
 A practice app for the German naturalisation test ("Einbürgerungstest" / "Leben in Deutschland"), built as a
 better alternative to the official BAMF Online-Testcenter. The interface is in German.
 
+> **Disclaimer.** This is an independent, unofficial project. It is **not affiliated with, operated, reviewed or
+> endorsed by the Bundesamt für Migration und Flüchtlinge (BAMF)** or any other authority. All rights to the questions,
+> answers and images of the catalogue "Leben in Deutschland" belong to the BAMF. Everything is provided without
+> warranty; only the official test counts, so check [oet.bamf.de](https://oet.bamf.de/ords/oetut/f?p=514:1) for the
+> current catalogue.
+
 The question catalogue mirrors the official one at
 [oet.bamf.de](https://oet.bamf.de/ords/oetut/f?p=514:1): 300 general questions plus 10 questions for each of
 the 16 Bundesländer, with the original images. The catalogue "Stand" and when it was last verified are recorded
@@ -82,3 +88,11 @@ Keep the `RUBY_VERSION` in the `Dockerfile` equal to `.ruby-version`.
 
 Conventions, commands and the catalogue-sync rule are in [`AGENTS.md`](AGENTS.md) (`CLAUDE.md` points to it),
 which is written for coding agents but is just as useful for people.
+
+## Licence and rights
+
+The source code is © 2026 Tiago Araújo, released under the [MIT licence](LICENSE).
+The licence covers the code only, **not the question catalogue**: the questions, answers and images in `db/seeds/` and
+`app/assets/images/questions/` are taken from the public catalogue of the BAMF, who hold all rights to them. They are
+included to let you practise, remain subject to the BAMF's terms, and are not relicensed here. If you reuse this
+project, check that your use of the catalogue is permitted.

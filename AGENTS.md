@@ -36,6 +36,10 @@ For the product overview see `README.md`.
   SSL, HSTS, only that host, `/up` exempt). Needs the name to resolve to the server and ports 80 and 443 to reach it
   (router port forwarding; DNS-only record if Cloudflare hosts the DNS, never proxied). Without `APP_HOST` the app is
   plain HTTP. Never write the real host name into tracked files; docs use `your.host`.
+- Android release: see `native/README.md` ("Releasing the Android app"). The package id
+  `dev.tiago_araujo.einbuergerungstest` and the app's public web address are public by nature (store listing, F-Droid
+  metadata); the server's IP, SSH user and LAN addresses and all signing material stay private. The operator contact
+  shown on `/datenschutz` comes from `PRIVACY_CONTACT` (git-ignored `.envrc`, passed by `config/deploy.yml`).
 - `bin/kamal setup` once, then `bin/kamal deploy`. Needs local Docker + buildx and the git-ignored
   `config/master.key`. Commit first: the image is built from a clean git checkout.
 - `bin/kamal config` prints secrets: never show its output. Don't run `bin/kamal remove` without asking.

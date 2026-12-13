@@ -59,10 +59,9 @@
 
     <% unless hotwire_native_app? %>
     <footer class="border-t border-line bg-surface pb-[env(safe-area-inset-bottom)]">
-      <p class="mx-auto max-w-5xl px-safe py-4 text-sm text-ink-muted md:max-w-6xl">
-        <%= t("footer.source", stand: CATALOG_META["stand"]) %> ·
-        <%= link_to t("footer.source_link"), CATALOG_META["source_url"], class: "inline-flex items-center py-2 underline underline-offset-2 hover:text-accent pointer-coarse:min-h-11", rel: "noopener" %>
-      </p>
+      <div class="mx-auto max-w-5xl px-safe py-4 md:max-w-6xl">
+        <%= render "layouts/legal" %>
+      </div>
     </footer>
     <% end %>
   </body>

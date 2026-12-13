@@ -16,17 +16,38 @@ val copyPathConfiguration = tasks.register<Copy>("copyPathConfiguration") {
 }
 
 android {
-    namespace = "org.example.einbuergerungstest"
+    namespace = "dev.tiago_araujo.einbuergerungstest"
     compileSdk = 35
     buildToolsVersion = "35.0.0"
 
     defaultConfig {
-        // Placeholder id: change it (and namespace) before publishing to a store.
-        applicationId = "org.example.einbuergerungstest"
+        // Permanent once published: never change it.
+        applicationId = "dev.tiago_araujo.einbuergerungstest"
         minSdk = 28
         targetSdk = 35
+        // Bump both for every release: versionCode must grow, the git tag is v<versionName>.
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
+    }
+
+    // Signing keys never live in the repository. Without them (F-Droid, CI) the release APK is simply unsigned.
+    // Set RELEASE_KEYSTORE, RELEASE_KEYSTORE_PASSWORD, RELEASE_KEY_ALIAS (and optionally RELEASE_KEY_PASSWORD) in the
+    // environment, or the same names as properties in ~/.gradle/gradle.properties.
+    fun signingValue(name: String): String? = providers.environmentVariable(name).orNull ?: providers.gradleProperty(name).orNull
+    val releaseKeystore = signingValue("RELEASE_KEYSTORE")
+    if (releaseKeystore != null) {
+        signingConfigs.create("release") {
+            storeFile = file(releaseKeystore)
+            storePassword = signingValue("RELEASE_KEYSTORE_PASSWORD")
+            keyAlias = signingValue("RELEASE_KEY_ALIAS")
+            keyPassword = signingValue("RELEASE_KEY_PASSWORD") ?: signingValue("RELEASE_KEYSTORE_PASSWORD")
+        }
+    }
+
+    // F-Droid and reproducible builds: no Google dependency-metadata blob inside the APK.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     buildTypes {
@@ -37,6 +58,7 @@ android {
         release {
             isMinifyEnabled = false
             buildConfigField("String", "BASE_URL", "\"${configuredBaseUrl.orEmpty()}\"")
+            signingConfigs.findByName("release")?.let { signingConfig = it }
         }
     }
 

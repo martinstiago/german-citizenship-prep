@@ -14,5 +14,7 @@ Rails.application.routes.draw do
   resource :mock_test, only: [:new, :create, :show, :update]
   get "mock_test/result", to: "mock_tests#result", as: :mock_test_result
 
+  get "datenschutz", to: "pages#privacy", as: :privacy
+
   root "questions#home"
 end

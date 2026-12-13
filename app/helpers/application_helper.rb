@@ -20,4 +20,9 @@ module ApplicationHelper
       ""
     end
   end
+
+  # Links in the footer/legal text: underlined, and 44px tall on touch screens.
+  def legal_link_class
+    "inline-flex items-center py-2 underline underline-offset-2 hover:text-accent pointer-coarse:min-h-11"
+  end
 end

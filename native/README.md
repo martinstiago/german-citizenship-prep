@@ -14,8 +14,8 @@ Behaviour is driven by the **path configuration** the Rails app serves at `/conf
 so there is one file to edit. Rails detects the apps through their user agent (`hotwire_native_app?`) and leaves out the
 web header and footer, since the apps have their own bar and tabs.
 
-The application id `org.example.einbuergerungstest` is a placeholder. Change it (and the Kotlin `namespace`) before
-publishing to a store.
+The Android application id is `dev.tiago_araujo.einbuergerungstest`. It is permanent: never change it once an
+app is published. (The iOS bundle id is still the placeholder `org.example.einbuergerungstest`.)
 
 ## Which server the app talks to
 
@@ -50,13 +50,27 @@ Run it against your dev server:
 bin/dev                                   # in the repository root
 $ANDROID_HOME/emulator/emulator -avd <name> &
 $ANDROID_HOME/platform-tools/adb install -r app/build/outputs/apk/debug/app-debug.apk
-$ANDROID_HOME/platform-tools/adb shell am start -n org.example.einbuergerungstest/.MainActivity
+$ANDROID_HOME/platform-tools/adb shell am start -n dev.tiago_araujo.einbuergerungstest/.MainActivity
 ```
 
 Create emulators for a phone, a tablet and a foldable (`pixel_8`, `pixel_tablet`, `pixel_fold`) to see the responsive
 layouts (see below for what a foldable does and does not show).
 
 A signed release build needs your own keystore, which must never be committed (`*.jks` and `*.keystore` are ignored).
+
+### Releasing the Android app
+
+1. Bump `versionCode` (must grow) and `versionName` in `app/build.gradle.kts`, and add
+   `fastlane/metadata/android/de-DE/changelogs/<versionCode>.txt`.
+2. Put the signing data in `~/.gradle/gradle.properties` or the environment, never in the repository:
+   `RELEASE_KEYSTORE` (path), `RELEASE_KEYSTORE_PASSWORD`, `RELEASE_KEY_ALIAS`, optionally `RELEASE_KEY_PASSWORD`.
+   Without them the release APK is built unsigned (what F-Droid does). Back the keystore up offline: losing it means
+   no more updates.
+3. `./gradlew clean assembleRelease -Photwire.baseUrl=https://your.host`, then check it with
+   `apksigner verify --print-certs` and `aapt dump badging`. Two clean builds give the same checksum (reproducible).
+4. Commit, tag `v<versionName>`, push, and attach the APK and its SHA-256 to a GitHub release.
+5. F-Droid builds from the tag using its metadata file in `fdroiddata` (`subdir: native/android`,
+   `gradleprops: hotwire.baseUrl=https://your.host`). Store texts and screenshots live in `fastlane/metadata/android/`.
 
 ### What has been checked on the emulators
 

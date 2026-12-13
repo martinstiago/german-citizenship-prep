@@ -1,4 +1,4 @@
-package org.example.einbuergerungstest
+package dev.tiago_araujo.einbuergerungstest
 
 import android.content.Context
 import dev.hotwire.navigation.navigator.NavigatorConfiguration

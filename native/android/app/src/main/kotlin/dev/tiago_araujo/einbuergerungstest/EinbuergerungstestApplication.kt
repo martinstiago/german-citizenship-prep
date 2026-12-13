@@ -1,4 +1,4 @@
-package org.example.einbuergerungstest
+package dev.tiago_araujo.einbuergerungstest
 
 import android.app.Application
 import dev.hotwire.core.config.Hotwire

@@ -1,0 +1,22 @@
+<% content_for :title, t("pages.privacy.title") %>
+
+<article class="mx-auto max-w-3xl space-y-8">
+  <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("pages.privacy.heading") %></h1>
+  <p class="text-lg leading-relaxed text-ink-muted"><%= t("pages.privacy.intro") %></p>
+
+  <% t("pages.privacy.sections").each do |section| %>
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold"><%= section[:heading] %></h2>
+      <p class="leading-relaxed"><%= section[:body] %></p>
+    </section>
+  <% end %>
+
+  <section class="space-y-2">
+    <h2 class="text-xl font-semibold"><%= t("pages.privacy.contact_heading") %></h2>
+    <% if @contact %>
+      <p class="leading-relaxed"><%= @contact %></p>
+    <% else %>
+      <p class="leading-relaxed text-ink-muted"><%= t("pages.privacy.contact_missing") %></p>
+    <% end %>
+  </section>
+</article>

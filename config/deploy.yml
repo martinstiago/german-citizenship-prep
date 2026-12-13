@@ -46,6 +46,10 @@ env:
 <% unless ENV["APP_HOST"].to_s.empty? %>
     APP_HOST: <%= ENV["APP_HOST"] %>
 <% end %>
+<% unless ENV["PRIVACY_CONTACT"].to_s.empty? %><% require "json" %>
+    # Shown on /datenschutz as the person responsible (JSON string = valid YAML, whatever the characters).
+    PRIVACY_CONTACT: <%= ENV["PRIVACY_CONTACT"].to_json %>
+<% end %>
 
     # Set number of processes dedicated to Solid Queue (default: 1)
     # JOB_CONCURRENCY: 3

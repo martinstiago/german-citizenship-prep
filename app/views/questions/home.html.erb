@@ -62,5 +62,10 @@
     </div>
     <%= link_to t("questions.home.mock_submit"), new_mock_test_path, class: "rounded-xl bg-accent px-5 py-2.5 text-center font-semibold text-accent-ink hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" %>
   </section>
+
+  <% if hotwire_native_app? %>
+    <%# The apps have no web footer: keep the credit and the not-affiliated notice reachable. %>
+    <section class="border-t border-line pt-4"><%= render "layouts/legal" %></section>
+  <% end %>
   </div>
 </div>

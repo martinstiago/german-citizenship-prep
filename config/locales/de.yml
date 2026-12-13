@@ -10,6 +10,32 @@ de:
   footer:
     source: "Quelle: BAMF-Fragenkatalog „Leben in Deutschland“, Stand %{stand}"
     source_link: oet.bamf.de
+    privacy: Datenschutz
+  legal:
+    author: Tiago Araújo
+    author_url: https://github.com/martinstiago
+    source_code: Quellcode (MIT-Lizenz)
+    source_url: https://github.com/martinstiago/german-citizenship-prep
+    copyright_html: "© 2026 %{author} · %{source}"
+    disclaimer: "Unabhängiges Übungsangebot, nicht mit dem Bundesamt für Migration und Flüchtlinge (BAMF) verbunden und nicht von ihm betrieben, geprüft oder empfohlen. Alle Rechte an den Fragen, Antworten und Bildern des Katalogs „Leben in Deutschland“ liegen beim BAMF. Alle Angaben ohne Gewähr; maßgeblich ist der offizielle Test."
+  pages:
+    privacy:
+      title: Datenschutz
+      heading: Datenschutzerklärung
+      intro: "Kurz gesagt: Diese App und diese Website sammeln keine persönlichen Daten, zeigen keine Werbung und verwenden keine Analyse- oder Tracking-Dienste."
+      sections:
+        - heading: Was beim Aufruf passiert
+          body: "Beim Aufruf überträgt Ihr Gerät technisch bedingt seine IP-Adresse, die aufgerufene Adresse und den Browsertyp an den Server. Der Server schreibt diese Angaben in ein Betriebsprotokoll, um Fehler zu finden und Missbrauch abzuwehren. Sie werden nicht mit anderen Daten zusammengeführt und nicht an Dritte weitergegeben."
+        - heading: Cookies und lokale Daten
+          body: "Es wird ein einziges technisch notwendiges Sitzungs-Cookie gesetzt. Es merkt sich Ihr gewähltes Bundesland und den Stand des laufenden Probetests, damit dieser funktioniert. Es enthält keine Kennung, die Sie persönlich identifiziert, und endet mit dem Schließen des Browsers. Ihre Übungsantworten werden nicht gespeichert. Damit besuchte Seiten auch offline zur Verfügung stehen, legt der Browser sie in seinem eigenen Zwischenspeicher ab; dieser bleibt auf Ihrem Gerät."
+        - heading: Keine Drittanbieter
+          body: "Die Seite lädt keine Schriften, Skripte oder Bilder von anderen Servern. Es gibt keine Konten, keine Anmeldung und keine Formulare, in die Sie persönliche Angaben eintragen müssen."
+        - heading: Quelle der Fragen
+          body: "Die Fragen und Antworten stammen aus dem amtlichen Fragenkatalog „Leben in Deutschland“ des Bundesamts für Migration und Flüchtlinge (BAMF). Dieses Angebot ist nicht vom BAMF betrieben."
+        - heading: Ihre Rechte
+          body: "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Da keine Daten zu Ihrer Person gespeichert werden, ist die Auskunft in der Regel leer."
+      contact_heading: Verantwortlich
+      contact_missing: Für diese Installation ist keine Kontaktadresse hinterlegt.
   questions:
     home:
       title: Start
