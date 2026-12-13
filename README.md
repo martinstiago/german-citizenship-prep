@@ -25,6 +25,8 @@ Use it in any browser, or install an app (all free; none of them is on an offici
   `https://raw.githubusercontent.com/martinstiago/german-citizenship-prep/main/native/ios/altstore/source.json`.
   The tool re-signs the app with your own free Apple ID, so Apple's limits apply: the app must be refreshed every 7 days
   (SideStore can do that in the background) and a free account may sideload 3 apps. Requires iOS 17 or later.
+  On the iPhone you can also add the source with one tap: [AltStore / SideStore link](https://altdirect.app/?url=https://raw.githubusercontent.com/martinstiago/german-citizenship-prep/main/native/ios/altstore/source.json)
+  (a third-party redirect that opens the source in your sideloading app; GitHub does not allow `altstore://` links).
 - **Home Screen web app (iOS and Android, no account, no expiry)**: open the site in Safari or Chrome and choose "Add to
   Home Screen".
 
