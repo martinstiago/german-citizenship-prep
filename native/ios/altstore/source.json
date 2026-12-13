@@ -42,10 +42,10 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1",
+          "version": "1.0.2",
+          "buildVersion": "3",
           "date": "2026-12-13",
-          "downloadURL": "https://github.com/martinstiago/german-citizenship-prep/releases/download/ios-v1.0.0/einbuergerungstest-1.0.0.ipa",
+          "downloadURL": "https://github.com/martinstiago/german-citizenship-prep/releases/download/v1.0.2/einbuergerungstest-1.0.2.ipa",
           "size": 1123685,
           "minOSVersion": "17.0"
         }

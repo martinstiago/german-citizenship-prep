@@ -4,11 +4,11 @@
 <dict>
     <key>CFBundleDisplayName</key>
     <string>Einbürgerungstest</string>
-    <!-- Bump both for every release; the git tag is ios-v<CFBundleShortVersionString>. -->
+    <!-- Bump both for every release; same number as Android; the git tag is v<CFBundleShortVersionString>. -->
     <key>CFBundleShortVersionString</key>
-    <string>1.0.0</string>
+    <string>1.0.2</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>3</string>
     <!-- The web app the shell loads. Debug default: the Rails dev server on this machine (the simulator shares
          localhost). Ship a build for a real server by changing this to its https:// address. -->
     <key>HotwireBaseURL</key>

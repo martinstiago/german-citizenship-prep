@@ -75,8 +75,8 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
   the wild still read `_v1`). The service worker is not registered inside the apps.
 - iOS app (`native/ios`, xtool + simbox on Linux, see `native/README.md`): the bundle id in `xtool.yml` is permanent
   (users know the app by it). It is distributed free as an unsigned IPA through an AltStore/SideStore source
-  (`altstore/source.json`, updated only with `bin/update-source`; a test keeps it in step with `Info.plist`), tag
-  `ios-v<version>`. `Resources/path-configuration.json` must be a
+  (`altstore/source.json`, updated only with `bin/update-source`; a test keeps it in step with `Info.plist`), one GitHub
+  release `v<version>` carries the APK and the IPA (same version number on both platforms). `Resources/path-configuration.json` must be a
   real copy of `public/configurations/ios_v1.json` (a symlink breaks installation; a test checks it). Don't put a server
   address in `Info.plist` beyond the `localhost` default.
 - PWA: `app/views/pwa/` (manifest + service worker, routed in `config/routes.rb`), icons in `public/icon*`, service

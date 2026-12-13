@@ -1,0 +1,1 @@
+Erste Version für iOS (AltStore/SideStore), Fehlerbehebungen und Verbesserungen.

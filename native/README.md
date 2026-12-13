@@ -120,14 +120,14 @@ Apple's App Store and TestFlight need a paid developer account, so iOS users sid
 `native/ios/altstore/source.json` (raw GitHub URL, see the root README) and their app re-signs the app with their own free
 Apple ID. So the IPA we publish is **unsigned** and the source lists the app's permissions (none).
 
-1. Bump `CFBundleShortVersionString` and `CFBundleVersion` in `ios/Info.plist`. The bundle id in `ios/xtool.yml` is
+1. Bump `CFBundleShortVersionString` (same as the Android `versionName`) and `CFBundleVersion` (same as `versionCode`) in `ios/Info.plist`. The bundle id in `ios/xtool.yml` is
    permanent.
 2. `native/ios/bin/build-ipa https://your.host` (loads xtool and Swift through `simbox dev env`; the address is a build
    input, never committed). It builds a release IPA for a real device and checks it: bundle id, version, https address,
    arm64, unsigned, icons present. Result: `native/ios/dist/einbuergerungstest-<version>.ipa` and `.sha256`.
 3. `native/ios/bin/update-source native/ios/dist/einbuergerungstest-<version>.ipa` adds the version (newest first) to
-   `ios/altstore/source.json`. Commit, push, then tag `ios-v<version>` (not `v...`: that is the Android scheme F-Droid
-   follows) and attach the IPA and its `.sha256` to a GitHub release of that tag.
+   `ios/altstore/source.json`. Commit, push, then tag `v<version>`: one release per version carries both the signed APK (F-Droid follows
+   these tags) and the IPA with their `.sha256` files and `source.json`. Both apps use the same version number.
 4. Check without logging in that the source file and the IPA URL both answer 200.
 
 Screenshots for the listing are in `ios/altstore/screenshots/` (simulator, against the live site). Icons are generated
