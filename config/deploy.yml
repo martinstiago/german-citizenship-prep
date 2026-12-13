@@ -19,10 +19,16 @@ servers:
 ssh:
   user: <%= ENV.fetch("KAMAL_SSH_USER", "root") %>
 
-# Plain HTTP on port 80 (private network). For HTTPS via Let's Encrypt set `ssl: true` and `host: <domain>`
-# (needs a public domain and ports 80/443 forwarded to the server).
+# With APP_HOST set (the public host name, e.g. in your git-ignored .envrc) kamal-proxy serves HTTPS on 443 with a
+# Let's Encrypt certificate it requests and renews itself. That needs the name to resolve to this server and ports
+# 80 and 443 to reach it. Without APP_HOST the app is served as plain HTTP on port 80 (private network).
 proxy:
+<% if ENV["APP_HOST"].to_s.empty? %>
   ssl: false
+<% else %>
+  ssl: true
+  host: <%= ENV["APP_HOST"] %>
+<% end %>
 
 # A registry on localhost makes Kamal start a temporary local registry and push the image there;
 # the server pulls it through an SSH tunnel. No account or token needed for a single server.
@@ -37,6 +43,9 @@ env:
     # Run the Solid Queue Supervisor inside the web server's Puma process to do jobs.
     # When you start using multiple servers, you should split out job processing to a dedicated machine.
     SOLID_QUEUE_IN_PUMA: true
+<% unless ENV["APP_HOST"].to_s.empty? %>
+    APP_HOST: <%= ENV["APP_HOST"] %>
+<% end %>
 
     # Set number of processes dedicated to Solid Queue (default: 1)
     # JOB_CONCURRENCY: 3

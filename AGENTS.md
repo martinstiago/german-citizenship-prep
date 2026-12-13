@@ -31,6 +31,11 @@ For the product overview see `README.md`.
 - Kamal to a single Docker host, HTTP only, local registry (`localhost:5555`). The target is read from the
   environment (`KAMAL_SERVER`, optional `KAMAL_SSH_USER`); ask the user for them, and **never write server
   addresses, usernames or other personal/infrastructure details into the repo, docs or commits** (it is open source).
+- HTTPS: with `APP_HOST` set (public host name, in the git-ignored `.envrc` next to `KAMAL_SERVER`) kamal-proxy serves
+  HTTPS with its own Let's Encrypt certificate and Rails enforces it (`config/environments/production.rb`: assume/force
+  SSL, HSTS, only that host, `/up` exempt). Needs the name to resolve to the server and ports 80 and 443 to reach it
+  (router port forwarding; DNS-only record if Cloudflare hosts the DNS, never proxied). Without `APP_HOST` the app is
+  plain HTTP. Never write the real host name into tracked files; docs use `your.host`.
 - `bin/kamal setup` once, then `bin/kamal deploy`. Needs local Docker + buildx and the git-ignored
   `config/master.key`. Commit first: the image is built from a clean git checkout.
 - `bin/kamal config` prints secrets: never show its output. Don't run `bin/kamal remove` without asking.

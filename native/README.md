@@ -26,6 +26,10 @@ The address is a build setting, never stored in the repository.
 - **Any other server**: pass `-Photwire.baseUrl=https://your.host` or set `hotwire.baseUrl=...` in your own
   `~/.gradle/gradle.properties`.
 - **Release builds** need an `https://` address and refuse to build without one.
+Android needs nothing committed: `./gradlew assembleRelease -Photwire.baseUrl=https://your.host` (plus your own signing
+keystore). For iOS use `native/ios/bin/build-release https://your.host`, which patches `HotwireBaseURL` in a temporary
+copy of the project and leaves `Info.plist` (default `http://localhost:3000`) untouched; the result lands in the
+git-ignored `native/ios/dist/`. Serving the app over HTTPS is described in `AGENTS.md` (Deployment, `APP_HOST`).
 
 ## Android
 

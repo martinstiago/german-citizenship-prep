@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Builds the iOS app for a given server without touching the repository: copies the project to a temporary directory,
+# sets HotwireBaseURL in that copy's Info.plist, builds it and copies the result to native/ios/dist/ (git-ignored).
+#
+#   native/ios/bin/build-release https://your.host
+#
+# The default builder is `simbox dev build` (simulator build on Linux). Override it with BUILD, for example
+#   BUILD="xtool dev build -c release --ipa" native/ios/bin/build-release https://your.host
+set -euo pipefail
+
+url="${1:-}"
+case "$url" in
+  https://?*) ;;
+  *) echo "usage: $0 https://your.host   (release builds must use HTTPS)" >&2; exit 64 ;;
+esac
+
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+work="$(mktemp -d)"
+trap 'rm -rf "$work"' EXIT
+
+mkdir "$work/app"
+tar -C "$here" --exclude=.build --exclude=.swiftpm --exclude=xtool --exclude=dist --exclude=.bsp -cf - . | tar -C "$work/app" -xf -
+
+python3 -I - "$work/app/Info.plist" "${url%/}" <<'PY'
+import plistlib, sys
+path, url = sys.argv[1:3]
+with open(path, "rb") as f:
+    info = plistlib.load(f)
+info["HotwireBaseURL"] = url
+with open(path, "wb") as f:
+    plistlib.dump(info, f)
+PY
+
+(cd "$work/app" && ${BUILD:-simbox dev build} .)
+
+mkdir -p "$here/dist"
+cp -R "$work/app/xtool/." "$here/dist/"
+echo "Built for $url into native/ios/dist/"

@@ -4,3 +4,4 @@ xtool/
 *.ipa
 *.app
 .bsp/
+dist/
