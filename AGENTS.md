@@ -29,8 +29,8 @@ For the product overview see `README.md`.
 ## GitHub automation and protection
 
 - `.github/dependabot.yml`: weekly grouped updates (gems, Actions, Docker, Gradle, Swift) with a 7-day cooldown; security
-  updates are not delayed. Minor and patch gem PRs merge themselves once the required checks pass; review the rest.
-  Merging does not deploy.
+  updates are not delayed. Minor and patch gem, Gradle and Docker PRs merge themselves once the required checks pass;
+  review the rest (majors, Swift, Actions). Merging does not deploy.
 - Workflows are locked in `.github/workflows/actions.lock`. After changing any `uses:` run `gh actions-lock`
   (`gh extension install github/gh-actions-lock`) and commit the lockfile; never edit it by hand.
 - A new action from outside GitHub must also be added to the repository's allowed actions (Settings > Actions).

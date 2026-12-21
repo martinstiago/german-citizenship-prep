@@ -6,7 +6,8 @@ on:
   push:
     branches: [ main ]
   schedule:
-    - cron: "41 4 * * 1"
+    # Daily: merges made by the auto-merge workflow don't trigger the push event.
+    - cron: "41 4 * * *"
   workflow_dispatch:
 
 permissions:
