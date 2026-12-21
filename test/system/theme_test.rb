@@ -49,4 +49,17 @@ class ThemeTest < ApplicationSystemTestCase
     emulate_color_scheme("dark")
     assert_no_selector "html.dark"
   end
+
+  test "the browser bar color follows the theme, also after navigating" do
+    emulate_color_scheme("light")
+    visit root_path
+    assert_selector "meta[name='theme-color'][content='#f5f5f4']", visible: :all
+
+    find("button[data-action='theme#toggle']").click
+    assert_selector "meta[name='theme-color'][content='#1e2939']", visible: :all
+
+    find("header a[href='/questions']").click
+    assert_current_path questions_path
+    assert_selector "meta[name='theme-color'][content='#1e2939']", visible: :all
+  end
 end
