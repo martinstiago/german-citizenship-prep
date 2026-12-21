@@ -46,6 +46,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4.39.7
