@@ -58,6 +58,9 @@ updates:
       default-days: 7
       semver-major-days: 30
     groups:
+      # These only build together (each Android Gradle plugin needs a matching Gradle), majors included.
+      android-build-tools:
+        patterns: ["com.android.*", "gradle-wrapper", "org.jetbrains.kotlin*"]
       gradle:
         update-types: [minor, patch]
       gradle-security:

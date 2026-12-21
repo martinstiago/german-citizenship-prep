@@ -2,23 +2,38 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
 }
 
 // The web app the shell loads: -Photwire.baseUrl=... or hotwire.baseUrl in ~/.gradle/gradle.properties.
 val configuredBaseUrl: String? = providers.gradleProperty("hotwire.baseUrl").orNull?.trimEnd('/')
 
 // One source of truth for navigation rules: the file the Rails app serves at /configurations/android_v1.json.
-val copyPathConfiguration = tasks.register<Copy>("copyPathConfiguration") {
-    from(rootProject.file("../../public/configurations/android_v1.json"))
-    rename { "path-configuration.json" }
-    into(layout.buildDirectory.dir("generated/pathConfiguration/json"))
+abstract class CopyPathConfiguration : DefaultTask() {
+    @get:InputFile
+    abstract val source: RegularFileProperty
+
+    @get:OutputDirectory
+    abstract val assets: DirectoryProperty
+
+    @TaskAction
+    fun copy() {
+        source.get().asFile.copyTo(assets.file("json/path-configuration.json").get().asFile, overwrite = true)
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        val name = variant.name.replaceFirstChar { it.uppercase() }
+        val copy = tasks.register<CopyPathConfiguration>("copy${name}PathConfiguration") {
+            source.set(rootProject.file("../../public/configurations/android_v1.json"))
+        }
+        variant.sources.assets?.addGeneratedSourceDirectory(copy, CopyPathConfiguration::assets)
+    }
 }
 
 android {
     namespace = "dev.tiago_araujo.einbuergerungstest"
     compileSdk = 35
-    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         // Permanent once published: never change it.
@@ -71,12 +86,6 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-
-    sourceSets {
-        named("main") {
-            assets.srcDir(layout.buildDirectory.dir("generated/pathConfiguration"))
-        }
-    }
 }
 
 kotlin {
@@ -84,8 +93,6 @@ kotlin {
         jvmTarget.set(JvmTarget.JVM_17)
     }
 }
-
-tasks.named("preBuild") { dependsOn(copyPathConfiguration) }
 
 // Release builds need a real HTTPS address; fail early instead of shipping an app that cannot connect.
 tasks.matching { it.name == "preReleaseBuild" }.configureEach {
@@ -99,6 +106,6 @@ tasks.matching { it.name == "preReleaseBuild" }.configureEach {
 dependencies {
     implementation("dev.hotwire:core:1.4.1")
     implementation("dev.hotwire:navigation-fragments:1.4.1")
-    implementation("com.google.android.material:material:1.12.0")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    implementation("com.google.android.material:material:1.14.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 }

@@ -34,7 +34,7 @@ git-ignored `native/ios/dist/`. Serving the app over HTTPS is described in `AGEN
 ## Android
 
 Needs JDK 17 to 21 (Gradle 9 and the Android Gradle Plugin do not support newer JDKs yet) and the Android SDK
-(platform 35, build-tools 35.0.0, platform-tools; the emulator and a system image to run it).
+(platform 35, build-tools 36.0.0, platform-tools; the emulator and a system image to run it).
 
 ```sh
 export JAVA_HOME=/path/to/jdk-21 ANDROID_HOME=$HOME/Android/Sdk
