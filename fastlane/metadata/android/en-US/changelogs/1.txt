@@ -1,1 +1,1 @@
-First release: question catalogue, practice and mock test.
+First release: question catalog, practice and mock test.
