@@ -1,0 +1,70 @@
+# Advanced setup: the default setup can't build the Android and iOS apps.
+name: CodeQL
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: "23 4 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: actions, build-mode: none, os: ubuntu-latest }
+          - { language: javascript-typescript, build-mode: none, os: ubuntu-latest }
+          - { language: ruby, build-mode: none, os: ubuntu-latest }
+          - { language: java-kotlin, build-mode: manual, os: ubuntu-latest }
+          - { language: swift, build-mode: manual, os: macos-latest }
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Java
+        if: matrix.language == 'java-kotlin'
+        uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+          queries: security-extended
+
+      - name: Build the Android app
+        if: matrix.language == 'java-kotlin'
+        working-directory: native/android
+        run: ./gradlew assembleDebug --no-daemon --no-build-cache
+
+      - name: Build the iOS app
+        if: matrix.language == 'swift'
+        working-directory: native/ios
+        run: xcodebuild build -scheme Einbuergerungstest -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO
+
+      - name: Analyze
+        uses: github/codeql-action/analyze@v4.39.7
+        with:
+          category: "/language:${{ matrix.language }}"

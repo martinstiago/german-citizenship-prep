@@ -1,0 +1,37 @@
+# Sends the resolved Gradle dependencies (including transitive ones) to the dependency graph, so Dependabot
+# alerts cover them. Ruby, Swift and Actions dependencies are read from the repository by GitHub itself.
+name: Dependency submission
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gradle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Java
+        uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Submit Gradle dependencies
+        uses: gradle/actions/dependency-submission@v6.5.0
+        with:
+          build-root-directory: native/android
+          cache-provider: basic

@@ -98,7 +98,7 @@ Put the two `export` lines in your shell profile or a git-ignored `.envrc` so th
 
 The database lives in the `german_citizenship_prep_storage` volume and is seeded when it is first created. After
 changing catalogue data, run `bin/kamal app exec "bin/rails catalog:import"`.
-Keep the `RUBY_VERSION` in the `Dockerfile` equal to `.ruby-version`.
+Keep the Ruby version in the `Dockerfile`'s `FROM` line equal to `.ruby-version` (a test checks it).
 
 ## Contributing and AI agents
 
