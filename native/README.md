@@ -68,7 +68,8 @@ A signed release build needs your own keystore, which must never be committed (`
    no more updates.
 3. `./gradlew clean assembleRelease -Photwire.baseUrl=https://your.host`, then check it with
    `apksigner verify --print-certs` and `aapt dump badging`. Two clean builds give the same checksum (reproducible).
-4. Commit, tag `v<versionName>`, push, and attach the APK and its SHA-256 to a GitHub release.
+4. Commit, tag `v<versionName>`, push, and create a **draft** GitHub release with the APK and its SHA-256. Releases are
+   immutable: publish only when every file is attached (the IPA too, see below), nothing can be added afterwards.
 5. F-Droid builds from the tag using its metadata file in `fdroiddata` (`subdir: native/android`,
    `gradleprops: hotwire.baseUrl=https://your.host`). Store texts and screenshots live in `fastlane/metadata/android/`.
 
@@ -127,7 +128,7 @@ Apple ID. So the IPA we publish is **unsigned** and the source lists the app's p
    arm64, unsigned, icons present. Result: `native/ios/dist/einbuergerungstest-<version>.ipa` and `.sha256`.
 3. `native/ios/bin/update-source native/ios/dist/einbuergerungstest-<version>.ipa` adds the version (newest first) to
    `ios/altstore/source.json`. Commit, push, then tag `v<version>`: one release per version carries both the signed APK (F-Droid follows
-   these tags) and the IPA with their `.sha256` files and `source.json`. Both apps use the same version number.
+   these tags) and the IPA with their `.sha256` files and `source.json`, attached to the draft before it is published. Both apps use the same version number.
 4. Check without logging in that the source file and the IPA URL both answer 200.
 
 Screenshots for the listing are in `ios/altstore/screenshots/` (simulator, against the live site). Icons are generated

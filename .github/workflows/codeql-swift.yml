@@ -1,0 +1,46 @@
+# Separate from codeql.yml: it needs a macOS runner, which can take long to get, so pull requests don't wait for it.
+name: CodeQL Swift
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: "53 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-swift-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    name: Analyze (swift)
+    runs-on: macos-26
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4.39.7
+        with:
+          languages: swift
+          build-mode: manual
+          queries: security-extended
+
+      - name: Build the iOS app
+        working-directory: native/ios
+        run: xcodebuild build -scheme Einbuergerungstest -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO
+
+      - name: Analyze
+        uses: github/codeql-action/analyze@v4.39.7
+        with:
+          category: "/language:swift"
