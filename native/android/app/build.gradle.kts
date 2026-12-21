@@ -99,6 +99,6 @@ tasks.matching { it.name == "preReleaseBuild" }.configureEach {
 dependencies {
     implementation("dev.hotwire:core:1.4.1")
     implementation("dev.hotwire:navigation-fragments:1.4.1")
-    implementation("com.google.android.material:material:1.12.0")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
+    implementation("com.google.android.material:material:1.14.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 }
