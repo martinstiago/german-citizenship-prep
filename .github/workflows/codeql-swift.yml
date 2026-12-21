@@ -13,7 +13,9 @@ permissions:
 
 concurrency:
   group: codeql-swift-${{ github.ref }}
-  cancel-in-progress: true
+  # A cancelled CodeQL job uploads a failed analysis, which the Security tab reports as a configuration error. Let the
+  # running scan finish; only the newest waiting one is kept.
+  cancel-in-progress: false
 
 jobs:
   analyze:
