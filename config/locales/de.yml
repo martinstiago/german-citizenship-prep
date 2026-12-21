@@ -1,12 +1,31 @@
 de:
+  language_name: Deutsch
   app:
     name: Einbürgerungstest-Training
     short_name: Einbürgerungstest
+    description: Üben Sie den Einbürgerungstest mit dem offiziellen BAMF-Fragenkatalog.
   nav:
+    label: Hauptnavigation
     catalogue: Fragenkatalog
     mock_test: Probetest
+  native:
+    tab_home: Üben
+    tab_catalogue: Fragenkatalog
+    tab_mock_test: Probetest
+  language:
+    label: Sprache
+    search: Sprachen suchen
+    suggested: Vorschläge
+    all: Alle Sprachen
+    no_match: Keine Sprache gefunden
+    questions_stay_german: Die Fragen und Antworten sind immer auf Deutsch, wie im echten Test.
   theme:
     toggle: Helles oder dunkles Design wechseln
+  offline:
+    title: Offline
+    heading: Keine Verbindung
+    body: Diese Seite wurde noch nicht geladen und ist offline nicht verfügbar. Bereits besuchte Fragen funktionieren auch ohne Internet.
+    home: Zur Startseite
   footer:
     source: "Quelle: BAMF-Fragenkatalog „Leben in Deutschland“, Stand %{stand}"
     source_link: oet.bamf.de
@@ -18,6 +37,24 @@ de:
     source_url: https://github.com/martinstiago/german-citizenship-prep
     copyright_html: "© 2026 %{author} · %{source}"
     disclaimer: "Unabhängiges Übungsangebot, nicht mit dem Bundesamt für Migration und Flüchtlinge (BAMF) verbunden und nicht von ihm betrieben, geprüft oder empfohlen. Alle Rechte an den Fragen, Antworten und Bildern des Katalogs „Leben in Deutschland“ liegen beim BAMF. Alle Angaben ohne Gewähr; maßgeblich ist der offizielle Test."
+  areas:
+    democracy: Leben in der Demokratie
+    history: Geschichte und Verantwortung
+    people: Mensch und Gesellschaft
+    state: Bundesland
+  topics_names:
+    grundrechte: Grundgesetz und Grundrechte
+    wahlen: Wahlen und Parteien
+    staat: Staatsaufbau und Verfassungsorgane
+    recht: Rechtsstaat und Gerichte
+    europa: Europa und Internationales
+    nationalsozialismus: Nationalsozialismus und Weltkrieg
+    nachkriegszeit: Nachkriegszeit, DDR und Wiedervereinigung
+    judentum: Jüdisches Leben und Verantwortung für Israel
+    wirtschaft: Arbeit, Wirtschaft und Sozialstaat
+    gesellschaft: Familie, Alltag und Zusammenleben
+    religion: Religion, Feste und Kultur
+    landeskunde: Bundesland-Fragen
   pages:
     privacy:
       title: Datenschutz
@@ -27,7 +64,7 @@ de:
         - heading: Was beim Aufruf passiert
           body: "Beim Aufruf überträgt Ihr Gerät technisch bedingt seine IP-Adresse, die aufgerufene Adresse und den Browsertyp an den Server. Der Server schreibt diese Angaben in ein Betriebsprotokoll, um Fehler zu finden und Missbrauch abzuwehren. Sie werden nicht mit anderen Daten zusammengeführt und nicht an Dritte weitergegeben."
         - heading: Cookies und lokale Daten
-          body: "Es wird ein einziges technisch notwendiges Sitzungs-Cookie gesetzt. Es merkt sich Ihr gewähltes Bundesland und den Stand des laufenden Probetests, damit dieser funktioniert. Es enthält keine Kennung, die Sie persönlich identifiziert, und endet mit dem Schließen des Browsers. Ihre Übungsantworten werden nicht gespeichert. Damit besuchte Seiten auch offline zur Verfügung stehen, legt der Browser sie in seinem eigenen Zwischenspeicher ab; dieser bleibt auf Ihrem Gerät."
+          body: "Ein technisch notwendiges Sitzungs-Cookie merkt sich Ihr gewähltes Bundesland und den Stand des laufenden Probetests, damit dieser funktioniert; es endet mit dem Schließen des Browsers. Wenn Sie eine Sprache wählen, merkt sich ein zweites Cookie diese Wahl für ein Jahr. Keines der Cookies identifiziert Sie persönlich. Ihre Übungsantworten werden nicht gespeichert. Damit besuchte Seiten auch offline zur Verfügung stehen, legt der Browser sie in seinem eigenen Zwischenspeicher ab; dieser bleibt auf Ihrem Gerät."
         - heading: Keine Drittanbieter
           body: "Die Seite lädt keine Schriften, Skripte oder Bilder von anderen Servern. Es gibt keine Konten, keine Anmeldung und keine Formulare, in die Sie persönliche Angaben eintragen müssen."
         - heading: Quelle der Fragen
@@ -44,23 +81,19 @@ de:
       topics_heading: Nach Thema
       topics_hint: Jede allgemeine Frage gehört zu einem Thema.
       all_questions: Alle Fragen
-      all_questions_hint:
-        one: "%{count} Frage in einer Liste"
-        other: "%{count} Fragen in einer Liste"
-      topic_count:
-        one: "%{count} Frage"
-        other: "%{count} Fragen"
+      all_questions_hint: "Fragen in einer Liste: %{count}"
+      topic_count: "Fragen: %{count}"
       state_heading: Nach Bundesland
       state_hint: "Jedes Bundesland hat 10 eigene Fragen. Sie erscheinen nur, wenn Sie ein Bundesland wählen."
       mock_heading: Probetest
-      mock_hint: "%{total} Fragen unter Prüfungsbedingungen. Das Ergebnis gibt es erst am Ende."
+      mock_hint: "Ein Test unter Prüfungsbedingungen. Anzahl der Fragen: %{total}. Das Ergebnis gibt es erst am Ende."
       mock_submit: Probetest starten
     index:
       title: Fragenkatalog
       heading: Fragenkatalog
       mock_test: Probetest starten
       empty: Keine Treffer.
-      showing: "Zeige %{from}–%{to} von %{total} Fragen"
+      showing: "Zeige %{from}–%{to} von %{total}"
       active_filters: Aktive Filter
       query_chip: "Suche: %{query}"
       remove_filter: entfernen
@@ -100,16 +133,14 @@ de:
     new:
       title: Probetest
       heading: Probetest
-      intro: "Der Probetest besteht aus %{total} Fragen: %{general} allgemeinen Fragen und %{state} Fragen zu Ihrem Bundesland. Sie erhalten erst am Ende das Ergebnis."
+      intro: "Anzahl der Fragen im Probetest: %{total} (allgemein: %{general}, zu Ihrem Bundesland: %{state}). Sie erhalten erst am Ende das Ergebnis."
       state_label: Bundesland
       state_prompt: Bundesland wählen
       submit: Probetest starten
     show:
       title: "Probetest, Frage %{position}"
       position: "Frage %{position} von %{total}"
-      answered:
-        one: "%{count} beantwortet"
-        other: "%{count} beantwortet"
+      answered: "Beantwortet: %{count}"
       previous: Zurück
       save_next: Speichern und weiter
       finish: Speichern und auswerten
@@ -119,9 +150,7 @@ de:
       heading: Ergebnis
       score: "%{score} von %{total} richtig"
       pass_mark: "Bestanden ab %{pass_mark} von %{total} richtigen Antworten"
-      missed:
-        one: "%{count} Frage falsch oder unbeantwortet"
-        other: "%{count} Fragen falsch oder unbeantwortet"
+      missed: "Falsch oder unbeantwortet: %{count}"
       perfect: Alle Fragen richtig beantwortet.
       position: "Frage %{position} · %{section}"
       your_answer: Ihre Antwort

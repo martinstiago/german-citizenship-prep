@@ -47,8 +47,8 @@ class QuestionsControllerTest < ActionDispatch::IntegrationTest
 
   test "Bundesland tags sit in the sidebar next to the subjects" do
     get questions_url
-    assert_select "nav[aria-label=Themen] a[href=?]", questions_path(tag: "berlin")
-    assert_select "nav[aria-label=Themen] a[href=?]", questions_path(tag: "wahlen")
+    assert_select "nav[aria-label=Topics] a[href=?]", questions_path(tag: "berlin")
+    assert_select "nav[aria-label=Topics] a[href=?]", questions_path(tag: "wahlen")
     assert_select "select[name=state]", count: 0
   end
 
@@ -88,18 +88,18 @@ class QuestionsControllerTest < ActionDispatch::IntegrationTest
 
     get questions_url
     assert_select "ol > li", count: 25
-    assert_select "nav[aria-label=Seiten] a[rel=next]"
+    assert_select "nav[aria-label=Pages] a[rel=next]"
 
     get questions_url(page: 2)
     assert_select "ol > li", count: 2
-    assert_select "nav[aria-label=Seiten] a[rel=prev]"
+    assert_select "nav[aria-label=Pages] a[rel=prev]"
   end
 
   test "index keeps filters in pagination links" do
     (100..126).each { |number| create_question(number: number) }
 
     get questions_url(q: "Frage", page: 1)
-    assert_select "nav[aria-label=Seiten] a[rel=next][href*=?]", "q=Frage"
+    assert_select "nav[aria-label=Pages] a[rel=next][href*=?]", "q=Frage"
   end
 
   test "index clamps pages beyond the last one" do
@@ -131,7 +131,7 @@ class QuestionsControllerTest < ActionDispatch::IntegrationTest
     get question_url(questions(:general_one), answer: 2)
     assert_response :success
     assert_select "[data-result=correct]", count: 1
-    assert_select "[role=status]", text: "Richtig!"
+    assert_select "[role=status]", text: "Correct!"
   end
 
   test "show with a wrong answer reveals the correct one" do

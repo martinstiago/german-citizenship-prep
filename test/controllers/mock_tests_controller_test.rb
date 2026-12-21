@@ -57,7 +57,7 @@ class MockTestsControllerTest < ActionDispatch::IntegrationTest
     post mock_test_url, params: {state: "Berlin"}
     get mock_test_result_url
     assert_response :success
-    assert_select "p", text: "0 von #{MockTest::TOTAL} richtig"
+    assert_select "p", text: "0 of #{MockTest::TOTAL} correct"
     assert_select "ol > li", count: MockTest::TOTAL
   end
 

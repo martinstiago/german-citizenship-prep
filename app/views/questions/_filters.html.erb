@@ -3,9 +3,9 @@
       data: {controller: "auto-submit", turbo_frame: "catalogue", turbo_action: "advance"} do |form| %>
   <%= hidden_field_tag :tag, active_tag, id: nil if active_tag %>
   <div class="relative">
-    <%= icon :search, css: "pointer-events-none absolute left-3 top-1/2 size-5 -translate-y-1/2 text-ink-muted" %>
+    <%= icon :search, css: "pointer-events-none absolute start-3 top-1/2 size-5 -translate-y-1/2 text-ink-muted" %>
     <%= form.search_field :q, value: @query, placeholder: t("questions.filters.search_placeholder"),
-          "aria-label": t("questions.filters.search_label"), class: "w-full rounded-xl border-line bg-surface py-2.5 pl-10 pr-3 text-base focus:border-accent focus:ring-accent",
+          "aria-label": t("questions.filters.search_label"), class: "w-full rounded-xl border-line bg-surface py-2.5 ps-10 pe-3 text-base focus:border-accent focus:ring-accent",
           data: {action: "input->auto-submit#submit"} %>
   </div>
 

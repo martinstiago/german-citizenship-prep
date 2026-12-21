@@ -1,7 +1,8 @@
 # AGENTS.md
 
 Rails 8.1 app (SQLite, Propshaft, importmap, Turbo/Stimulus, tailwindcss-rails v4, no JS build step): a better
-alternative to the BAMF "Leben in Deutschland" Online-Testcenter. UI text is German (`config/locales/de.yml`).
+alternative to the BAMF "Leben in Deutschland" Online-Testcenter. The UI is translated into the languages Google Translate offers (`config/locales/`, default English (US));
+questions and answers are always German.
 For the product overview see `README.md`.
 
 ## Setup and commands
@@ -79,7 +80,11 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 - Everything must work without JS; Stimulus controllers are progressive enhancement only.
 - Answering is a side-effect-free GET (`/questions/:id?answer=N`). The mock test (kept in the session) is the
   only write in the app.
-- User-facing strings go in `config/locales/de.yml`, in German.
+- User-facing strings go in `config/locales/en-US.yml` (the source, US English) and every other file there: a test
+  fails when a language lacks a key or placeholder. Avoid plural forms (`"Questions: %{count}"`). The native apps take their tab titles
+  (`native.*`) from these files: Android in its Gradle build; iOS through `bin/native-strings` (git-ignored output,
+  run it before building the iOS app).
+- Documentation, comments and store texts are in US English.
 - Native apps (Hotwire Native, `native/`): the same pages are served to them. Use `hotwire_native_app?` to drop web
   chrome (header/footer are already hidden). Behavior comes from the path configuration in
   `public/configurations/{android,ios}_v1.json` (keep both identical; bump to `_v2` for incompatible changes, apps in

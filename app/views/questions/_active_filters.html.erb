@@ -9,7 +9,7 @@
     <% end %>
     <% if @topic %>
       <%= link_to catalogue_path(tag: nil), class: filter_chip_class do %>
-        <%= @topic.name %>
+        <%= topic_name(@topic) %>
         <%= icon :x_mark, css: "size-4 text-ink-muted" %>
         <span class="sr-only"><%= t("questions.index.remove_filter") %></span>
       <% end %>

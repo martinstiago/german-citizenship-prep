@@ -17,6 +17,14 @@ web header and footer, since the apps have their own bar and tabs.
 The Android application id is `dev.tiago_araujo.einbuergerungstest`. It is permanent: never change it once an
 app is published. The iOS bundle id is the same and just as permanent (`native/ios/xtool.yml`).
 
+## Languages
+
+The pages come in the device's language (the apps send it with every request), English (US) otherwise. The tab titles
+come from `config/locales/` (key `native`), written only there: the Android build reads them with a Gradle task, and
+for iOS `bin/native-strings` generates `TabTitles.swift` and `Info.generated.plist` (both git-ignored). Run it before
+building the iOS app; `build-release` and `build-ipa` do it themselves. The app's name stays "Einbürgerungstest" everywhere. The
+language picker is in the web header, which the apps hide, so inside them the device setting decides.
+
 ## Which server the app talks to
 
 The address is a build setting, never stored in the repository.
@@ -103,6 +111,7 @@ Rails adds bottom padding for it on iPhone and top padding on iPad (`native_main
 
 ```sh
 bin/dev                                           # repository root
+bin/native-strings                                # iOS tab titles from config/locales
 simbox dev build native/ios                       # native/ios/xtool/Einbuergerungstest.app
 simbox native boot iphone18                       # first boot takes a few minutes
 simbox native install iphone18 native/ios/xtool/Einbuergerungstest.app
@@ -141,6 +150,11 @@ iPhone 18 Pro simulator (iOS 27.2): launch, the three tabs, catalog, opening a q
 app is open) and landscape (iPhone landscape is enabled in `Info.plist`, xtool's default is portrait only). iPad Pro 11
 simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalog with the topic sidebar, a question in
 dark mode, and landscape. Dark mode is switched with `simbox turbo env <device> --appearance dark`.
+
+With the translated interface: Android emulator (tab titles and pages in Japanese, French and Arabic, dark mode) and
+iPhone 18 Pro simulator (English, Japanese and Arabic, with the Arabic tab bar mirrored; light and dark).
+
+Known on the simulator: a page first opens with its top under the navigation bar. Not yet checked on a real iPhone.
 
 Not checked: a physical device (so also installing through AltStore/SideStore and the 7-day refresh), and split
 view/Stage Manager. The app icon (loose PNGs, `bin/make-icons`) was checked on the simulator home screen. iOS has no

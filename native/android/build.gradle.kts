@@ -3,6 +3,8 @@
 buildscript {
     dependencies {
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        // Reads the tab titles from the Rails translations (see app/build.gradle.kts).
+        classpath("org.yaml:snakeyaml:2.7")
         constraints {
             classpath("com.google.guava:guava:33.8.0-jre")
             classpath("org.apache.commons:commons-lang3:3.22.0")

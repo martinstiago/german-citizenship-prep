@@ -61,9 +61,12 @@ struct TabsView: UIViewControllerRepresentable {
 final class NavigatorHandler: NSObject, NavigatorDelegate {}
 
 extension HotwireTab {
-    static let all: [HotwireTab] = [
-        HotwireTab(title: "Üben", image: UIImage(systemName: "house")!, url: Server.baseURL),
-        HotwireTab(title: "Fragenkatalog", image: UIImage(systemName: "list.bullet")!, url: Server.baseURL.appendingPathComponent("questions")),
-        HotwireTab(title: "Probetest", image: UIImage(systemName: "checkmark")!, url: Server.baseURL.appendingPathComponent("mock_test/new")),
-    ]
+    static var all: [HotwireTab] {
+        let titles = TabTitles.current
+        return [
+            HotwireTab(title: titles[0], image: UIImage(systemName: "house")!, url: Server.baseURL),
+            HotwireTab(title: titles[1], image: UIImage(systemName: "list.bullet")!, url: Server.baseURL.appendingPathComponent("questions")),
+            HotwireTab(title: titles[2], image: UIImage(systemName: "checkmark")!, url: Server.baseURL.appendingPathComponent("mock_test/new")),
+        ]
+    }
 }

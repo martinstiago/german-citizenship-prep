@@ -4,18 +4,23 @@ class PagesControllerTest < ActionDispatch::IntegrationTest
   test "privacy notice is public and says no data is collected" do
     get privacy_url
     assert_response :success
-    assert_select "h1", "Datenschutzerklärung"
-    assert_select "article", /keine persönlichen Daten/
+    assert_select "h1", "Privacy policy"
+    assert_select "article", /collect no personal data/
   end
 
   test "privacy notice shows the operator contact only when configured" do
     get privacy_url
-    assert_select "article", /keine Kontaktadresse/
+    assert_select "article", /No contact address/
 
     with_env("PRIVACY_CONTACT" => "Erika Mustermann, erika@example.test") do
       get privacy_url
       assert_select "article", /Erika Mustermann/
     end
+  end
+
+  test "the previously published German address still leads to it" do
+    get "/datenschutz"
+    assert_redirected_to "/privacy"
   end
 
   test "web pages link to it from the footer" do
@@ -26,14 +31,14 @@ class PagesControllerTest < ActionDispatch::IntegrationTest
   test "the footer credits the author and says the site is not affiliated with the BAMF" do
     get root_url
     assert_select "footer a[href='https://github.com/martinstiago']", "Tiago Araújo"
-    assert_select "footer", /nicht mit dem Bundesamt für Migration und Flüchtlinge \(BAMF\) verbunden/
-    assert_select "footer", /Alle Rechte an den Fragen.*beim BAMF/
+    assert_select "footer", /not affiliated with.*\(BAMF\)/
+    assert_select "footer", /BAMF holds all rights to the questions/
   end
 
   test "the apps have no footer, so the start page carries the notice itself" do
     get root_url, headers: {"User-Agent" => "Einbuergerungstest Hotwire Native Android; Turbo Native Android"}
     assert_select "footer", 0
-    assert_select "main", /nicht mit dem Bundesamt/
+    assert_select "main", /not affiliated with/
   end
 
   private

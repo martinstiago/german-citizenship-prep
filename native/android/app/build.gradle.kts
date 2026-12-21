@@ -1,4 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.yaml.snakeyaml.LoaderOptions
+import org.yaml.snakeyaml.Yaml
+import org.yaml.snakeyaml.constructor.SafeConstructor
 
 plugins {
     id("com.android.application")
@@ -21,6 +24,49 @@ abstract class CopyPathConfiguration : DefaultTask() {
     }
 }
 
+// The tab titles come from the Rails app's translations (key "native" in config/locales/*.yml), so they are written
+// once. English (US) is the default; every other language gets its own values folder.
+abstract class GenerateTabTitles : DefaultTask() {
+    @get:InputFiles
+    @get:PathSensitive(PathSensitivity.NAME_ONLY)
+    abstract val locales: ConfigurableFileCollection
+
+    @get:OutputDirectory
+    abstract val res: DirectoryProperty
+
+    @TaskAction
+    fun generate() {
+        val output = res.get().asFile
+        output.deleteRecursively()
+        val yaml = Yaml(SafeConstructor(LoaderOptions()))
+        locales.files.forEach { file ->
+            val document = file.reader().use { yaml.load<Map<String, Any>>(it) }
+            val native = (document.values.single() as Map<*, *>)["native"] as Map<*, *>
+            val strings = listOf("tab_home", "tab_catalogue", "tab_mock_test").joinToString("\n") { key ->
+                "    <string name=\"$key\">${escape(native[key] as String)}</string>"
+            }
+            val folder = output.resolve(folderFor(file.nameWithoutExtension)).apply { mkdirs() }
+            folder.resolve("tabs.xml").writeText(
+                "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<resources>\n$strings\n</resources>\n",
+            )
+        }
+    }
+
+    private fun folderFor(locale: String): String {
+        if (locale == "en-US") return "values"
+        val parts = locale.split("-").toMutableList()
+        // Android still names these resource folders by the old ISO 639 codes.
+        parts[0] = mapOf("he" to "iw", "id" to "in", "yi" to "ji")[parts[0]] ?: parts[0]
+        return if (parts.size == 1) "values-${parts[0]}" else "values-b+${parts.joinToString("+")}"
+    }
+
+    private fun escape(value: String): String {
+        val escaped = value.replace("\\", "\\\\").replace("'", "\\'").replace("\"", "\\\"")
+            .replace("&", "&amp;").replace("<", "&lt;")
+        return if (escaped.startsWith("@") || escaped.startsWith("?")) "\\$escaped" else escaped
+    }
+}
+
 androidComponents {
     onVariants { variant ->
         val name = variant.name.replaceFirstChar { it.uppercase() }
@@ -28,6 +74,10 @@ androidComponents {
             source.set(rootProject.file("../../public/configurations/android_v1.json"))
         }
         variant.sources.assets?.addGeneratedSourceDirectory(copy, CopyPathConfiguration::assets)
+        val titles = tasks.register<GenerateTabTitles>("generate${name}TabTitles") {
+            locales.from(rootProject.fileTree("../../config/locales") { include("*.yml") })
+        }
+        variant.sources.res?.addGeneratedSourceDirectory(titles, GenerateTabTitles::res)
     }
 }
 

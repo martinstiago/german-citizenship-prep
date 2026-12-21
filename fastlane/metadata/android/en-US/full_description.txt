@@ -1,4 +1,4 @@
-Practice for the German naturalization test ("Einbürgerungstest" / "Leben in Deutschland") with the complete official question catalog of the BAMF: 300 general questions and 10 questions for each of the 16 federal states. The interface is in German, like the real test.
+Practice for the German naturalization test ("Einbürgerungstest" / "Leben in Deutschland") with the complete official question catalog of the BAMF: 300 general questions and 10 questions for each of the 16 federal states. The app is available in many languages; the questions and answers stay in German, like in the real test.
 
 • Browse and filter the catalog by topic and federal state
 • Practice single questions and check the correct answer right away
