@@ -109,3 +109,13 @@ dependencies {
     implementation("com.google.android.material:material:1.14.0")
     implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 }
+
+// Android lint resolves its own dependencies, so it needs the same minimums as the build (see ../build.gradle.kts).
+configurations.matching { it.name == "androidLintTool" }.configureEach {
+    listOf(
+        "com.google.guava:guava:33.8.0-jre",
+        "org.apache.commons:commons-lang3:3.22.0",
+        "org.bouncycastle:bcpkix-jdk18on:1.87",
+        "org.bouncycastle:bcprov-jdk18on:1.87",
+    ).forEach { dependencyConstraints.add(project.dependencies.constraints.create(it)) }
+}

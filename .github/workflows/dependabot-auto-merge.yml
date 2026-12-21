@@ -1,4 +1,5 @@
-# Merges minor and patch gem updates once the required checks pass. Majors and everything else wait for a person.
+# Merges minor and patch updates of gems, Android libraries and the Docker image once the required checks pass.
+# Those are the ones CI builds. Majors, Swift and Actions (the workflow token may not change workflows) wait.
 name: Dependabot auto-merge
 
 on:
@@ -21,7 +22,7 @@ jobs:
 
       - name: Enable auto-merge
         if: >-
-          steps.metadata.outputs.package-ecosystem == 'bundler' &&
+          contains(fromJSON('["bundler", "gradle", "docker"]'), steps.metadata.outputs.package-ecosystem) &&
           steps.metadata.outputs.update-type != 'version-update:semver-major'
         run: gh pr merge --auto --squash "$PR_URL"
         env:
