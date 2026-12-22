@@ -33,22 +33,16 @@ class NativeTest < ActionDispatch::IntegrationTest
     assert_select "[data-turbo-frame=question]", false
   end
 
-  test "only the iOS app gets room for its floating tab bar, at the top on iPad" do
-    iphone = {"User-Agent" => "Einbuergerungstest; Hotwire Native iOS; Turbo Native iOS; bridge-components: []"}
-    ipad = {"User-Agent" => "Einbuergerungstest; iPad; Hotwire Native iOS; Turbo Native iOS; bridge-components: []"}
+  test "only the iOS app leaves the insets for the system bars to the system" do
+    ios = {"User-Agent" => "Einbuergerungstest; Hotwire Native iOS; Turbo Native iOS; bridge-components: []"}
 
-    get root_path, headers: iphone
-    assert_select "main.pb-32"
-    assert_select "main.sm\\:pt-18", false
+    get root_path, headers: ios
+    assert_select "meta[name=viewport]:not([content*='viewport-fit'])"
 
-    get root_path, headers: ipad
-    assert_select "main.pb-32.sm\\:pt-18"
-
-    get root_path, headers: NATIVE_UA
-    assert_select "main.pb-32", false
-
-    get root_path
-    assert_select "main.pb-32", false
+    [NATIVE_UA, {}].each do |headers|
+      get root_path, headers: headers
+      assert_select "meta[name=viewport][content*='viewport-fit=cover']"
+    end
   end
 
   %w[android ios].each do |platform|
