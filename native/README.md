@@ -100,8 +100,8 @@ package built with [xtool](https://github.com/xtool-org/xtool) (`xtool.yml`), so
 address is `HotwireBaseURL` in `ios/Info.plist` (default `http://localhost:3000`, which the iOS Simulator reaches;
 `NSAllowsLocalNetworking` permits plain HTTP to local hosts only). Use an `https://` address for anything else.
 `ios/Resources/path-configuration.json` is a copy of `public/configurations/ios_v1.json`; a test fails if the copies
-drift apart. (It must be a real file: a symlink makes the install fail.) The tab bar floats above the page on iOS, so
-Rails adds bottom padding for it on iPhone and top padding on iPad (`native_main_class`); the app tells Rails it is on an iPad through the user agent prefix, because an iPad web view otherwise looks like a Mac.
+drift apart. (It must be a real file: a symlink makes the install fail.) The navigation and tab bars lie over the web
+view on iOS, so Rails leaves `viewport-fit=cover` out for this app and iOS keeps the page clear of them.
 
 ### Building and running on Linux with simbox
 

@@ -21,7 +21,7 @@
     </script>
     <%# The native apps show the title in their own bar, so the app name is redundant there. %>
     <title><%= content_for(:title) ? (hotwire_native_app? ? yield(:title) : "#{yield(:title)} · #{t("app.name")}") : t("app.name") %></title>
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="viewport" content="<%= viewport_content %>">
     <meta name="description" content="<%= t("app.description") %>">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
@@ -65,7 +65,7 @@
     </header>
     <% end %>
 
-    <main class="mx-auto w-full max-w-5xl flex-1 px-safe py-6 sm:py-8 md:max-w-6xl dual-screen:max-w-none dual-screen:px-0 <%= native_main_class %>">
+    <main class="mx-auto w-full max-w-5xl flex-1 px-safe py-6 sm:py-8 md:max-w-6xl dual-screen:max-w-none dual-screen:px-0">
       <%= yield %>
     </main>
 
