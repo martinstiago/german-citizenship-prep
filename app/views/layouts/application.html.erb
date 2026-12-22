@@ -1,21 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
   <head>
+    <meta name="theme-color" content="#f5f5f4">
     <script>
       // Apply the theme before first paint: the visitor's saved choice, otherwise their system setting.
       const system = matchMedia("(prefers-color-scheme: dark)")
       const saved = localStorage.getItem("theme")
-      document.documentElement.classList.toggle("dark", saved ? saved === "dark" : system.matches)
+      // Also colors the browser's bar (and the installed web app's status bar) to match.
+      const apply = (dark) => {
+        document.documentElement.classList.toggle("dark", dark)
+        document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#1e2939" : "#f5f5f4")
+      }
+      apply(saved ? saved === "dark" : system.matches)
+      // Turbo replaces the head on navigation: color the new tag too.
+      document.addEventListener("turbo:render", () => apply(document.documentElement.classList.contains("dark")))
       // Follow later system changes too (the native apps keep the page open), unless a choice was saved.
       system.addEventListener("change", () => {
-        if (!localStorage.getItem("theme")) document.documentElement.classList.toggle("dark", system.matches)
+        if (!localStorage.getItem("theme")) apply(system.matches)
       })
     </script>
     <%# The native apps show the title in their own bar, so the app name is redundant there. %>
     <title><%= content_for(:title) ? (hotwire_native_app? ? yield(:title) : "#{yield(:title)} · #{t("app.name")}") : t("app.name") %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <meta name="description" content="Üben Sie den Einbürgerungstest mit dem offiziellen BAMF-Fragenkatalog.">
-    <meta name="theme-color" content="#f5f5f4">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
