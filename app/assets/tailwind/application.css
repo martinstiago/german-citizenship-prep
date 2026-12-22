@@ -36,7 +36,7 @@
   --radius-card: 1rem;
 }
 
-/* Semantic colours. Dark values use Tailwind's default gray scale, softer than near-black. */
+/* Semantic colors. Dark values use Tailwind's default gray scale, softer than near-black. */
 .dark {
   color-scheme: dark;
   --color-page: var(--color-gray-900);

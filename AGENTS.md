@@ -54,11 +54,11 @@ For the product overview see `README.md`.
 - `bin/kamal setup` once, then `bin/kamal deploy`. Needs local Docker + buildx and the git-ignored
   `config/master.key`. Commit first: the image is built from a clean git checkout.
 - `bin/kamal config` prints secrets: never show its output. Don't run `bin/kamal remove` without asking.
-- After changing catalogue data: `bin/kamal app exec "bin/rails catalog:import"` (`db:prepare` only seeds a new DB).
+- After changing catalog data: `bin/kamal app exec "bin/rails catalog:import"` (`db:prepare` only seeds a new DB).
 
-## Catalogue sync
+## Catalog sync
 
-The question catalogue must mirror https://oet.bamf.de/ords/oetut/f?p=514:1 exactly.
+The question catalog must mirror https://oet.bamf.de/ords/oetut/f?p=514:1 exactly.
 **On every build, before UI work, have an agent verify the CSV/DB against oet.bamf.de**: 300 general
 questions + 10 per each of the 16 Bundesländer, exact texts, correct answers and images. If BAMF
 published a new "Stand", update `questions.csv`, the images and `catalog.yml` (`stand`, `retrieved_on`),
@@ -81,7 +81,7 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
   only write in the app.
 - User-facing strings go in `config/locales/de.yml`, in German.
 - Native apps (Hotwire Native, `native/`): the same pages are served to them. Use `hotwire_native_app?` to drop web
-  chrome (header/footer are already hidden). Behaviour comes from the path configuration in
+  chrome (header/footer are already hidden). Behavior comes from the path configuration in
   `public/configurations/{android,ios}_v1.json` (keep both identical; bump to `_v2` for incompatible changes, apps in
   the wild still read `_v1`). The service worker is not registered inside the apps.
 - iOS app (`native/ios`, xtool + simbox on Linux, see `native/README.md`): the bundle id in `xtool.yml` is permanent
@@ -101,7 +101,7 @@ then run `bin/rails catalog:import` and `bin/rails test test/models/catalog_test
 - `test/system/responsive_test.rb` emulates phones, tablets and a hinge (CDP) and checks overflow, 44px targets and the fold.
 - System tests run headless Chrome. `test/application_system_test_case.rb` works around Capybara 3.40 vs
   Chrome 159 (`* is not a valid URL`); remove that override once Capybara fixes it.
-- Add or update tests for the behaviour you change.
+- Add or update tests for the behavior you change.
 
 ## Boundaries
 

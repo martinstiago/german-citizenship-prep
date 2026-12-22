@@ -17,7 +17,7 @@ class EinbuergerungstestApplication : Application() {
         Hotwire.registerFragmentDestinations(HotwireWebFragment::class)
 
         Hotwire.config.webViewDebuggingEnabled = BuildConfig.DEBUG
-        // The Rails app recognises the shell by this prefix (plus the "Hotwire Native Android" part Hotwire adds).
+        // The Rails app recognizes the shell by this prefix (plus the "Hotwire Native Android" part Hotwire adds).
         Hotwire.config.applicationUserAgentPrefix = "Einbuergerungstest;"
         Hotwire.config.logger.logLevel = if (BuildConfig.DEBUG) HotwireLogLevel.DEBUG else HotwireLogLevel.NONE
 

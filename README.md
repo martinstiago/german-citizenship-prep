@@ -1,17 +1,17 @@
 # Einbürgerungstest-Training
 
-A practice app for the German naturalisation test ("Einbürgerungstest" / "Leben in Deutschland"), built as a
+A practice app for the German naturalization test ("Einbürgerungstest" / "Leben in Deutschland"), built as a
 better alternative to the official BAMF Online-Testcenter. The interface is in German.
 
 > **Disclaimer.** This is an independent, unofficial project. It is **not affiliated with, operated, reviewed or
 > endorsed by the Bundesamt für Migration und Flüchtlinge (BAMF)** or any other authority. All rights to the questions,
-> answers and images of the catalogue "Leben in Deutschland" belong to the BAMF. Everything is provided without
+> answers and images of the catalog "Leben in Deutschland" belong to the BAMF. Everything is provided without
 > warranty; only the official test counts, so check [oet.bamf.de](https://oet.bamf.de/ords/oetut/f?p=514:1) for the
-> current catalogue.
+> current catalog.
 
-The question catalogue mirrors the official one at
+The question catalog mirrors the official one at
 [oet.bamf.de](https://oet.bamf.de/ords/oetut/f?p=514:1): 300 general questions plus 10 questions for each of
-the 16 Bundesländer, with the original images. The catalogue "Stand" and when it was last verified are recorded
+the 16 Bundesländer, with the original images. The catalog "Stand" and when it was last verified are recorded
 in [`db/seeds/catalog.yml`](db/seeds/catalog.yml).
 
 ## Install
@@ -48,7 +48,7 @@ printed steps, then:
 
 ```bash
 rv clean-install   # Ruby from .ruby-version + gems from Gemfile.lock
-bin/setup          # prepare the database and import the catalogue
+bin/setup          # prepare the database and import the catalog
 bin/dev            # http://localhost:3000
 ```
 
@@ -62,7 +62,7 @@ bin/rails test               # unit and integration tests
 bin/rails test:system        # browser tests (headless Chrome)
 ```
 
-## Catalogue data
+## Catalog data
 
 Questions live in `db/seeds/` (`questions.csv`, `question_topics.csv`, `topics.yml`, `catalog.yml`) and images in
 `app/assets/images/questions/`. Re-import after changing them:
@@ -97,18 +97,18 @@ bin/kamal logs      # tail logs (aliases: console, shell, dbc)
 Put the two `export` lines in your shell profile or a git-ignored `.envrc` so they stay out of the repo.
 
 The database lives in the `german_citizenship_prep_storage` volume and is seeded when it is first created. After
-changing catalogue data, run `bin/kamal app exec "bin/rails catalog:import"`.
+changing catalog data, run `bin/kamal app exec "bin/rails catalog:import"`.
 Keep the Ruby version in the `Dockerfile`'s `FROM` line equal to `.ruby-version` (a test checks it).
 
 ## Contributing and AI agents
 
-Conventions, commands and the catalogue-sync rule are in [`AGENTS.md`](AGENTS.md) (`CLAUDE.md` points to it),
+Conventions, commands and the catalog-sync rule are in [`AGENTS.md`](AGENTS.md) (`CLAUDE.md` points to it),
 which is written for coding agents but is just as useful for people.
 
-## Licence and rights
+## License and rights
 
-The source code is © 2026 Tiago Araújo, released under the [MIT licence](LICENSE).
-The licence covers the code only, **not the question catalogue**: the questions, answers and images in `db/seeds/` and
-`app/assets/images/questions/` are taken from the public catalogue of the BAMF, who hold all rights to them. They are
-included to let you practise, remain subject to the BAMF's terms, and are not relicensed here. If you reuse this
-project, check that your use of the catalogue is permitted.
+The source code is © 2026 Tiago Araújo, released under the [MIT license](LICENSE).
+The license covers the code only, **not the question catalog**: the questions, answers and images in `db/seeds/` and
+`app/assets/images/questions/` are taken from the public catalog of the BAMF, who hold all rights to them. They are
+included to let you practice, remain subject to the BAMF's terms, and are not relicensed here. If you reuse this
+project, check that your use of the catalog is permitted.

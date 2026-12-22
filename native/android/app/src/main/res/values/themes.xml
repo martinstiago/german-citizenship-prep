@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Colours follow the web app (page, surface, ink, accent); values-night has the dark variants. -->
+    <!-- Colors follow the web app (page, surface, ink, accent); values-night has the dark variants. -->
     <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/accent</item>
         <item name="colorOnPrimary">@color/on_accent</item>

@@ -1,7 +1,7 @@
 require "test_helper"
 require "csv"
 
-# Guards the mirrored BAMF catalogue (db/seeds/questions.csv) against regressions and data corruption.
+# Guards the mirrored BAMF catalog (db/seeds/questions.csv) against regressions and data corruption.
 class CatalogTest < ActiveSupport::TestCase
   CSV_PATH = Rails.root.join("db/seeds/questions.csv")
   TOPICS_CSV_PATH = Rails.root.join("db/seeds/question_topics.csv")
@@ -39,7 +39,7 @@ class CatalogTest < ActiveSupport::TestCase
     end
   end
 
-  test "question texts have no line-break artefacts or truncation" do
+  test "question texts have no line-break artifacts or truncation" do
     ROWS.each do |row|
       label = "#{row["State"].presence || "general"} #{row["Number"]}"
       assert_no_match LINE_BREAK_ARTEFACT, row["Question"], "#{label} looks like a lost line break"

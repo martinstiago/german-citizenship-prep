@@ -9,7 +9,7 @@ no question data or logic in the apps: the web app stays the single source of tr
 | `android/` | Android 9+ (minSdk 28), Kotlin | `dev.hotwire:core` and `navigation-fragments` 1.4.1 |
 | `ios/` | iOS (Swift package) | `hotwire-native-ios` 1.3.1 |
 
-Behaviour is driven by the **path configuration** the Rails app serves at `/configurations/android_v1.json` and
+Behavior is driven by the **path configuration** the Rails app serves at `/configurations/android_v1.json` and
 `/configurations/ios_v1.json` (source: `public/configurations/`). The Android build bundles a copy of it at build time,
 so there is one file to edit. Rails detects the apps through their user agent (`hotwire_native_app?`) and leaves out the
 web header and footer, since the apps have their own bar and tabs.
@@ -75,7 +75,7 @@ A signed release build needs your own keystore, which must never be committed (`
 
 ### What has been checked on the emulators
 
-Phone (Pixel 8): tabs, catalogue, opening a question, checking an answer, stepping with Weiter/Zurück. Tablet
+Phone (Pixel 8): tabs, catalog, opening a question, checking an answer, stepping with Weiter/Zurück. Tablet
 (Pixel Tablet): the same, plus dark mode following the system and rotation to portrait (the page is kept). Foldable
 (Pixel Fold): launch and the wide unfolded layout. Each question replaces the previous screen, so the bar shows the
 right title and Back returns to the list.
@@ -98,7 +98,7 @@ Rails adds bottom padding for it on iPhone and top padding on iPad (`native_main
 ### Building and running on Linux with simbox
 
 [simbox](https://github.com/anshpay/simbox) runs Apple's own simulators on Linux. You supply `Xcode.xip` yourself
-(Apple ID download; Apple's licence ties Xcode and macOS to Apple hardware, which is your responsibility). After
+(Apple ID download; Apple's license ties Xcode and macOS to Apple hardware, which is your responsibility). After
 `simbox native setup-xcode`, `simbox native runtime fetch` and `simbox dev setup all` (see its README):
 
 ```sh
@@ -136,10 +136,10 @@ from `public/icon.png` by `bin/make-icons`.
 
 ### What has been checked
 
-iPhone 18 Pro simulator (iOS 27.2): launch, the three tabs, catalogue, opening a question, checking an answer
-("Richtig!"), Weiter twice (titles Frage 2 and Frage 3) and Back to the catalogue; dark mode (also switched while the
+iPhone 18 Pro simulator (iOS 27.2): launch, the three tabs, catalog, opening a question, checking an answer
+("Richtig!"), Weiter twice (titles Frage 2 and Frage 3) and Back to the catalog; dark mode (also switched while the
 app is open) and landscape (iPhone landscape is enabled in `Info.plist`, xtool's default is portrait only). iPad Pro 11
-simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalogue with the topic sidebar, a question in
+simulator (`simbox native create ipad11 --preset ipad-pro-11`): home, catalog with the topic sidebar, a question in
 dark mode, and landscape. Dark mode is switched with `simbox turbo env <device> --appearance dark`.
 
 Not checked: a physical device (so also installing through AltStore/SideStore and the 7-day refresh), and split

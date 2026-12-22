@@ -32,7 +32,7 @@ class Question < ApplicationRecord
     where(id: QuestionTopic.joins(:topic).where(topics: {slug: slug}).select(:question_id))
   end
 
-  # Narrows the catalogue to a subject and/or search term; blank arguments leave it unchanged.
+  # Narrows the catalog to a subject and/or search term; blank arguments leave it unchanged.
   def self.filtered(topic: nil, query: nil)
     scope = all
     scope = scope.tagged(topic) if topic.present?

@@ -14,7 +14,7 @@ module QuestionsHelper
     (answer == question.correct_alternative.number) ? "correct" : "wrong"
   end
 
-  # Only a correct answer gets a message; a wrong one is shown by the colours alone.
+  # Only a correct answer gets a message; a wrong one is shown by the colors alone.
   def feedback_text(question, answer)
     return unless feedback_result(question, answer) == "correct"
 
@@ -35,7 +35,7 @@ module QuestionsHelper
     {tag: params[:tag].presence, q: params[:q].presence}.compact
   end
 
-  # Catalogue list URL keeping the current tag and search, with changes applied. Passing a tag replaces the current one.
+  # Catalog list URL keeping the current tag and search, with changes applied. Passing a tag replaces the current one.
   def catalogue_path(**changes)
     questions_path({tag: active_tag, q: @query.presence}.merge(changes).compact)
   end
