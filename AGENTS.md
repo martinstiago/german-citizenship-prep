@@ -7,10 +7,9 @@ For the product overview see `README.md`.
 
 ## Setup and commands
 
-- Toolchain is [rv](https://rv.dev): `rv clean-install` installs Ruby (from `.ruby-version`) and the gems from
-  `Gemfile.lock`. If a download resets the connection, use `rv clean-install --max-concurrent-requests 4`.
-- Don't install gems with `bundle install`. To change dependencies use `bundle update` / `bundle lock`
-  (rv doesn't resolve yet), then `rv clean-install`.
+- Toolchain is [mise](https://mise.jdx.dev) + Bundler: `mise trust` (once per checkout), then `mise install` installs Ruby (from `.ruby-version`, enabled
+  by `mise.toml`), `bundle install` installs the gems from `Gemfile.lock`. Change dependencies with
+  `bundle add` / `bundle update`.
 - `.ruby-version` is the source of truth for Ruby; keep the `FROM` tag and digest in the `Dockerfile` in step with it.
 - `bin/setup` prepares the database; `bin/dev` runs the app (`Procfile.dev`: Puma + Tailwind watcher).
 - `bin/ci` runs everything: standardrb, importmap audit, brakeman, seeds, Rails tests, system tests.

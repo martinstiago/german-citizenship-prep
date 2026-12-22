@@ -46,16 +46,16 @@ Use it in any browser, or install an app (all free; none of them is on an offici
 
 ## Getting started
 
-Requirements: [rv](https://rv.dev) (manages Ruby and gems). Install it, run `rv shell zsh` once and follow the
-printed steps, then:
+Requirements: [mise](https://mise.jdx.dev) 2026.8.0 or newer (installs Ruby). Install and
+[activate](https://mise.jdx.dev/getting-started.html) it, then:
 
 ```bash
-rv clean-install   # Ruby from .ruby-version + gems from Gemfile.lock
-bin/setup          # prepare the database and import the catalog
-bin/dev            # http://localhost:3000
+mise trust       # once: lets mise read this repository's mise.toml
+mise install     # prebuilt Ruby, version from .ruby-version
+bundle install   # gems from Gemfile.lock
+bin/setup        # prepare the database and import the catalog
+bin/dev          # http://localhost:3000
 ```
-
-If `rv clean-install` fails with a connection reset, retry with `--max-concurrent-requests 4`.
 
 ## Tests
 
