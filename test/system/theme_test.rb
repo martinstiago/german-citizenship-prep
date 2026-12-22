@@ -62,4 +62,13 @@ class ThemeTest < ApplicationSystemTestCase
     assert_current_path questions_path
     assert_selector "meta[name='theme-color'][content='#1e2939']", visible: :all
   end
+
+  test "the browser bar color follows the system setting, at load and while the page is open" do
+    emulate_color_scheme("dark")
+    visit questions_path
+    assert_selector "meta[name='theme-color'][content='#1e2939']", visible: :all
+
+    emulate_color_scheme("light")
+    assert_selector "meta[name='theme-color'][content='#f5f5f4']", visible: :all
+  end
 end

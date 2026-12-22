@@ -13,7 +13,7 @@
       }
       apply(saved ? saved === "dark" : system.matches)
       // Turbo replaces the head on navigation: color the new tag too.
-      document.addEventListener("turbo:load", () => apply(document.documentElement.classList.contains("dark")))
+      document.addEventListener("turbo:render", () => apply(document.documentElement.classList.contains("dark")))
       // Follow later system changes too (the native apps keep the page open), unless a choice was saved.
       system.addEventListener("change", () => {
         if (!localStorage.getItem("theme")) apply(system.matches)
