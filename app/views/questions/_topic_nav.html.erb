@@ -8,13 +8,13 @@
 
   <% @topics.group_by(&:area).each do |area, topics| %>
     <div class="space-y-1">
-      <p class="px-3 text-xs font-semibold uppercase tracking-wide text-ink-muted"><%= area %></p>
+      <p class="px-3 text-xs font-semibold uppercase tracking-wide text-ink-muted"><%= area_name(area) %></p>
       <ul>
         <% topics.each do |topic| %>
           <% active = @topic == topic %>
           <li>
             <%= link_to catalogue_path(tag: topic.slug), class: nav_link_class(active), "aria-current": (active ? "page" : nil) do %>
-              <span><%= topic.name %></span>
+              <span><%= topic_name(topic) %></span>
               <span class="tabular-nums <%= active ? "opacity-80" : "text-ink-muted" %>"><%= @topic_counts.fetch(topic.id, 0) %></span>
             <% end %>
           </li>

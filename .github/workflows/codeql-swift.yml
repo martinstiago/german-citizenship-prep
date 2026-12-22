@@ -38,6 +38,9 @@ jobs:
           build-mode: manual
           queries: security-extended
 
+      - name: Generate the tab titles
+        run: bin/native-strings
+
       - name: Build the iOS app
         working-directory: native/ios
         run: xcodebuild build -scheme Einbuergerungstest -destination "generic/platform=iOS Simulator" CODE_SIGNING_ALLOWED=NO

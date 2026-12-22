@@ -5,13 +5,13 @@ class AnswerFlowTest < ApplicationSystemTestCase
     visit question_path(questions(:general_one))
 
     find("label", text: "München").click
-    click_on "Antwort prüfen"
+    click_on "Check answer"
 
     assert_selector "label[data-result=correct]", text: "Berlin"
-    assert_button "Antwort prüfen", disabled: true
-    click_on "Weiter"
+    assert_button "Check answer", disabled: true
+    click_on "Next"
 
-    assert_selector "h1", text: "Frage 2"
+    assert_selector "h1", text: "Question 2"
   end
 
   test "open a question from the index" do
@@ -20,7 +20,7 @@ class AnswerFlowTest < ApplicationSystemTestCase
     click_on "Welches Recht gehört zu den Grundrechten?"
 
     assert_current_path question_path(questions(:general_two))
-    assert_selector "h1", text: "Frage 2"
+    assert_selector "h1", text: "Question 2"
   end
 
   test "clicking a question picture opens it enlarged and closes again" do
@@ -38,6 +38,6 @@ class AnswerFlowTest < ApplicationSystemTestCase
 
     find("body").send_keys("2", :enter)
 
-    assert_text "Richtig!"
+    assert_text "Correct!"
   end
 end

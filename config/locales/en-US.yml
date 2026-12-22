@@ -1,0 +1,163 @@
+# Source locale (English, US). Every other file in this folder is a translation of this one and has the same keys.
+# The questions and answers themselves are never translated: they are the official German BAMF catalog.
+en-US:
+  language_name: English (US)
+  app:
+    name: Einbürgerungstest Trainer
+    short_name: Einbürgerungstest
+    description: Practice for the German citizenship test with the official BAMF question catalog.
+  nav:
+    label: Main navigation
+    catalogue: Questions
+    mock_test: Mock test
+  native:
+    tab_home: Practice
+    tab_catalogue: Questions
+    tab_mock_test: Mock test
+  language:
+    label: Language
+    search: Search languages
+    suggested: Suggested
+    all: All languages
+    no_match: No language found
+    questions_stay_german: The questions and answers are always in German, like in the real test.
+  theme:
+    toggle: Switch between light and dark design
+  offline:
+    title: Offline
+    heading: No connection
+    body: This page has not been loaded yet and is not available offline. Questions you have already visited also work without the internet.
+    home: Go to the start page
+  footer:
+    source: "Source: BAMF question catalog “Leben in Deutschland”, as of %{stand}"
+    source_link: oet.bamf.de
+    privacy: Privacy
+  legal:
+    author: Tiago Araújo
+    author_url: https://github.com/martinstiago
+    source_code: Source code (MIT License)
+    source_url: https://github.com/martinstiago/german-citizenship-prep
+    copyright_html: "© 2026 %{author} · %{source}"
+    disclaimer: "Independent practice tool. It is not affiliated with, operated, reviewed or endorsed by the Federal Office for Migration and Refugees (BAMF). The BAMF holds all rights to the questions, answers and images of the catalog “Leben in Deutschland”. No warranty; only the official test counts."
+  areas:
+    democracy: Living in a democracy
+    history: History and responsibility
+    people: People and society
+    state: Federal state
+  topics_names:
+    grundrechte: Constitution and fundamental rights
+    wahlen: Elections and parties
+    staat: Structure of the state and constitutional bodies
+    recht: Rule of law and courts
+    europa: Europe and international affairs
+    nationalsozialismus: National Socialism and World War
+    nachkriegszeit: Post-war era, GDR and reunification
+    judentum: Jewish life and responsibility towards Israel
+    wirtschaft: Work, economy and the welfare state
+    gesellschaft: Family, everyday life and living together
+    religion: Religion, holidays and culture
+    landeskunde: Federal state questions
+  pages:
+    privacy:
+      title: Privacy
+      heading: Privacy policy
+      intro: "In short: this app and website show no ads, use no analytics or tracking services and need no account. The server only logs technical data, described below."
+      sections:
+        - heading: What happens when you open a page
+          body: "When you open a page, your device necessarily sends its IP address, the address requested and the browser type to the server. The server writes this to an operational log to find errors and fend off abuse. It is not combined with other data and not passed on to third parties."
+        - heading: Cookies and local data
+          body: "A technically necessary session cookie remembers your chosen federal state and the progress of the current mock test, so that it works; it ends when you close the browser. If you choose a language, a second cookie remembers that choice for one year. Neither cookie identifies you personally. Your practice answers are not stored. So that visited pages are also available offline, the browser keeps them in its own cache, which stays on your device."
+        - heading: No third parties
+          body: "The site loads no fonts, scripts or images from other servers. There are no accounts, no sign-in and no forms in which you have to enter personal information."
+        - heading: Source of the questions
+          body: "The questions and answers come from the official question catalog “Leben in Deutschland” of the Federal Office for Migration and Refugees (BAMF). This service is not operated by the BAMF."
+        - heading: Your rights
+          body: "You have the right to access, correct, delete and restrict the processing of your data, and to complain to a data protection authority. Apart from the server log described above, nothing about you is stored, so there is usually little to disclose."
+      contact_heading: Person responsible
+      contact_missing: No contact address has been set for this installation.
+  questions:
+    home:
+      title: Home
+      heading: Practice questions
+      intro: "The official BAMF question catalog: 300 general questions and 10 for each federal state. Choose a topic or your federal state to get started."
+      topics_heading: By topic
+      topics_hint: Every general question belongs to one topic.
+      all_questions: All questions
+      all_questions_hint: "Questions in one list: %{count}"
+      topic_count: "Questions: %{count}"
+      state_heading: By federal state
+      state_hint: Each federal state has 10 questions of its own. They only appear when you choose a federal state.
+      mock_heading: Mock test
+      mock_hint: "A test under exam conditions. Number of questions: %{total}. You get the result at the end."
+      mock_submit: Start mock test
+    index:
+      title: Question catalog
+      heading: Question catalog
+      mock_test: Start mock test
+      empty: No results.
+      showing: "Showing %{from}–%{to} of %{total}"
+      active_filters: Active filters
+      query_chip: "Search: %{query}"
+      remove_filter: remove
+      reset: Reset all filters
+    pagination:
+      label: Pages
+      previous: Previous
+      next: Next
+      page: "Page %{page}"
+    topics:
+      label: Topics
+      all: All topics
+      summary: Topics
+      state_group: Federal state
+    filters:
+      search_label: Search questions
+      search_placeholder: Keyword, answer or number
+      submit: Search
+    show:
+      title: "Question %{number}"
+      heading: "Question %{number}"
+      general: General question
+      back: Back to the list
+      previous: Previous
+      next: Next
+      position: "Question %{position} of %{total}"
+      topics: Topics of this question
+      choose: Choose an answer
+      submit: Check answer
+      image_alt: "Image for question %{number}"
+      close_image: Close image
+      answer: "Answer %{number}"
+      answer_image_alt: "Image for answer %{number}"
+    feedback:
+      correct: Correct!
+  mock_test:
+    new:
+      title: Mock test
+      heading: Mock test
+      intro: "Number of questions in the mock test: %{total} (general: %{general}, about your federal state: %{state}). You only get the result at the end."
+      state_label: Federal state
+      state_prompt: Choose a federal state
+      submit: Start mock test
+    show:
+      title: "Mock test, question %{position}"
+      position: "Question %{position} of %{total}"
+      answered: "Answered: %{count}"
+      previous: Previous
+      save_next: Save and continue
+      finish: Save and see the result
+      overview: Show result
+    result:
+      title: Mock test result
+      heading: Result
+      score: "%{score} of %{total} correct"
+      pass_mark: "Pass mark: %{pass_mark} of %{total} correct answers"
+      missed: "Wrong or unanswered: %{count}"
+      perfect: All questions answered correctly.
+      position: "Question %{position} · %{section}"
+      your_answer: Your answer
+      no_answer: no answer
+      correct_answer: Correct answer
+      image_answer: "Image %{number}"
+      continue: Go to the first question
+      restart: New mock test

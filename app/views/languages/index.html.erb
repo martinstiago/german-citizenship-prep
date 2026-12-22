@@ -1,0 +1,36 @@
+<% content_for :title, t("language.label") %>
+
+<div class="mx-auto max-w-4xl space-y-6" data-controller="language-search">
+  <header class="space-y-2">
+    <h1 class="text-2xl font-bold tracking-tight sm:text-3xl"><%= t("language.label") %></h1>
+    <p class="text-ink-muted"><%= t("language.questions_stay_german") %></p>
+  </header>
+
+  <%# Shown by the Stimulus controller: without JavaScript the list below is complete on its own. %>
+  <div class="relative" hidden data-language-search-target="search">
+    <%= icon :search, css: "pointer-events-none absolute start-3 top-1/2 size-5 -translate-y-1/2 text-ink-muted" %>
+    <input type="search" data-language-search-target="input" data-action="input->language-search#filter keydown.enter->language-search#choose"
+           aria-label="<%= t("language.search") %>" placeholder="<%= t("language.search") %>" autocomplete="off" spellcheck="false"
+           class="w-full rounded-xl border-line bg-surface py-2.5 ps-10 pe-3 text-base focus:border-accent focus:ring-accent">
+  </div>
+
+  <section class="space-y-3" data-language-search-target="group" aria-labelledby="suggested-languages">
+    <h2 id="suggested-languages" class="text-lg font-semibold"><%= t("language.suggested") %></h2>
+    <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      <% @suggested.each do |locale| %>
+        <%= render "languages/language", locale: locale %>
+      <% end %>
+    </ul>
+  </section>
+
+  <section class="space-y-3" data-language-search-target="group" aria-labelledby="all-languages">
+    <h2 id="all-languages" class="text-lg font-semibold"><%= t("language.all") %></h2>
+    <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      <% @locales.each do |locale| %>
+        <%= render "languages/language", locale: locale %>
+      <% end %>
+    </ul>
+  </section>
+
+  <p role="status" hidden data-language-search-target="empty" class="text-ink-muted"><%= t("language.no_match") %></p>
+</div>

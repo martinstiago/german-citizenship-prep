@@ -35,9 +35,9 @@ class ResponsiveTest < ApplicationSystemTestCase
     visit root_path
 
     assert_link "Einbürgerungstest", href: root_path
-    assert_link "Fragenkatalog"
-    assert_link "Probetest"
-    assert_button "Helles oder dunkles Design wechseln"
+    assert_link "Questions"
+    assert_link "Mock test"
+    assert_button "Switch between light and dark design"
   end
 
   test "the question and its answers sit on separate screens when spanned across a hinge" do
@@ -49,14 +49,14 @@ class ResponsiveTest < ApplicationSystemTestCase
     assert_empty elements_crossing(hinge), "content runs across the hinge"
     assert_equal 0, horizontal_overflow
     assert_operator element_left(".//fieldset"), :>=, hinge
-    assert_operator element_right(".//h1[contains(., 'Frage')]"), :<=, hinge
+    assert_operator element_right(".//h1[contains(., 'Question')]"), :<=, hinge
   end
 
   test "one column below the dual-screen layout keeps the answers under the question" do
     emulate_touch_device(768, 1024)
     visit question_path(questions(:general_two))
 
-    assert_operator element_top(".//fieldset"), :>, element_top(".//h1[contains(., 'Frage')]")
+    assert_operator element_top(".//fieldset"), :>, element_top(".//h1[contains(., 'Question')]")
   end
 
   private
@@ -68,7 +68,8 @@ class ResponsiveTest < ApplicationSystemTestCase
       "catalogue (filtered)" => questions_path(tag: Topic.first.slug),
       "question" => question_path(questions(:general_two)),
       "answered question" => question_path(questions(:general_two), answer: 1),
-      "mock test start" => new_mock_test_path
+      "mock test start" => new_mock_test_path,
+      "languages" => languages_path
     }
   end
 

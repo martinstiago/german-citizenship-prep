@@ -47,7 +47,7 @@ env:
     APP_HOST: <%= ENV["APP_HOST"] %>
 <% end %>
 <% unless ENV["PRIVACY_CONTACT"].to_s.empty? %><% require "json" %>
-    # Shown on /datenschutz as the person responsible (JSON string = valid YAML, whatever the characters).
+    # Shown on /privacy as the person responsible (JSON string = valid YAML, whatever the characters).
     PRIVACY_CONTACT: <%= ENV["PRIVACY_CONTACT"].to_json %>
 <% end %>
 

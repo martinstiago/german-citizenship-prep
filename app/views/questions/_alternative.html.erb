@@ -10,7 +10,7 @@
       <%= image_tag alternative.image, alt: t("questions.show.answer_image_alt", number: alternative.number), loading: "lazy", class: "w-full rounded-md" %>
     <% end %>
     <% if alternative.body.present? %>
-      <span class="block leading-snug"><%= alternative.body %></span>
+      <span class="block leading-snug" lang="de" dir="ltr"><%= alternative.body %></span>
     <% end %>
     <span class="sr-only"><%= t("questions.show.answer", number: alternative.number) %></span>
   </span>

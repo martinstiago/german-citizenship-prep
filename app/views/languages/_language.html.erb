@@ -1,0 +1,13 @@
+<% current = locale == I18n.locale.to_s %>
+<li data-language-search-target="item" data-code="<%= locale.downcase %>" data-search="<%= UiLocale.search_text(locale) %>">
+  <%= link_to path_in_language(@return_to, locale), data: {turbo: false}, "aria-current": ("true" if current),
+        class: "flex min-h-11 items-center justify-between gap-3 rounded-xl border border-line bg-surface px-4 py-2 hover:border-accent aria-[current]:border-accent aria-[current]:ring-2 aria-[current]:ring-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" do %>
+    <span class="min-w-0">
+      <span class="block truncate font-medium" lang="<%= locale %>" dir="auto"><%= UiLocale.name_of(locale) %></span>
+      <span class="block truncate text-sm text-ink-muted" lang="en" dir="ltr"><%= UiLocale.english_name(locale) %></span>
+    </span>
+    <% if current %>
+      <%= icon :check, css: "size-5 shrink-0 text-accent" %>
+    <% end %>
+  <% end %>
+</li>

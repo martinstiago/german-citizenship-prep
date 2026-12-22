@@ -7,7 +7,7 @@ class NativeTest < ActionDispatch::IntegrationTest
   test "the web header and footer are shown in a browser" do
     get root_path
 
-    assert_select "body > header nav[aria-label='Hauptnavigation']"
+    assert_select "body > header nav[aria-label='Main navigation']"
     assert_select "body > footer"
   end
 
@@ -17,7 +17,7 @@ class NativeTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_select "body > header", false
     assert_select "body > footer", false
-    assert_select "h1", "Fragen üben"
+    assert_select "h1", "Practice questions"
   end
 
   test "native apps step between questions with full replacing visits, browsers swap the frame" do

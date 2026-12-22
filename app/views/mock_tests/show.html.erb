@@ -14,7 +14,7 @@
   <section class="rounded-card border border-line bg-surface p-5 shadow-sm sm:p-8 md:p-10 dual-screen:col-span-2 dual-screen:grid dual-screen:grid-cols-segments dual-screen:rounded-none dual-screen:border-x-0 dual-screen:p-0 dual-screen:shadow-none">
     <div class="dual-screen:p-8">
     <p class="text-sm font-medium uppercase tracking-wide text-accent"><%= @position <= MockTest::GENERAL_COUNT ? t("questions.show.general") : @mock_test.state %></p>
-    <p class="mt-4 text-lg leading-relaxed"><%= @question.body %></p>
+    <p class="mt-4 text-lg leading-relaxed" lang="de" dir="ltr"><%= @question.body %></p>
 
     <% if @question.image.present? %>
       <div class="mt-6">

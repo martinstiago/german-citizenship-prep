@@ -1,7 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Einbürgerungstest</string>
-    <string name="tab_home">Üben</string>
-    <string name="tab_catalogue">Fragenkatalog</string>
-    <string name="tab_mock_test">Probetest</string>
+    <string name="app_name" translatable="false">Einbürgerungstest</string>
 </resources>

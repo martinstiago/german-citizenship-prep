@@ -6,7 +6,7 @@ class PwaControllerTest < ActionDispatch::IntegrationTest
     assert_response :success
 
     manifest = response.parsed_body
-    assert_equal "Einbürgerungstest-Training", manifest["name"]
+    assert_equal "Einbürgerungstest Trainer", manifest["name"]
     assert_equal "/", manifest["start_url"]
     assert_equal "standalone", manifest["display"]
     sizes = manifest["icons"].pluck("sizes")
@@ -28,6 +28,22 @@ class PwaControllerTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_match %r{javascript}, response.media_type
     assert_includes response.body, "addEventListener(\"fetch\""
+  end
+
+  test "service worker loads with forgery protection on, as in production" do
+    ActionController::Base.allow_forgery_protection = true
+    get pwa_service_worker_url, headers: {"Accept" => "*/*"}
+    assert_response :success
+  ensure
+    ActionController::Base.allow_forgery_protection = false
+  end
+
+  test "manifest and offline page follow the visitor's language" do
+    get pwa_manifest_url(format: :json), headers: {"Accept-Language" => "de-DE"}
+    assert_equal "de", response.parsed_body["lang"]
+
+    get pwa_service_worker_url, headers: {"Accept" => "*/*", "Accept-Language" => "de-DE"}
+    assert_includes response.body, "Keine Verbindung"
   end
 
   test "every page links the manifest" do

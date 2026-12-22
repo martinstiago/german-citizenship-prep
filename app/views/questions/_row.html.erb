@@ -1,8 +1,8 @@
 <%= link_to question_path(question), data: {turbo_frame: "_top"}, class: "group flex items-center gap-4 rounded-card border border-line bg-surface p-4 transition-colors motion-safe:transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" do %>
   <span class="grid size-10 shrink-0 place-items-center rounded-lg bg-page font-semibold tabular-nums group-hover:text-accent"><%= question.number %></span>
-  <span class="line-clamp-2 flex-1 text-ink"><%= question.body %></span>
+  <span class="line-clamp-2 flex-1 text-ink" lang="de" dir="ltr"><%= question.body %></span>
   <% if question.image.present? %>
     <%= image_tag question.image, alt: "", loading: "lazy", class: "hidden size-14 shrink-0 rounded-md object-cover sm:block" %>
   <% end %>
-  <%= icon :chevron_right, css: "size-5 shrink-0 text-ink-muted" %>
+  <%= icon :chevron_right, css: "size-5 rtl:rotate-180 shrink-0 text-ink-muted" %>
 <% end %>

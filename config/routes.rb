@@ -5,8 +5,8 @@ Rails.application.routes.draw do
 
   # Render the dynamic PWA files from app/views/pwa/ (the manifest is linked in the layout, the service worker is
   # registered in app/javascript/application.js).
-  get "manifest" => "rails/pwa#manifest", :as => :pwa_manifest
-  get "service-worker" => "rails/pwa#service_worker", :as => :pwa_service_worker
+  get "manifest" => "pwa#manifest", :as => :pwa_manifest
+  get "service-worker" => "pwa#service_worker", :as => :pwa_service_worker
 
   resources :questions, only: [:index, :show]
 
@@ -14,7 +14,10 @@ Rails.application.routes.draw do
   resource :mock_test, only: [:new, :create, :show, :update]
   get "mock_test/result", to: "mock_tests#result", as: :mock_test_result
 
-  get "datenschutz", to: "pages#privacy", as: :privacy
+  get "languages", to: "languages#index", as: :languages
+  get "privacy", to: "pages#privacy", as: :privacy
+  # The address published before the privacy page was renamed (store listings link to it).
+  get "datenschutz", to: redirect("/privacy")
 
   root "questions#home"
 end

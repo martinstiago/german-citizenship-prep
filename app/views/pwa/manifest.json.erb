@@ -1,9 +1,10 @@
 {
   "id": "/",
   "name": <%= t("app.name").to_json.html_safe %>,
-  "short_name": "Einbürgerungstest",
-  "description": "Üben Sie den Einbürgerungstest mit dem offiziellen BAMF-Fragenkatalog.",
-  "lang": "de",
+  "short_name": <%= t("app.short_name").to_json.html_safe %>,
+  "description": <%= t("app.description").to_json.html_safe %>,
+  "lang": "<%= I18n.locale %>",
+  "dir": "<%= text_direction %>",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -1,0 +1,9 @@
+#!/usr/bin/env ruby
+# Generates the iOS app's tab titles and language list from config/locales/*.yml (git-ignored). Run it before building
+# the iOS app. Android needs nothing: its Gradle build reads the same files.
+require "fileutils"
+require_relative "../lib/native_strings"
+
+NativeStrings.files.each do |path, content|
+  File.write(File.join(NativeStrings::ROOT, path), content)
+end

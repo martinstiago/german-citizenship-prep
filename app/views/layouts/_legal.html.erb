@@ -6,7 +6,7 @@
           author: link_to(t("legal.author"), t("legal.author_url"), class: legal_link_class, rel: "noopener"),
           source: link_to(t("legal.source_code"), t("legal.source_url"), class: legal_link_class, rel: "noopener")) %>
   </p>
-  <p><%= t("legal.disclaimer") %></p>
+  <%= tag.p legal_t("legal.disclaimer"), **legal_attributes %>
   <p>
     <%= t("footer.source", stand: CATALOG_META["stand"]) %> ·
     <%= link_to t("footer.source_link"), CATALOG_META["source_url"], class: legal_link_class, rel: "noopener" %> ·

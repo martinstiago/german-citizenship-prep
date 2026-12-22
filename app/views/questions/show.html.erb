@@ -5,7 +5,7 @@
     <div class="space-y-3 dual-screen:col-span-2 dual-screen:px-4">
       <div class="flex items-center justify-between gap-4 text-sm text-ink-muted">
         <%= link_to questions_path({tag: @question.general? ? params[:tag].presence : @question.state.parameterize, q: params[:q].presence}.compact), data: {turbo_frame: "_top"}, class: "inline-flex items-center gap-1 hover:text-accent pointer-coarse:min-h-11" do %>
-          <%= icon :chevron_left, css: "size-4" %>
+          <%= icon :chevron_left, css: "size-4 rtl:rotate-180" %>
           <%= t("questions.show.back") %>
         <% end %>
         <span class="tabular-nums"><%= t("questions.show.position", position: @position, total: @total) %></span>
@@ -19,13 +19,13 @@
       <div class="dual-screen:p-8">
       <p class="text-sm font-medium uppercase tracking-wide text-accent"><%= scope_label(@question) %></p>
       <h1 class="mt-1 text-2xl font-bold tracking-tight"><%= t("questions.show.heading", number: @question.number) %></h1>
-      <p class="mt-4 text-lg leading-relaxed"><%= @question.body %></p>
+      <p class="mt-4 text-lg leading-relaxed" lang="de" dir="ltr"><%= @question.body %></p>
 
       <% if @question.topics.any? %>
         <ul class="mt-4 flex flex-wrap gap-2" aria-label="<%= t("questions.show.topics") %>">
           <% @question.topics.each do |topic| %>
             <li>
-              <%= link_to topic.name, questions_path(tag: topic.slug), data: {turbo_frame: "_top"}, class: "inline-flex items-center rounded-full bg-page px-3 py-1 text-sm text-ink-muted hover:text-accent pointer-coarse:min-h-11 pointer-coarse:px-4 focus-visible:outline-2 focus-visible:outline-accent" %>
+              <%= link_to topic_name(topic), questions_path(tag: topic.slug), data: {turbo_frame: "_top"}, class: "inline-flex items-center rounded-full bg-page px-3 py-1 text-sm text-ink-muted hover:text-accent pointer-coarse:min-h-11 pointer-coarse:px-4 focus-visible:outline-2 focus-visible:outline-accent" %>
             </li>
           <% end %>
         </ul>
@@ -75,10 +75,10 @@
       </div>
     </section>
 
-    <nav class="grid grid-cols-2 gap-3 dual-screen:grid-cols-segments dual-screen:*:mx-4" aria-label="Fragen blättern">
+    <nav class="grid grid-cols-2 gap-3 dual-screen:grid-cols-segments dual-screen:*:mx-4" aria-label="<%= t("questions.pagination.label") %>">
       <% if @previous %>
         <%= link_to question_path(@previous, catalogue_filter_params), data: question_step_data, "data-keyboard-target": "previous", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
-          <%= icon :chevron_left, css: "size-5" %> <%= t("questions.show.previous") %>
+          <%= icon :chevron_left, css: "size-5 rtl:rotate-180" %> <%= t("questions.show.previous") %>
         <% end %>
       <% else %>
         <span></span>
@@ -86,7 +86,7 @@
 
       <% if @next %>
         <%= link_to question_path(@next, catalogue_filter_params), data: question_step_data, "data-keyboard-target": "next", class: "flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-surface px-4 py-3 font-medium dual-screen:w-auto hover:border-accent focus-visible:outline-2 focus-visible:outline-accent" do %>
-          <%= t("questions.show.next") %> <%= icon :chevron_right, css: "size-5" %>
+          <%= t("questions.show.next") %> <%= icon :chevron_right, css: "size-5 rtl:rotate-180" %>
         <% end %>
       <% end %>
     </nav>

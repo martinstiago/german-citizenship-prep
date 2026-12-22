@@ -20,12 +20,12 @@
 
     <% @topics.group_by(&:area).each do |area, topics| %>
       <div class="space-y-3">
-        <h3 class="text-xs font-semibold uppercase tracking-wide text-ink-muted"><%= area %></h3>
+        <h3 class="text-xs font-semibold uppercase tracking-wide text-ink-muted"><%= area_name(area) %></h3>
         <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 dual-screen:grid-cols-2">
           <% topics.each do |topic| %>
             <li>
               <%= link_to questions_path(tag: topic.slug), class: tile_class do %>
-                <span class="font-semibold group-hover:text-accent"><%= topic.name %></span>
+                <span class="font-semibold group-hover:text-accent"><%= topic_name(topic) %></span>
                 <span class="text-sm text-ink-muted tabular-nums"><%= t("questions.home.topic_count", count: @topic_counts.fetch(topic.id, 0)) %></span>
               <% end %>
             </li>

@@ -10,8 +10,9 @@ export default class extends Controller {
     if (event.metaKey || event.ctrlKey || event.altKey || this.typing(event.target)) return
     if (document.querySelector("dialog[open]")) return
 
-    if (event.key === "ArrowLeft" && this.hasPreviousTarget) return this.visit(this.previousTarget)
-    if (event.key === "ArrowRight" && this.hasNextTarget) return this.visit(this.nextTarget)
+    const rtl = document.documentElement.dir === "rtl"
+    if (event.key === (rtl ? "ArrowRight" : "ArrowLeft") && this.hasPreviousTarget) return this.visit(this.previousTarget)
+    if (event.key === (rtl ? "ArrowLeft" : "ArrowRight") && this.hasNextTarget) return this.visit(this.nextTarget)
 
     if (this.answeredValue) return
 

@@ -1,7 +1,8 @@
 version: 1
 # Permanent: this is the app's identity for AltStore/SideStore users. Never change it once released.
 bundleID: dev.tiago_araujo.einbuergerungstest
-infoPath: Info.plist
+# Info.plist plus the language list, written by bin/native-strings (run it first).
+infoPath: Info.generated.plist
 resources:
   - Resources/path-configuration.json
   - Resources/AppIcon60x60@2x.png
