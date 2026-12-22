@@ -91,8 +91,8 @@ android {
         minSdk = 28
         targetSdk = 35
         // Bump both for every release: versionCode must grow, the git tag is v<versionName>.
-        versionCode = 3
-        versionName = "1.0.2"
+        versionCode = 4
+        versionName = "1.0.3"
     }
 
     // Signing keys never live in the repository. Without them (F-Droid, CI) the release APK is simply unsigned.
