@@ -36,7 +36,6 @@
     source_code: "Source code (MIT License)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Mahni intodelh inzirna hmanrua a ni. Federal Office for Migration and Refugees (BAMF) nen inzawmna a nei lo va, BAMF-in a enkawl lo, a endik lo, a pawmpui hek lo. “Leben in Deutschland” zawhna, chhanna leh milemte chungah BAMF-in dikna zawng zawng a nei. Intiamkamna a awm lo; exam official chauh chhiar a ni."
   areas:
     democracy: "Democracy hnuaia nun"
     history: "Chanchin leh mawhphurhna"
@@ -55,24 +54,6 @@
     gesellschaft: "Chhungkua, nitin nun leh khawsak ho"
     religion: "Sakhua, kût leh hnam zia"
     landeskunde: "Federal state zawhnate"
-  pages:
-    privacy:
-      title: "Mimal humhimna"
-      heading: "Mimal humhimna dan"
-      intro: "A tawi zawngin: he app leh website hian mimal data a khawn lo va, sumdawnna thuchah a tilang lo va, analytics emaw tracking service emaw a hmang lo."
-      sections:
-        - heading: "Phêk i hawn hian eng nge thleng"
-          body: "Phêk i hawn hian i device chuan a IP address, address dil leh browser chi chu server-ah a thawn ngei ngei a ni. Server chuan dik lohna hmuh chhuah nan leh hman dik loh ven nan log-ah a chhinchhiah. Data dang nen chawhpawlh a ni lo va, mi dang hnenah pek a ni hek lo."
-        - heading: "Cookie leh device chhunga data"
-          body: "Technical thila ngai session cookie chuan i thlan federal state leh exam enchhinna kalpui mek dinhmun a hre reng a, chu chuan a kalpui theih phah; browser i khar rualin a tawp. Ṭawng i thlan chuan cookie pahnihnain chu thlanna chu kum khat a hre reng ang. Cookie pakhat mahin nangmah mimal a hre chhuak lo. I inzirna chhannate chu dahthat a ni lo. Phêk i tlawh tawhte offline-a hmuh theih a nih nan browser-in a cache-ah a dah a, chu chu i device-ah a awm reng."
-        - heading: "Pawl dang an awm lo"
-          body: "Site hian server dang aṭangin font, script emaw milem emaw a la lo. Account, sign-in leh mimal thil ziah ngaihna form a awm lo."
-        - heading: "Zawhnate hnar"
-          body: "Zawhna leh chhannate hi Federal Office for Migration and Refugees (BAMF) zawhna bu official “Leben in Deutschland” aṭanga lak a ni. He service hi BAMF enkawl a ni lo."
-        - heading: "I dikna chanvote"
-          body: "I data en, siam ṭhat, paih leh hman dan khapkhawi dikna i nei a, data humhimtu thuneitu hnenah complaint thehluh theih a ni. Mimal anga i chanchin data dahthat a nih loh avangin, a tlangpuiin hrilh tur a awm lo."
-      contact_heading: "Mawhphurtu"
-      contact_missing: "He installation atan hian biak pawhna address dah a ni lo."
   questions:
     home:
       title: "Bul"

@@ -59,7 +59,7 @@ de:
     privacy:
       title: Datenschutz
       heading: Datenschutzerklärung
-      intro: "Kurz gesagt: Diese App und diese Website sammeln keine persönlichen Daten, zeigen keine Werbung und verwenden keine Analyse- oder Tracking-Dienste."
+      intro: "Kurz gesagt: Diese App und Website zeigen keine Werbung, nutzen keine Analyse- oder Tracking-Dienste und benötigen kein Konto. Der Server protokolliert nur technische Daten, die unten beschrieben sind."
       sections:
         - heading: Was beim Aufruf passiert
           body: "Beim Aufruf überträgt Ihr Gerät technisch bedingt seine IP-Adresse, die aufgerufene Adresse und den Browsertyp an den Server. Der Server schreibt diese Angaben in ein Betriebsprotokoll, um Fehler zu finden und Missbrauch abzuwehren. Sie werden nicht mit anderen Daten zusammengeführt und nicht an Dritte weitergegeben."
@@ -70,7 +70,7 @@ de:
         - heading: Quelle der Fragen
           body: "Die Fragen und Antworten stammen aus dem amtlichen Fragenkatalog „Leben in Deutschland“ des Bundesamts für Migration und Flüchtlinge (BAMF). Dieses Angebot ist nicht vom BAMF betrieben."
         - heading: Ihre Rechte
-          body: "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Da keine Daten zu Ihrer Person gespeichert werden, ist die Auskunft in der Regel leer."
+          body: "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer Daten sowie das Recht, sich bei einer Datenschutzbehörde zu beschweren. Außer dem oben beschriebenen Serverprotokoll wird nichts über Sie gespeichert, daher gibt es meist nur wenig Auskunft zu geben."
       contact_heading: Verantwortlich
       contact_missing: Für diese Installation ist keine Kontaktadresse hinterlegt.
   questions:

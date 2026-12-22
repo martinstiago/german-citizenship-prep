@@ -36,7 +36,6 @@
     source_code: "Código fuente (licencia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Jun tajb'il te xnaq'tzb'il at tjunalx. Mintiʼ tmujb'abil tuk'a Ja te Kawb'il te Xjal Kub'na ex Xjal Oq (BAMF), ex mya aj BAMF nk'leen, mi o kub' tka'yin ex mi o tziyen. Te BAMF kyaqil toklen tib'aj xjel, tzaq'wib'il ex tilb'ilal te “Leben in Deutschland”. Mintiʼ yekb'il; ax examen te kawb'il nqet ajlet."
   areas:
     democracy: "Anq'ib'il toj democracia"
     history: "Ojtxe yol ex aq'untl"
@@ -55,24 +54,6 @@
     gesellschaft: "Ja, anq'ib'il jun jun q'ij ex najleb'il junx"
     religion: "Kyajb'il, nintz q'ij ex nab'ab'il"
     landeskunde: "Xjel tib'aj tnam"
-  pages:
-    privacy:
-      title: "Ewan yol"
-      heading: "Kawb'il tu'n ewit tb'i xjal"
-      intro: "Ch'in yol: lu app ex página mi ntzyu kyb'i xjal, mi nyek'un anuncio ex mi najb'en tajb'il te ka'ylajb'il."
-      sections:
-        - heading: "Ti nb'aj aj tjaqon jun u'j"
-          body: "Aj tjaqon jun u'j, taq'unb'ila kxel tsama' tdirección IP, dirección o qanit ex ti navegador tzuj servidor. Te servidor nku'x tz'ib'an toj jun u'j tu'n tjyet paltil ex tu'n mi b'ant mya b'a'n. Mi nchemet tuk'a junxa ex mi nxi q'o'n te junxa."
-        - heading: "Cookies ex tb'i tu'n taq'unb'ila"
-          body: "Jun cookie nna'nte tnama o jaw tsk'o'na ex tumel ch'iyb'il examen, tu'n t-aq'nan; nb'aj aj tjpet navegador. Qa njaw tsk'o'na yol, junxa cookie nna'nte jun ab'q'i. Mintiʼ cookie el tnik'un alkye tey. Ttzaq'wib'ila mi nk'u'n. Tu'n tka'yit u'j o el tka'yina aj mintiʼ internet, navegador nk'u'n toj tcaché, ex nkyaj tuj taq'unb'ila."
-        - heading: "Mintiʼ junxa xjal"
-          body: "Página mi ntzyu letra, script ex tilb'ilal tuj junxa servidor. Mintiʼ cuenta, ex mintiʼ u'j tu'n ttz'ib'ina tb'iya."
-        - heading: "Tzajnib'il xjel"
-          body: "Xjel ex tzaq'wib'il ntzaj tuj tu'jal “Leben in Deutschland” te Ja te Kawb'il te Xjal Kub'na ex Xjal Oq (BAMF). Lu aq'untl mya aj BAMF nk'leen."
-        - heading: "Toklena"
-          body: "At toklena tu'n tka'yina, tu'n tbʼinchana, tu'n tel tqʼinana ex tu'n tqet tmyo'na tb'iya, ex tu'n tqumina twutz kawb'il. Qa mintiʼ tb'iya nk'u'n, mintiʼ ti tu'n tq'umet."
-      contact_heading: "Xjal at taq'un"
-      contact_missing: "Mintiʼ dirección tu'n yolil o q'o'n."
   questions:
     home:
       title: "Xe'chil"

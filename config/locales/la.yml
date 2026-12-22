@@ -36,7 +36,6 @@
     source_code: "Codex fontis (licentia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Instrumentum exercitationis sui iuris. Cum Officio Foederali Migrationis et Profugorum (BAMF) non coniunctum est, nec ab eo administratur, recognoscitur aut probatur. BAMF omnia iura quaestionum, responsorum et imaginum catalogi “Leben in Deutschland” tenet. Nulla cautio praestatur; sola probatio publica valet."
   areas:
     democracy: "Vivere in re publica populari"
     history: "Historia et officium"
@@ -55,24 +54,6 @@
     gesellschaft: "Familia, vita cotidiana et convictus"
     religion: "Religio, feriae et cultus"
     landeskunde: "Quaestiones de terra foederata"
-  pages:
-    privacy:
-      title: "Secretum"
-      heading: "Ratio secreti"
-      intro: "Breviter: haec applicatio et situs nulla data personalia colligunt, nulla praeconia ostendunt, nullis ministeriis analyticis aut vestigandi utuntur."
-      sections:
-          - heading: "Quid fiat cum paginam aperis"
-            body: "Cum paginam aperis, instrumentum tuum necessario inscriptionem IP, inscriptionem petitam et genus navigatri ad servitrum mittit. Servitrum haec in ephemeride operativa scribit ad errores inveniendos et abusum arcendum. Cum aliis datis non coniunguntur neque tertiis traduntur."
-          - heading: "Crustula et data localia"
-            body: "Crustulum sessionis technice necessarium terram foederatam a te electam et progressum probationis simulatae praesentis meminit, ut operetur; navigatro clauso exstinguitur. Si linguam eligis, alterum crustulum eam electionem per annum meminit. Neutrum te personaliter agnoscit. Responsa exercitationis tua non servantur. Ut paginae visitatae etiam sine rete praesto sint, navigatrum eas in memoria sua servat, quae in instrumento tuo manet."
-          - heading: "Nullae tertiae partes"
-            body: "Situs nullos typos, scripta aut imagines ex aliis servitris onerat. Nullae rationes, nullus aditus, nullae formulae in quibus data personalia inscribere debeas."
-          - heading: "Fons quaestionum"
-            body: "Quaestiones et responsa ex catalogo publico “Leben in Deutschland” Officii Foederalis Migrationis et Profugorum (BAMF) veniunt. Hoc ministerium a BAMF non administratur."
-          - heading: "Iura tua"
-            body: "Ius habes data tua inspiciendi, corrigendi, delendi et tractationem eorum coercendi, necnon apud magistratum datorum tutelae querendi. Cum nulla data de te ut persona serventur, plerumque nihil est quod aperiatur."
-      contact_heading: "Persona responsabilis"
-      contact_missing: "Nulla inscriptio ad communicandum huic institutioni constituta est."
   questions:
     home:
       title: "Initium"

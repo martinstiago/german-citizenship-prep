@@ -36,7 +36,6 @@
     source_code: "Kodiċi tas-sors (Liċenzja MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Għodda indipendenti għall-prattika. Mhijiex affiljata mal-Uffiċċju Federali għall-Migrazzjoni u r-Refuġjati (BAMF), u lanqas mhi mħaddma, riveduta jew approvata minnu. Il-BAMF għandu d-drittijiet kollha fuq il-mistoqsijiet, it-tweġibiet u l-istampi tal-katalogu “Leben in Deutschland”. L-ebda garanzija; it-test uffiċjali biss jgħodd."
   areas:
     democracy: "Il-ħajja f’demokrazija"
     history: "L-istorja u r-responsabbiltà"
@@ -55,24 +54,6 @@
     gesellschaft: "Il-familja, il-ħajja ta’ kuljum u l-għajxien flimkien"
     religion: "Ir-reliġjon, il-festi u l-kultura"
     landeskunde: "Mistoqsijiet dwar l-istat federali"
-  pages:
-    privacy:
-      title: "Privatezza"
-      heading: "Politika tal-privatezza"
-      intro: "Fil-qosor: din l-app u dan is-sit ma jiġbru l-ebda data personali, ma juru l-ebda reklam u ma jużaw l-ebda servizz ta’ analitika jew traċċar."
-      sections:
-        - heading: "X’jiġri meta tiftaħ paġna"
-          body: "Meta tiftaħ paġna, it-tagħmir tiegħek bilfors jibgħat lis-server l-indirizz IP tiegħu, l-indirizz mitlub u t-tip ta’ browser. Is-server jikteb dan f’reġistru operattiv biex isib żbalji u jilqa’ l-abbuż. Ma jiġix magħqud ma’ data oħra u ma jingħatax lil partijiet terzi."
-        - heading: "Cookies u data lokali"
-          body: "Cookie tas-sessjoni teknikament meħtieġa tiftakar l-istat federali li għażilt u l-progress tat-test ta’ prova attwali, biex dan jaħdem; tintemm meta tagħlaq il-browser. Jekk tagħżel lingwa, cookie oħra tiftakar dik l-għażla għal sena. L-ebda waħda miż-żewġ cookies ma tidentifikak personalment. It-tweġibiet tal-prattika tiegħek ma jinħażnux. Biex il-paġni li żort ikunu disponibbli anke offline, il-browser iżommhom fil-cache tiegħu stess, li tibqa’ fuq it-tagħmir tiegħek."
-        - heading: "L-ebda parti terza"
-          body: "Is-sit ma jgħabbi l-ebda font, skript jew stampa minn servers oħra. M’hemmx kontijiet, m’hemmx log-in u m’hemmx formoli fejn trid iddaħħal informazzjoni personali."
-        - heading: "Is-sors tal-mistoqsijiet"
-          body: "Il-mistoqsijiet u t-tweġibiet ġejjin mill-katalogu uffiċjali tal-mistoqsijiet “Leben in Deutschland” tal-Uffiċċju Federali għall-Migrazzjoni u r-Refuġjati (BAMF). Dan is-servizz mhuwiex imħaddem mill-BAMF."
-        - heading: "Id-drittijiet tiegħek"
-          body: "Għandek id-dritt li taċċessa, tikkoreġi, tħassar u tirrestrinġi l-ipproċessar tad-data tiegħek, u li tilmenta ma’ awtorità għall-protezzjoni tad-data. Peress li ma tinħażen l-ebda data dwarek bħala persuna, normalment m’hemm xejn x’jiġi żvelat."
-      contact_heading: "Persuna responsabbli"
-      contact_missing: "Ma ġie ssettjat l-ebda indirizz ta’ kuntatt għal din l-installazzjoni."
   questions:
     home:
       title: "Bidu"

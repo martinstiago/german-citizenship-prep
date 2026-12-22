@@ -36,7 +36,6 @@
     source_code: "Izvorno kodo (MIT licenca)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Korkoro sikljovipnasko alati. Naj phanglo e Federalne Ofisesa vaš Migracija thaj Našade (BAMF), von na keren, na dikhen thaj na podržinen les. O BAMF si les sa o hakaja pe pučhimata, džovapa thaj slike katar o katalogo “Leben in Deutschland”. Nanaj garancija; samo o oficijalno testo ginel pe."
   areas:
     democracy: "Dživdipe ande demokracija"
     history: "Historija thaj odgovornost"
@@ -55,24 +54,6 @@
     gesellschaft: "Familija, sakone diveseko dživdipe thaj khetane bešipe"
     religion: "Dharma, prazniko thaj kultura"
     landeskunde: "Pučhimata pal o federalno them"
-  pages:
-    privacy:
-      title: "Garavdipe"
-      heading: "Politika vaš garavdipe"
-      intro: "Harne: akaja aplikacija thaj web na ćiden personalna podaci, na sikaven reklame thaj na koristin analitika vaj praćenje."
-      sections:
-        - heading: "So ovel kana phutres jekh patrin"
-          body: "Kana phutres jekh patrin, tiro aparati mora te bičhal ko serveri tiri IP adresa, i rodli adresa thaj o tipo e browseresko. O serveri pisinel len ande jekh dnevniko te arakhel greške thaj te ačhavel nalačho koristipe. Na čhiven pes avere podacenca thaj na den pes avere manušenge."
-        - heading: "Cookies thaj lokalna podaci"
-          body: "Jekh tehnički potrebno sesijako cookie pamtil o alosardo them thaj o napredak e probake testosko, te šaj kerel buti; agorisajlo kana phandes o browser. Te alosaresa čhib, dujto cookie pamtil adaja odluka jekh berš. Nijekh cookie na prindžarel tut personalno. Tire sikljovipnaske džovapa na arakhen pes. Te šaj o dikhle patrinja oven vi bizo interneto, o browser arakhel len ande piro cache, so ačhel ke tiro aparati."
-        - heading: "Nanaj trito rig"
-          body: "I web na ładil fontur, skripte vaj slike katar avera serverur. Nanaj akauntur, prijava vaj formulare kaj trubul te pisines personalna podaci."
-        - heading: "Katar avel o pučhimata"
-          body: "O pučhimata thaj o džovapa aven katar o oficijalno katalogo “Leben in Deutschland” e Federalne Ofisesko vaš Migracija thaj Našade (BAMF). Akaja služba na kerel la o BAMF."
-        - heading: "Tire hakaja"
-          body: "Si tut hako te dikhes, te lačhares, te khoses thaj te ograničines i obrada tire podacengi, thaj te žalines tut ko organo vaš zaštita podacengi. Kaj na arakhen pes podaci pal tute sar manuš, obično nanaj so te sikavel pes."
-      contact_heading: "Odgovorno manuš"
-      contact_missing: "Vaš akaja instalacija nanaj dindi kontaktno adresa."
   questions:
     home:
       title: "Starto"

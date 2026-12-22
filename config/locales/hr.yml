@@ -36,7 +36,6 @@
     source_code: "Izvorni kod (licenca MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Neovisan alat za vježbanje. Nije povezan sa Saveznim uredom za migracije i izbjeglice (BAMF), niti ga BAMF vodi, provjerava ili podržava. BAMF ima sva prava na pitanja, odgovore i slike iz kataloga “Leben in Deutschland”. Bez jamstva; vrijedi samo službeni test."
   areas:
     democracy: "Život u demokraciji"
     history: "Povijest i odgovornost"
@@ -55,24 +54,6 @@
     gesellschaft: "Obitelj, svakodnevica i suživot"
     religion: "Religija, blagdani i kultura"
     landeskunde: "Pitanja o saveznoj zemlji"
-  pages:
-    privacy:
-      title: "Privatnost"
-      heading: "Pravila o privatnosti"
-      intro: "Ukratko: ova aplikacija i web-stranica ne prikupljaju osobne podatke, ne prikazuju oglase i ne koriste usluge analitike ili praćenja."
-      sections:
-        - heading: "Što se događa kad otvorite stranicu"
-          body: "Kad otvorite stranicu, vaš uređaj nužno šalje poslužitelju svoju IP adresu, traženu adresu i vrstu preglednika. Poslužitelj to zapisuje u operativni zapisnik radi pronalaženja pogrešaka i sprječavanja zlouporabe. Ti se podaci ne spajaju s drugima i ne prosljeđuju trećima."
-        - heading: "Kolačići i lokalni podaci"
-          body: "Tehnički nužan kolačić sesije pamti odabranu saveznu zemlju i napredak u trenutnom probnom testu kako bi test radio; istječe kad zatvorite preglednik. Ako odaberete jezik, drugi kolačić pamti taj odabir godinu dana. Nijedan vas kolačić osobno ne identificira. Vaši se odgovori pri vježbanju ne spremaju. Kako bi posjećene stranice bile dostupne i izvan mreže, preglednik ih čuva u vlastitoj predmemoriji, koja ostaje na vašem uređaju."
-        - heading: "Bez trećih strana"
-          body: "Stranica ne učitava fontove, skripte ni slike s drugih poslužitelja. Nema računa, prijave ni obrazaca u koje morate unositi osobne podatke."
-        - heading: "Izvor pitanja"
-          body: "Pitanja i odgovori potječu iz službenog kataloga pitanja “Leben in Deutschland” Saveznog ureda za migracije i izbjeglice (BAMF). Ovu uslugu ne vodi BAMF."
-        - heading: "Vaša prava"
-          body: "Imate pravo na pristup, ispravak, brisanje i ograničenje obrade svojih podataka te na pritužbu nadzornom tijelu za zaštitu podataka. Budući da se o vama kao osobi ne pohranjuju podaci, obično nema što priopćiti."
-      contact_heading: "Odgovorna osoba"
-      contact_missing: "Za ovu instalaciju nije postavljena adresa za kontakt."
   questions:
     home:
       title: "Početak"

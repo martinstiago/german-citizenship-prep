@@ -36,7 +36,6 @@
     source_code: "Kuhi kumu (Laikini MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "He mea hoʻomaʻamaʻa kūʻokoʻa. ʻAʻole ia i pili i ke Keʻena Pekelala no ka Neʻe ʻAna a me nā Mahuka (BAMF), ʻaʻole hoʻi lākou e hoʻokele, nānā a ʻāpono paha. No BAMF nā kuleana a pau o nā nīnau, pane a me nā kiʻi o ka papa “Leben in Deutschland”. ʻAʻohe hōʻoia; ʻo ka hōʻike kūhelu wale nō ka mea i helu ʻia."
   areas:
     democracy: "Ke ola ma ke aupuni demokalaka"
     history: "Mōʻaukala a me ke kuleana"
@@ -55,24 +54,6 @@
     gesellschaft: "ʻOhana, ola o kēlā me kēia lā a me ka noho pū"
     religion: "Hoʻomana, lā nui a me ka moʻomeheu"
     landeskunde: "Nā nīnau e pili ana i ka mokuʻāina"
-  pages:
-    privacy:
-      title: "Pilikino"
-      heading: "Kulekele pilikino"
-      intro: "Ma ka pōkole: ʻaʻole hōʻiliʻili kēia polokalamu a me ka pūnaewele i ka ʻikepili pilikino, ʻaʻole hōʻike i nā hoʻolaha a ʻaʻole hoʻohana i nā lawelawe kālailai a hahai paha."
-      sections:
-        - heading: "He aha ka mea e hana ʻia ke wehe ʻoe i kahi ʻaoʻao"
-          body: "Ke wehe ʻoe i kahi ʻaoʻao, pono kāu mea hana e hoʻouna i kona helu IP, ka helu wahi i noi ʻia a me ke ʻano polokalamu kele i ke kikowaena. Kākau ke kikowaena i kēia ma kahi moʻolelo hana e ʻimi i nā hewa a pale i ka hoʻohana hewa. ʻAʻole hoʻohui ʻia me nā ʻikepili ʻē aʻe a ʻaʻole hāʻawi ʻia i nā mea ʻē."
-        - heading: "Nā cookie a me ka ʻikepili kūloko"
-          body: "Hoʻomanaʻo kekahi cookie kau pono i ka mokuʻāina āu i koho ai a me ka holomua o ka hōʻike hoʻāʻo o kēia manawa, i hiki ke hana; pau ia ke pani ʻoe i ka polokalamu kele. Inā koho ʻoe i ʻōlelo, hoʻomanaʻo kekahi cookie ʻelua i kēlā koho no hoʻokahi makahiki. ʻAʻole ʻike kekahi o lāua iā ʻoe iho. ʻAʻole mālama ʻia kāu mau pane hoʻomaʻamaʻa. No ka loaʻa ʻana o nā ʻaoʻao i kipa ʻia me ka pūnaewele ʻole, mālama ka polokalamu kele iā lākou ma kona waihona, e noho ana ma kāu mea hana."
-        - heading: "ʻAʻohe ʻaoʻao ʻekolu"
-          body: "ʻAʻole hoʻouka ka pūnaewele i nā ʻano huapalapala, palapala polokalamu a kiʻi paha mai nā kikowaena ʻē. ʻAʻohe moʻokāki, ʻaʻohe komo ʻana a ʻaʻohe palapala e pono ai ʻoe e hoʻokomo i ka ʻikepili pilikino."
-        - heading: "Ke kumu o nā nīnau"
-          body: "Mai ka papa nīnau kūhelu “Leben in Deutschland” a ke Keʻena Pekelala no ka Neʻe ʻAna a me nā Mahuka (BAMF) nā nīnau a me nā pane. ʻAʻole hoʻokele ʻia kēia lawelawe e BAMF."
-        - heading: "Kou mau kuleana"
-          body: "He kuleana kou e ʻike, hoʻoponopono, holoi a kaupalena i ka hana ʻana i kāu ʻikepili, a e hoʻopiʻi i kahi mana pale ʻikepili. Ma muli o ka mālama ʻole ʻia o ka ʻikepili e pili ana iā ʻoe, ʻaʻohe mea maʻamau e hōʻike ai."
-      contact_heading: "Ke kanaka kuleana"
-      contact_missing: "ʻAʻole i hoʻonohonoho ʻia he helu wahi kelepona no kēia hoʻokomo ʻana."
   questions:
     home:
       title: "Hoʻomaka"

@@ -36,7 +36,6 @@
     source_code: "Code u hiihii (Lisense u MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ikyav i tsaase ishima i i lu iyol i i yô. Ka ken tom u Federal Office for Migration and Refugees (BAMF) ga, BAMF a eren tom a i ga, a tôv i ga, shi a lumun sha mi ga. BAMF ngu a jighjigh sha mbampin, mlumun man mfoto mba ken ruamabera “Leben in Deutschland” cii. Ityendezwa môm ngu ga; ka ikyav i sha gbenda la tseegh ve i varen."
   areas:
     democracy: "Uma ken demokrasi"
     history: "Akaa a tsuaa man itôtyô"
@@ -55,24 +54,6 @@
     gesellschaft: "Tsombor, uma u hanma iyange man lun imôngo"
     religion: "Aôndo u civir, ayange a memen man inja i tar"
     landeskunde: "Mbampin mba gbar u federal"
-  pages:
-    privacy:
-      title: "Myer"
-      heading: "Atindi a myer"
-      intro: "Sha kpuuhi: app ne man websait ne ôr loho u or ga, tese adverti ga, shi er tom a kwagh u tôvon shin u dondon or ga."
-      sections:
-        - heading: "Kwagh u a er shighe u u bugh ikyaren"
-          body: "Shighe u u bugh ikyaren yô, masin wou a tindi adresi u IP, adresi u i pine man ieren i browser sha server kpishi. Server a nger akaa ne ken takeda u tom sha u zuan a mkpeyol man u yangen u eren tom a i dang. I kohol a loho ugen ga, shi i na mbagen ga."
-        - heading: "Cookies man loho ken masin"
-          body: "Cookie u session u i soo sha gbenda u tekinik yô umbur gbar u u tsua man ikyav you i tsaase ishima, sha u i er tom; a kar shighe u u cir browser yô. Aluer u tsua zwa yô, cookie u sha uhar a umbur tsough la inyom môm. Cookie môm kpa fe u sha iyol you ga. I koso mlumun wou u tsaase ishima ga. Sha u akyaren a u nenge a lu sha mi kpaa aluer intanet ngu ga yô, browser a ver a ken ijiir na, i lu ken masin wou."
-        - heading: "Ior mbagen mba ga"
-          body: "Website ne a tôô font, script shin foto ken server mbagen ga. Account ngu ga, nyôron ga, shi fom u u nger loho u iyol you ker kpa ngu ga."
-        - heading: "Hen mbampin mbi due yô"
-          body: "Mbampin man mlumun due ken ruamabera u mbampin u sha gbenda “Leben in Deutschland” u Federal Office for Migration and Refugees (BAMF). Ka BAMF a er tom u ne ga."
-        - heading: "Ian you"
-          body: "U ngu a ian i nengen, i sôron, i hemen man i yangen tom u i er a loho wou, shi u za keghen akaa hen mbayaav mba kuran loho. Er i koso loho u kwagh wou er or nahan ga yô, hanma shighe kwagh môm ngu i tsegher ga."
-      contact_heading: "Or u a lu sha mi yô"
-      contact_missing: "I ver adresi u zuan môm sha installation ne ga."
   questions:
     home:
       title: "Hiihii"

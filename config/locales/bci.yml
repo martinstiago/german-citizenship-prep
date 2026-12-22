@@ -36,7 +36,6 @@
     source_code: "Code klikli (MIT atin)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Like suanlɛ ninnge ng'ɔ jin i bɔbɔ su. Ɔ nin Aofuɛ nin wunfuɛ'm be su biro dandan (BAMF) nunman likawlɛ, be fa dimɛn junman, be nianman su, yɛ be plɛman su. BAMF yɛ ɔ le “Leben in Deutschland” fluwa'n i kosan, tɛlɛ nin foto'm be kwlaa su atin'n. Ndɛ tralɛ nunman; aofuɛ sɔnnzɔ nian'n cɛ yɛ be bu i'n."
   areas:
     democracy: "Demokrasi nun tralɛ"
     history: "Lalafuɛ ndɛ nin junman"
@@ -55,24 +54,6 @@
     gesellschaft: "Awlo, cɛn kwlaa tralɛ nin likawlɛ tralɛ"
     religion: "Sran sɔlɛ, cɛn dandan nin amanmuɔ"
     landeskunde: "Mɛn akpasua'n i kosan"
-  pages:
-    privacy:
-      title: "Like fialɛ"
-      heading: "Like fialɛ mmla"
-      intro: "Kan: app nin intɛrnɛti lika nga be faman sran ndɛ fi, be kleman like atɔlɛ ndɛ, yɛ be faman sran su nianlɛ junman fi be di junman."
-      sections:
-        - heading: "Ngue yɛ ɔ ju kɛ a tike bue'n"
-          body: "Kɛ a tike bue'n, a junman diwa'n sunman i IP adrɛsi, adrɛsi ng'a srɛli'n, nin navigatɛ wafa'n sɛvɛ'n su. Sɛvɛ'n klɛ i sɔ fluwa nun naan w'a wun sa tɛ'm, yɛ w'a tanndan sa tɛ yolɛ su. Be faman uflɛ'm be su, yɛ be faman be man sran uflɛ."
-        - heading: "Cookie nin lɔ ninnge'm"
-          body: "Cookie ng'ɔ ti cinnjin'n bu mɛn akpasua ng'a fali'n nin sɔnnzɔ nian'n i ɲanman'n i akunndan, naan ɔ di junman; kɛ a kata navigatɛ'n su'n ɔ wie. Sɛ a fa aniɛn kun'n, cookie nɲɔn su'n sie i afuɛ kun. Cookie fi siman wɔ. A tɛlɛ'm be siemɛn. Naan bue nga a nianli'm be tra lɛ ɛntɛrnɛti nunman lɛ'n, navigatɛ'n sie be i cache nun, ɔ o a junman diwa'n su."
-        - heading: "Sran uflɛ nunman"
-          body: "Lika'n faman fɔnti, scripti annzɛ foto sɛvɛ uflɛ su. Akɔnti nunman, wlulɛ nunman, yɛ fluwa nga be klɛ sran ndɛ nun'n nunman."
-        - heading: "Kosan'm be finlɛ"
-          body: "Kosan nin tɛlɛ'm be fin Aofuɛ nin wunfuɛ biro dandan (BAMF) i kosan fluwa “Leben in Deutschland” nun. BAMF sunman junman nga i ɲrun."
-        - heading: "A atin'm"
-          body: "A le atin kɛ a nian, a siesie, a nunnun, a tanndan a ndɛ'm be su junman dilɛ, yɛ a fa sa nun kɔman ndɛ sasafuɛ'm be wun. Kɛ be siemɛn a su ndɛ fi'n, atrɛkpa'n like fi nunman lɛ be kle."
-      contact_heading: "Sran ng'ɔ nian su'n"
-      contact_missing: "Be manman adrɛsi fi junman nga i ti."
   questions:
     home:
       title: "Bo bolɛ"

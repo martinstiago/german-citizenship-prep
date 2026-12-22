@@ -59,7 +59,7 @@
     privacy:
       title: "Dateschutz"
       heading: "Dateschutzerklärung"
-      intro: "Kuerz: dës App an dëse Site sammele keng perséinlech Donnéeën, weise keng Reklamm a benotze keng Analys- oder Trackingdéngschter."
+      intro: "Kuerz gesot: dës App an dëse Site weisen keng Reklamm, benotze keng Analys- oder Tracking-Servicer a brauche kee Kont. De Server späichert nëmmen technesch Donnéeën, déi ënnen beschriwwe sinn."
       sections:
           - heading: "Wat geschitt, wann Dir eng Säit opmaacht"
             body: "Wann Dir eng Säit opmaacht, schéckt Ären Apparat noutwendegerweis seng IP-Adress, déi ugefrote Adress an den Typ vum Browser un de Server. De Server schreift dat an e Betribsprotokoll, fir Feeler ze fannen a Mëssbrauch ofzewieren. Et gëtt net mat aneren Donnéeë verbonnen an net un Drëtter weiderginn."
@@ -70,7 +70,7 @@
           - heading: "Quell vun de Froen"
             body: "D'Froen an Äntwerte kommen aus dem offizielle Katalog “Leben in Deutschland” vum Bundesamt fir Migratioun a Flüchtlingen (BAMF). Dësen Déngscht gëtt net vum BAMF bedriwwen."
           - heading: "Är Rechter"
-            body: "Dir hutt d'Recht op Auskunft, Berichtegung, Läschung an Aschränkung vun der Veraarbechtung vun Ären Donnéeën, an op eng Plainte bei enger Dateschutzautoritéit. Well keng Donnéeën iwwer Iech als Persoun gespäichert ginn, gëtt et normalerweis näischt mattzedeelen."
+            body: "Dir hutt d’Recht op Auskonft, Berichtegung, Läschung a Begrenzung vun der Veraarbechtung vun Ären Donnéeën, souwéi d’Recht, Iech bei enger Dateschutzautoritéit ze bekloen. Ausser dem uewe beschriwwene Serverprotokoll gëtt näischt iwwer Iech gespäichert, dofir gëtt et meeschtens wéineg matzedeelen."
       contact_heading: "Verantwortlech Persoun"
       contact_missing: "Fir dës Installatioun gouf keng Kontaktadress festgeluecht."
   questions:

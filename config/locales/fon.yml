@@ -36,7 +36,6 @@
     source_code: "Kɔ́dù (MIT acɛ wema)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nǔkplɔnkplɔn nǔ e nɔ te ɖokponɔ é. É kan kpɔ́ xá Togun sín azɔ̌waxu e nɔ kpɔ́n mɛ e sɛtónú lɛ kpódó mɛ e hɔn wá lɛ kpó é (BAMF) ǎ; ye wɛ nɔ kpé nukún dó wǔ ǎ, ye kpɔ́n ǎ, ye yí gbè nɛ̌ ǎ. BAMF wɛ ɖó acɛ bǐ dó “Leben in Deutschland” sín nùkanbyɔ, sinsɛn kpódó foto lɛ kpó wu. Ganjɛwu ɖebǔ ɖè ǎ; wekanjijɔ ɖesu kɛɖɛ wɛ è nɔ xà."
   areas:
     democracy: "Gbɛ̀ nɔ démocratie mɛ"
     history: "Tan kpódó azɔgban kpó"
@@ -55,24 +54,6 @@
     gesellschaft: "Xwédo, ayǐhɔ́ngbe ayǐhɔ́ngbe gbɛzán kpódó gbɛ̀ ɖó kpɔ́ kpó"
     religion: "Sinsɛn, xwè lɛ kpódó aca kpó"
     landeskunde: "Tò kpɛví sín nùkanbyɔ lɛ"
-  pages:
-    privacy:
-      title: "Nǔ mɛɖesunɔ tɔn"
-      heading: "Nǔ mɛɖesunɔ tɔn sín sɛ́n"
-      intro: "Ðò kpɛɖé mɛ: app kpódó site elɔ kpó nɔ bɛ́ mɛ sín linlin ɖebǔ kplé ǎ, nɔ xlɛ́ publicité ǎ, lobo nɔ zán nǔ e nɔ xwedó mɛ é ɖebǔ ǎ."
-      sections:
-        - heading: "Nǔ e nɔ jɛ hwenu e a hun wexwɛ ɖé é"
-          body: "Hwenu e a hun wexwɛ ɖé é ɔ, mɔ̌ towe nɔ sɛ́ IP adrɛsi tɔn, adrɛsi e è byɔ é kpódó navigateur alɔkpa kpó dó serveur ɔ. Serveur ɔ nɔ wlán dó, bo na dó mɔ nǔ e ma sɔgbe ǎ lɛ é, bo glɔ́n alì nú zinzan nyanya. È nɔ sɔ́ kpé ɖé ɖevo ǎ, lobo nɔ sɔ́ nú mɛ ɖevo ǎ."
-        - heading: "Cookie lɛ kpódó linlin mɔ̌ jí tɔn lɛ kpó"
-          body: "Cookie ɖé e ɖò dandan é nɔ flín tò kpɛví e a cyan é kpódó wekanjijɔ tɛnkpɔn towe sín nukɔnyiyi kpó; é nɔ fó hwenu e a sú navigateur ɔ é. Enyi a cyan gbè ɖé ɔ, cookie wegɔ nɔ flín ɛ nú xwè ɖokpo. Ðě ɖebǔ nɔ tuùn mɛ e a nyí é ǎ. È nɔ sɔ́ sinsɛn towe lɛ ɖó ǎ. Bɔ a na sixu mɔ wexwɛ e a kpɔ́n lɛ é ɛ́ntɛ́nɛ́ti ma ɖè ǎ ɔ, navigateur ɔ nɔ hɛn ye ɖó mɔ̌ towe mɛ."
-        - heading: "Mɛ ɖevo ɖè ǎ"
-          body: "Site ɔ nɔ yí wema wuntun, script abǐ foto ɖebǔ sín serveur ɖevo jí ǎ. Kɔ́ntì ɖè ǎ, byɔbyɔ mɛ ɖè ǎ, wema e mɛ a na wlán linlin towe ɖó é ɖè ǎ."
-        - heading: "Fí e nùkanbyɔ lɛ gosin é"
-          body: "Nùkanbyɔ lɛ kpódó sinsɛn lɛ kpó gosin BAMF sín wema “Leben in Deutschland” mɛ. BAMF wɛ nɔ wà azɔ̌ elɔ ǎ."
-        - heading: "Acɛ towe lɛ"
-          body: "A ɖó acɛ bo na kpɔ́n linlin towe lɛ, bo jla ɖó, bo súnsún, bo sɔ́ dogbó dó zinzan tɔn nu, lobo dó hwɛ xá mɛ e nɔ cɔ́ linlin lɛ é. Ðó è nɔ sɔ́ linlin ɖebǔ dó wutu towe ɖó ǎ wu ɔ, nǔ ɖebǔ nɔ lɛ́ ɖè bɔ è na xlɛ́ ǎ."
-      contact_heading: "Mɛ e ɖó azɔgban é"
-      contact_missing: "È sɔ́ adrɛsi ɖebǔ dó nú ali elɔ ǎ."
   questions:
     home:
       title: "Bǐbɛ̌mɛ"

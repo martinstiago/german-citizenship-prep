@@ -36,7 +36,6 @@
     source_code: "Kode somber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latèyan sè mandiri. Tadâ' hobungngana bi' Kantor Federal kaangghuy Migrasi bân Pengungsi (BAMF), bân BAMF ta' ngalola, ta' mareksa, otabâ ta' nyatujui. BAMF sè andhi' kabbhi hak dâri pertanyaan, jawâbân, bân ghâmbhâr è katalog “Leben in Deutschland”. Tadâ' jaminan; coma ujian resmi sè èètong."
   areas:
     democracy: "Oḍi' è nagârâ demokrasi"
     history: "Sajara bân tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kaluarga, oḍi' saarè-arè, bân oḍi' aberreng"
     religion: "Aghâma, arè raja, bân budaya"
     landeskunde: "Pertanyaan nagârâ bagiyan"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Intina: aplikasi bân situs rèya ta' ngompollaghi data pribadi, ta' nampilaghi iklan, bân ta' ngangghuy layanan analisis otabâ pelacakan."
-      sections:
-        - heading: "Apa sè kadhâddhiyân bâkto muka' halaman"
-          body: "Bâkto ba'na muka' halaman, parangkatta ba'na pastè ngèrèm alamat IP, alamat sè èpènta, bân jennis browser ka server. Server nyatet rowa è log operasional kaangghuy nyarè kasalaan bân nyegah panyalahghunaan. Data rowa ta' èghâbhung bi' data laèn bân ta' èberri' ka pihak katello'."
-        - heading: "Cookie bân data lokal"
-          body: "Cookie sesi sè parlo sacara teknis ngèngaè nagârâ bagiyan sè èpèlè bân kamajuwân ujian latèyan sè satèya, sopaja bisa ajâlân; cookie rowa marè mon browser ètotop. Mon ba'na mèlè bhâsa, cookie sè kaping duwâ' ngèngaè pèlèyan rowa salama sataon. Tadâ' cookie sè ngenalè ba'na sacara pribadi. Jawâbân latèyanna ba'na ta' èsimpen. Sopaja halaman sè la èbukka' bisa èbukka' offline, browser nyimpen è cache dhibi', sè tetep bâdâ è parangkatta ba'na."
-        - heading: "Tadâ' pihak katello'"
-          body: "Situs rèya ta' muat font, skrip, otabâ ghâmbhâr dâri server laèn. Tadâ' akun, login, otabâ formulir sè kodhu èèssè' informasi pribadi."
-        - heading: "Somber pertanyaan"
-          body: "Pertanyaan bân jawâbân asalla dâri katalog pertanyaan resmi “Leben in Deutschland” dâri Kantor Federal kaangghuy Migrasi bân Pengungsi (BAMF). Layanan rèya ta' èkalola bi' BAMF."
-        - heading: "Hakka ba'na"
-          body: "Ba'na andhi' hak kaangghuy ngakses, abecce'è, ngapos, bân abâtesè pangolahan datana ba'na, bân ngadu ka otoritas perlindungan data. Polana tadâ' data ngennèngè ba'na sè èsimpen, biasana tadâ' sè kodhu èberri' taowaghi."
-      contact_heading: "Orèng sè tanggung jawab"
-      contact_missing: "Tadâ' alamat kontak sè èator kaangghuy pamasangan rèya."
   questions:
     home:
       title: "Molaè"

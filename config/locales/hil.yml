@@ -36,7 +36,6 @@
     source_code: "Source code (Lisensya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Independiente nga gamit sa pagpraktis. Wala ini kaangtanan sa Pederal nga Opisina para sa Migrasyon kag mga Refugee (BAMF), kag indi sila ang nagapadalagan, nagasusi ukon nagaaprobar sini. Iya sang BAMF ang tanan nga kinamatarong sa mga pamangkot, sabat kag laragway sang katalogo nga “Leben in Deutschland”. Wala garantiya; ang opisyal nga eksamen lang ang ginaisip."
   areas:
     democracy: "Pagkabuhi sa demokrasya"
     history: "Kasaysayan kag responsibilidad"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, adlaw-adlaw nga kabuhi kag pag-updanay"
     religion: "Relihiyon, piesta kag kultura"
     landeskunde: "Mga pamangkot parte sa pederal nga estado"
-  pages:
-    privacy:
-      title: "Pribasidad"
-      heading: "Polisiya sa pribasidad"
-      intro: "Sa malip-ot: wala nagatipon sang personal nga datos ining app kag website, wala nagapakita sang anunsyo kag wala nagagamit sang serbisyo sa analisis ukon pagsubay."
-      sections:
-        - heading: "Ano ang nagakatabo kon magbukas ka sang pahina"
-          body: "Kon magbukas ka sang pahina, kinahanglan nga ipadala sang imo device sa server ang IP address sini, ang adres nga ginpangayo kag ang klase sang browser. Ginasulat ini sang server sa log sang operasyon agod makita ang mga sala kag mapunggan ang pag-abuso. Indi ini ginaupod sa iban nga datos kag indi ginahatag sa iban."
-        - heading: "Cookies kag lokal nga datos"
-          body: "Ang kinahanglanon nga session cookie nagadumdom sang imo ginpili nga pederal nga estado kag sang pag-uswag sang karon nga praktis nga eksamen, agod magdalagan ini; nagatapos ini kon isira mo ang browser. Kon magpili ka sang lengguahe, ang ikaduha nga cookie nagadumdom sini sa sulod sang isa ka tuig. Wala sa ila ang nagakilala sa imo bilang tawo. Wala ginatipigan ang imo mga sabat sa praktis. Agod makuha man bisan offline ang mga pahina nga nabisita, ginatago sila sang browser sa iya kaugalingon nga cache, nga nagapabilin sa imo device."
-        - heading: "Wala sang ikatlo nga partido"
-          body: "Ang site wala nagaload sang mga font, script ukon laragway halin sa iban nga server. Wala sang account, wala pag-sign in kag wala porma nga kinahanglan mo butangan sang personal nga impormasyon."
-        - heading: "Ginhalinan sang mga pamangkot"
-          body: "Ang mga pamangkot kag sabat halin sa opisyal nga katalogo sang pamangkot nga “Leben in Deutschland” sang Pederal nga Opisina para sa Migrasyon kag mga Refugee (BAMF). Indi ang BAMF ang nagapadalagan sini nga serbisyo."
-        - heading: "Ang imo mga kinamatarong"
-          body: "May kinamatarong ka nga makita, matadlong, mapanas kag malimitahan ang pagproseso sang imo datos, kag magreklamo sa awtoridad sa proteksyon sang datos. Tungod wala sang datos parte sa imo bilang tawo nga ginatipigan, kasagaran wala sang dapat ipahibalo."
-      contact_heading: "Responsable nga tawo"
-      contact_missing: "Wala sang adres sang kontak nga ginbutang para sa sini nga instalasyon."
   questions:
     home:
       title: "Umpisa"

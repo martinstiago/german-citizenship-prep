@@ -36,7 +36,6 @@
     source_code: "Ikhodi yemtfombo (Ilayisensi ye-MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Lithulusi lekutilolonga lelitimele. Alihlangani neLihhovisi Lemfelandzawonye Lekufuduka Nebabaleki (BAMF), aliphatfwa, alikahlolwa futsi alikagunyatwa ngilo. I-BAMF inawo onkhe emalungelo emibuto, etimphendvulo netitfombe teluhla “Leben in Deutschland”. Kute siciniseko; sivivinyo lesisemtsetfweni kuphela lesibalwako."
   areas:
     democracy: "Kuphila kuntsandvo yelinyenti"
     history: "Umlandvo nesibopho"
@@ -55,24 +54,6 @@
     gesellschaft: "Umndeni, imphilo yamalanga onkhe nekuhlalisana"
     religion: "Inkholo, emalanga ekuphumula nemasiko"
     landeskunde: "Imibuto yesifundza"
-  pages:
-    privacy:
-      title: "Bumfihlo"
-      heading: "Inchubomgomo yebumfihlo"
-      intro: "Ngemafuphi: le-app nalewebhusayithi ayicoci imininingwane yemuntfu, ayikhombisi tikhangiso futsi ayisebentisi tinsita tekuhlatiya nobe tekulandzelela."
-      sections:
-        - heading: "Lokwenteka nawuvula likhasi"
-          body: "Nawuvula likhasi, idivayisi yakho kudzingeka itfumele likheli le-IP, likheli lelicelwe neluhlobo lwesiphequluli kuseva. Iseva ikubhala ebhukwini lekusebenta kute itfole emaphutsa futsi ivimbele kusetjentiswa kabi. Akuhlanganiswa naleminye imininingwane futsi akuniketwa labanye."
-        - heading: "Ema-cookie nemininingwane yasendzaweni"
-          body: "I-cookie yesikhatsi ledzingekako ngekwebuchwepheshe ikhumbula sifundza losikhetsile nenchubekelembili yesivivinyo sekutilolonga samanje, kute sisebente; iyaphela nawuvala siphequluli. Nawukhetsa lulwimi, i-cookie yesibili ikhumbula loko kukhetsa umnyaka munye. Kute i-cookie lekuveta kutsi ungubani. Timphendvulo takho tekutilolonga atigcinwa. Kute emakhasi lowavakashele atfolakale nangaphandle kwe-inthanethi, siphequluli siwagcina endzaweni yaso, lehlala kudivayisi yakho."
-        - heading: "Kute labanye bantfu"
-          body: "Iwebhusayithi ayilayishi emafonti, emascript nobe titfombe kuletinye tiseva. Kute ema-akhawunti, kute kungena futsi kute emafomu lokufanele ubhale kuwo imininingwane yakho."
-        - heading: "Umtfombo wemibuto"
-          body: "Imibuto netimphendvulo kuvela eluhleni lwemibuto lolusemtsetfweni “Leben in Deutschland” lweLihhovisi Lemfelandzawonye Lekufuduka Nebabaleki (BAMF). Lensita ayiphatfwa yi-BAMF."
-        - heading: "Emalungelo akho"
-          body: "Unelilungelo lekubona, kulungisa, kusula nekunciphisa kusetjentiswa kwemininingwane yakho, nekukhalaza esikhungweni sekuvikela imininingwane. Njengoba kute imininingwane ngawe legcinwako, ngalokuvamile kute lokungavetwa."
-      contact_heading: "Umuntfu lophetse"
-      contact_missing: "Kute likheli lekuchumana lelifakiwe kuloku kufakwa."
   questions:
     home:
       title: "Kucala"

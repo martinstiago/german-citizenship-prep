@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latihan na mandiri. Lang dong hubunganni pakon Kantor Federal Migrasi pakon Pengungsi (BAMF), janah lang ikelola, ipareksa atap idukung sidea. BAMF do simada ganup hak bani sungkun-sungkun, balosan pakon gambar ni katalog “Leben in Deutschland”. Lang dong jaminan; ujian resmi do tumang na ietong."
   areas:
     democracy: "Manggoluh ibagas demokrasi"
     history: "Sejarah pakon tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, pargoluhan sadari-ari pakon rap manggoluh"
     religion: "Agama, ari raya pakon budaya"
     landeskunde: "Sungkun-sungkun pasal nagara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Sibeak-beakna: aplikasi pakon situs on lang manumpul data pribadi, lang patuduhkon iklan janah lang mamakei layanan analisis atap palacakan."
-      sections:
-        - heading: "Aha na masa sanggah ibuka ham halaman"
-          body: "Sanggah ibuka ham halaman, perangkatmu wajib mangkirimkon alamat IP-ni, alamat na ipindo pakon jenis browser hu server. Server manuratkon in hubagas log halani mandarami na salah pakon manahan panyalahgunaan. Lang igabungkon pakon data na legan janah lang ibere hu pihak patoluhon."
-        - heading: "Cookie pakon data lokal"
-          body: "Sada cookie sesi na porlu sacara teknis mangingat nagara bagian na ipilih ham pakon perkembangan ujian latihan, ase boi mardalan; salpu do ai sanggah itutup ham browser. Anggo ipilih ham sahap, cookie paduahon mangingat pilihan ai satahun. Lang dong na boi mananda ham sacara pribadi. Balosan latihanmu lang isimpan. Ase halaman na domma ikunjungi boi ibuka offline, browser manimpanni ibagas cache-ni, na tading bani perangkatmu."
-        - heading: "Lang dong pihak patoluhon"
-          body: "Situs on lang mambuat font, skrip atap gambar humbani server na legan. Lang dong akun, lang dong login janah lang dong formulir na mangharuskon ham mangisi informasi pribadi."
-        - heading: "Sumber sungkun-sungkun"
-          body: "Sungkun-sungkun pakon balosan roh humbani katalog resmi “Leben in Deutschland” ni Kantor Federal Migrasi pakon Pengungsi (BAMF). Layanan on lang ikelola BAMF."
-        - heading: "Hakmu"
-          body: "Dong hakmu laho mangidah, mambaen sintong, mamupus pakon mambatasi pengolahan datamu, janah mangadu hu otoritas perlindungan data. Halani lang dong data pasal dirimu na isimpan, biasani lang dong na porlu ipatugah."
-      contact_heading: "Halak na martanggung jawab"
-      contact_missing: "Lang dong alamat kontak na ietapkon hu instalasi on."
   questions:
     home:
       title: "Parlobei"

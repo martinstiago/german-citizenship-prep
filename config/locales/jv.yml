@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Piranti latihan mandhiri. Ora ana gandheng cenenge karo Kantor Federal kanggo Migrasi lan Pengungsi (BAMF), lan ora dioperasikake, dipriksa utawa disengkuyung dening kantor kuwi. BAMF nduweni kabeh hak ing pitakon, wangsulan lan gambar saka katalog “Leben in Deutschland”. Ora ana jaminan; mung tes resmi sing dianggep."
   areas:
     democracy: "Urip ing negara demokrasi"
     history: "Sejarah lan tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kulawarga, urip saben dina lan urip bebarengan"
     religion: "Agama, dina prei lan budaya"
     landeskunde: "Pitakon negara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Cekake: aplikasi lan situs web iki ora nglumpukake data pribadi, ora nampilake iklan lan ora nganggo layanan analitik utawa pelacakan."
-      sections:
-          - heading: "Apa sing kedadeyan nalika sampeyan mbukak kaca"
-            body: "Nalika sampeyan mbukak kaca, piranti sampeyan mesthi ngirim alamat IP, alamat sing dijaluk lan jinis peramban menyang server. Server nyathet iki ing log operasional kanggo nemokake kesalahan lan nangkal panyalahgunaan. Data iki ora digabung karo data liya lan ora diwenehake marang pihak katelu."
-          - heading: "Cookie lan data lokal"
-            body: "Cookie sesi sing pancen perlu sacara teknis ngeling-eling negara bagian sing sampeyan pilih lan kemajuan tes latihan sing lagi mlaku, supaya bisa jalan; cookie iki entek nalika peramban ditutup. Yen sampeyan milih basa, cookie kapindho ngeling-eling pilihan kuwi suwene setaun. Loro-lorone ora ngenali sampeyan sacara pribadi. Wangsulan latihan sampeyan ora disimpen. Supaya kaca sing wis dibukak uga kasedhiya offline, peramban nyimpen ing cache dhewe, sing tetep ana ing piranti sampeyan."
-          - heading: "Ora ana pihak katelu"
-            body: "Situs iki ora muat font, skrip utawa gambar saka server liya. Ora ana akun, ora ana login lan ora ana formulir sing kudu diisi informasi pribadi."
-          - heading: "Sumber pitakon"
-            body: "Pitakon lan wangsulan asale saka katalog resmi “Leben in Deutschland” saka Kantor Federal kanggo Migrasi lan Pengungsi (BAMF). Layanan iki ora dioperasikake dening BAMF."
-          - heading: "Hak sampeyan"
-            body: "Sampeyan nduweni hak kanggo ngakses, mbenerake, mbusak lan mbatesi pangolahan data sampeyan, lan wadul marang lembaga pangayoman data. Amarga ora ana data babagan sampeyan sing disimpen, biasane ora ana sing perlu diwenehake."
-      contact_heading: "Wong sing tanggung jawab"
-      contact_missing: "Durung ana alamat kontak sing disetel kanggo instalasi iki."
   questions:
     home:
       title: "Wiwitan"

@@ -36,7 +36,6 @@
     source_code: "Código ypy (MIT licencia)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Tembiporu ñembokatupyrýrã ijeheguíva. Ndoikói Oficina Federal de Migración y Refugiados (BAMF) ndive, ha BAMF ndomboguatái, ndohesa'ỹijói ni ndoneĩri. BAMF mba'e opaite derécho “Leben in Deutschland” porandu, mbohovái ha ta'ãnga rehegua. Ndaipóri garantía; prueba teéva año ovale."
   areas:
     democracy: "Jeiko democracia-pe"
     history: "Tembiasakue ha rembiapoukapy"
@@ -55,24 +54,6 @@
     gesellschaft: "Ogaygua, ára ha ára rekove ha oñondive jeiko"
     religion: "Jerovia, arete ha arandupy"
     landeskunde: "Porandu estado federal rehegua"
-  pages:
-    privacy:
-      title: "Ñemiguáva"
-      heading: "Ñemiguáva rehegua política"
-      intro: "Mbykyhápe: ko aplicación ha web ndombyatýi marandu tapichagua, ndohechaukái ñemurã ha ndoipurúi análisis térã rastreo."
-      sections:
-        - heading: "Mba'épa oiko reipe'a jave peteĩ kuatiarogue"
-          body: "Reipe'a jave kuatiarogue, ne aparato omondova'erã servidor-pe IP, dirección ojejeruréva ha navegador ojepurúva. Servidor ohai upéva registro técnico-pe ojuhu hag̃ua jejavy ha ombotove hag̃ua jeporu vai. Noñembojoajúi ambue marandu ndive ha noñeme'ẽi ambue tapichápe."
-        - heading: "Cookies ha marandu upepegua"
-          body: "Peteĩ cookie de sesión tekotevẽva imandu'a estado federal reiporavóva ha prueba ñeha'ã ko'ág̃agua rehe, omba'apo hag̃ua; opa remboty vove navegador. Reiporavóramo ñe'ẽ, ambue cookie imandu'a upe rehe peteĩ ary. Mokõive ndaikuaái mávapa nde. Ne mbohovái ñembokatupyrýpe noñeñongatúi. Kuatiarogue rehechava'ekue oĩ hag̃ua avei internet'ỹre, navegador oñongatu caché-pe, opytáva ne aparato-pe."
-        - heading: "Ndaipóri ambue"
-          body: "Ko página ndogueruhái fuente, script ni ta'ãnga ambue servidor-gui. Ndaipóri cuenta, ñemboike ni formulario remoĩva'erãha nde marandu."
-        - heading: "Porandu ouha"
-          body: "Porandu ha mbohovái ou porandu aty teéva “Leben in Deutschland” Oficina Federal de Migración y Refugiados (BAMF) mba'évagui. BAMF ndomboguatái ko servicio."
-        - heading: "Nde derécho"
-          body: "Reguereko derécho rehecha, remyatyrõ, rembogue ha remomichĩ hag̃ua nde marandu jeporu, ha reity hag̃ua queja autoridad de protección de datos-pe. Noñeñongatúigui marandu nderehegua, jepivegua ndaipóri mba'e oje'e va'erã."
-      contact_heading: "Tapicha oñangarekóva"
-      contact_missing: "Ko instalación-pe g̃uarã noñemoĩri dirección de contacto."
   questions:
     home:
       title: "Ñepyrũ"

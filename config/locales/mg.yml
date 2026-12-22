@@ -36,7 +36,6 @@
     source_code: "Kaody loharano (lisansa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Fitaovam-panazarana mahaleo tena. Tsy misy ifandraisany amin'ny Birao Federalin'ny Fifindra-monina sy ny Mpialokaloka (BAMF) izy, ary tsy ny BAMF no mitantana, nanamarina na nanaiky azy. An'ny BAMF ny zo rehetra amin'ny fanontaniana, valiny ary sary ao amin'ny katalaogy “Leben in Deutschland”. Tsy misy antoka; ny fanadinana ofisialy ihany no manan-kery."
   areas:
     democracy: "Miaina ao anaty demokrasia"
     history: "Tantara sy andraikitra"
@@ -55,24 +54,6 @@
     gesellschaft: "Fianakaviana, fiainana andavanandro ary fiaraha-miaina"
     religion: "Fivavahana, fety ary kolontsaina"
     landeskunde: "Fanontaniana momba ny fanjakana federaly"
-  pages:
-    privacy:
-      title: "Fiainana manokana"
-      heading: "Politikan'ny fiainana manokana"
-      intro: "Raha fintinina: tsy manangona angona manokana ity fampiharana sy tranonkala ity, tsy mampiseho dokambarotra ary tsy mampiasa tolotra fandalinana na fanarahana."
-      sections:
-        - heading: "Ny zava-mitranga rehefa manokatra pejy ianao"
-          body: "Rehefa manokatra pejy ianao dia tsy maintsy mandefa ny adiresy IP, ny adiresy nangatahina ary ny karazana navigateur ny fitaovanao any amin'ny serveur. Soratan'ny serveur ao amin'ny diary fiasana izany mba hitadiavana hadisoana sy hisorohana fanararaotana. Tsy atambatra amin'ny angona hafa izany ary tsy omena antoko fahatelo."
-        - heading: "Cookies sy angona ao amin'ny fitaovana"
-          body: "Cookie fotoana iray ilaina ara-teknika no mitadidy ny fanjakana federaly nofidinao sy ny fandrosoan'ny fanadinana andrana ankehitriny mba handehanany; mifarana izy rehefa akatonao ny navigateur. Raha misafidy fiteny ianao dia misy cookie faharoa mitadidy izany safidy izany mandritra ny herintaona. Tsy misy amin'ireo cookie ireo mamantatra anao manokana. Tsy voatahiry ny valinteninao amin'ny fanazarana. Mba ho azo jerena tsy misy aterineto koa ny pejy notsidihina, dia tehirizin'ny navigateur ao amin'ny cache-ny izany, izay mijanona ao amin'ny fitaovanao."
-        - heading: "Tsy misy antoko fahatelo"
-          body: "Tsy maka endri-tsoratra, script na sary avy amin'ny serveur hafa ny tranonkala. Tsy misy kaonty, fidirana na taratasy fenoina mila ampidiranao angona manokana."
-        - heading: "Loharanon'ny fanontaniana"
-          body: "Ny fanontaniana sy ny valiny dia avy amin'ny katalaogy ofisialy “Leben in Deutschland” an'ny Birao Federalin'ny Fifindra-monina sy ny Mpialokaloka (BAMF). Tsy ny BAMF no mitantana ity tolotra ity."
-        - heading: "Ny zonao"
-          body: "Manan-jo hijery, hanitsy, hamafa ary hametra ny fikirakirana ny angonao ianao, ary hitaraina amin'ny manampahefana miaro ny angona. Satria tsy misy angona momba anao voatahiry, dia matetika tsy misy zavatra hambara."
-      contact_heading: "Tompon'andraikitra"
-      contact_missing: "Tsy nisy adiresy fifandraisana napetraka ho an'ity fametrahana ity."
   questions:
     home:
       title: "Fandraisana"

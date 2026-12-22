@@ -59,7 +59,7 @@
     privacy:
       title: "Privasi"
       heading: "Kebijakan privasi"
-      intro: "Singkatnya: aplikasi dan situs web ini tidak mengumpulkan data pribadi, tidak menampilkan iklan, dan tidak menggunakan layanan analitik atau pelacakan."
+      intro: "Singkatnya: aplikasi dan situs web ini tidak menampilkan iklan, tidak memakai layanan analitik atau pelacakan, dan tidak memerlukan akun. Server hanya mencatat data teknis yang dijelaskan di bawah."
       sections:
         - heading: "Apa yang terjadi saat Anda membuka halaman"
           body: "Saat Anda membuka halaman, perangkat Anda mau tidak mau mengirimkan alamat IP, alamat yang diminta, dan jenis peramban ke server. Server mencatatnya dalam log operasional untuk menemukan kesalahan dan menangkal penyalahgunaan. Data ini tidak digabungkan dengan data lain dan tidak diberikan kepada pihak ketiga."
@@ -70,7 +70,7 @@
         - heading: "Sumber soal"
           body: "Soal dan jawaban berasal dari katalog soal resmi “Leben in Deutschland” milik Kantor Federal Migrasi dan Pengungsi (BAMF). Layanan ini tidak dioperasikan oleh BAMF."
         - heading: "Hak Anda"
-          body: "Anda berhak mengakses, memperbaiki, menghapus, dan membatasi pemrosesan data Anda, serta mengajukan keluhan kepada otoritas perlindungan data. Karena tidak ada data tentang Anda sebagai pribadi yang disimpan, biasanya tidak ada yang perlu diungkapkan."
+          body: "Anda berhak mengakses, memperbaiki, menghapus, dan membatasi pemrosesan data Anda, serta mengadu kepada otoritas perlindungan data. Selain log server yang dijelaskan di atas, tidak ada apa pun tentang Anda yang disimpan, sehingga biasanya hanya sedikit yang dapat diungkapkan."
       contact_heading: "Penanggung jawab"
       contact_missing: "Belum ada alamat kontak yang ditetapkan untuk instalasi ini."
   questions:

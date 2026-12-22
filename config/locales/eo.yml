@@ -36,7 +36,6 @@
     source_code: "Fontkodo (permesilo MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sendependa ekzercilo. Ĝi ne estas ligita kun la Federacia Oficejo por Migrado kaj Rifuĝintoj (BAMF), nek funkciigata, kontrolita aŭ aprobita de ĝi. BAMF posedas ĉiujn rajtojn pri la demandoj, respondoj kaj bildoj de la demandaro “Leben in Deutschland”. Sen garantio; validas nur la oficiala testo."
   areas:
     democracy: "Vivi en demokratio"
     history: "Historio kaj respondeco"
@@ -55,24 +54,6 @@
     gesellschaft: "Familio, ĉiutaga vivo kaj kunvivado"
     religion: "Religio, festoj kaj kulturo"
     landeskunde: "Demandoj pri la federacia lando"
-  pages:
-    privacy:
-      title: "Privateco"
-      heading: "Privateca politiko"
-      intro: "Mallonge: ĉi tiu aplikaĵo kaj retejo kolektas neniujn personajn datumojn, montras neniun reklamon kaj uzas neniujn analizajn aŭ spurajn servojn."
-      sections:
-        - heading: "Kio okazas kiam vi malfermas paĝon"
-          body: "Kiam vi malfermas paĝon, via aparato nepre sendas al la servilo sian IP-adreson, la petitan adreson kaj la specon de retumilo. La servilo skribas tion en funkcian protokolon por trovi erarojn kaj forbari misuzon. Ĝi ne estas kombinata kun aliaj datumoj kaj ne transdonata al aliaj."
-        - heading: "Kuketoj kaj lokaj datumoj"
-          body: "Teknike necesa seanca kuketo memoras la elektitan federacian landon kaj la progreson de la nuna provtesto, por ke ĝi funkciu; ĝi finiĝas kiam vi fermas la retumilon. Se vi elektas lingvon, dua kuketo memoras tiun elekton dum unu jaro. Neniu el ili identigas vin persone. Viaj ekzercaj respondoj ne estas konservataj. Por ke vizititaj paĝoj disponeblu ankaŭ senkonekte, la retumilo tenas ilin en sia propra kaŝmemoro, kiu restas sur via aparato."
-        - heading: "Neniuj triaj partioj"
-          body: "La retejo ŝargas neniujn tiparojn, skriptojn aŭ bildojn de aliaj serviloj. Ne ekzistas kontoj, ensalutado aŭ formularoj, en kiujn vi devus enigi personajn informojn."
-        - heading: "Fonto de la demandoj"
-          body: "La demandoj kaj respondoj venas el la oficiala demandaro “Leben in Deutschland” de la Federacia Oficejo por Migrado kaj Rifuĝintoj (BAMF). BAMF ne funkciigas ĉi tiun servon."
-        - heading: "Viaj rajtoj"
-          body: "Vi rajtas aliri, korekti, forigi kaj limigi la traktadon de viaj datumoj, kaj plendi al aŭtoritato pri datumprotekto. Ĉar neniuj datumoj pri vi kiel persono estas konservataj, kutime estas nenio por malkaŝi."
-      contact_heading: "Respondeculo"
-      contact_missing: "Neniu kontaktadreso estas agordita por ĉi tiu instalaĵo."
   questions:
     home:
       title: "Starto"

@@ -2,10 +2,10 @@ import { Controller } from "@hotwired/stimulus"
 
 // Filters the language list while typing; Enter takes the first match. Without JavaScript the whole list is there.
 export default class extends Controller {
-  static targets = ["input", "item", "group", "empty"]
+  static targets = ["search", "input", "item", "group", "empty"]
 
   connect() {
-    this.inputTarget.hidden = false
+    this.searchTarget.hidden = false
     // Not on touch screens: the keyboard would cover the suggestions.
     if (matchMedia("(pointer: fine)").matches) this.inputTarget.focus()
   }
@@ -21,13 +21,16 @@ export default class extends Controller {
   }
 
   choose(event) {
+    // Enter that only confirms text being composed (Chinese, Japanese, Korean input) picks nothing.
+    if (event.isComposing || event.keyCode === 229) return
     event.preventDefault()
     const query = this.normalize(this.inputTarget.value)
     if (query === "") return
 
     const matches = this.itemTargets.filter((item) => !item.hidden && !item.closest("[hidden]"))
-    // A name or code that starts with what was typed beats one that merely contains it.
-    const best = matches.find((item) => item.dataset.search.split(" ").some((word) => word.startsWith(query))) || matches[0]
+    // The language code itself first ("es" is Spanish, not Esperanto), then a name starting with what was typed.
+    const best = matches.find((item) => item.dataset.code === query) ||
+      matches.find((item) => item.dataset.search.split(" ").some((word) => word.startsWith(query))) || matches[0]
     best?.querySelector("a").click()
   }
 

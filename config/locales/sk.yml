@@ -36,7 +36,6 @@
     source_code: "Zdrojový kód (licencia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nezávislý nástroj na precvičovanie. Nie je prepojený so Spolkovým úradom pre migráciu a utečencov (BAMF), ten ho neprevádzkuje, nekontroluje ani neschvaľuje. BAMF vlastní všetky práva na otázky, odpovede a obrázky z katalógu “Leben in Deutschland”. Bez záruky; platí len oficiálny test."
   areas:
     democracy: "Život v demokracii"
     history: "Dejiny a zodpovednosť"
@@ -55,24 +54,6 @@
     gesellschaft: "Rodina, každodenný život a spolunažívanie"
     religion: "Náboženstvo, sviatky a kultúra"
     landeskunde: "Otázky o spolkovej krajine"
-  pages:
-    privacy:
-      title: "Súkromie"
-      heading: "Zásady ochrany súkromia"
-      intro: "Stručne: táto aplikácia a web nezbierajú osobné údaje, nezobrazujú reklamy a nepoužívajú analytické ani sledovacie služby."
-      sections:
-        - heading: "Čo sa stane pri otvorení stránky"
-          body: "Keď otvoríte stránku, vaše zariadenie nevyhnutne odošle serveru svoju IP adresu, požadovanú adresu a typ prehliadača. Server ich zapíše do prevádzkového záznamu, aby našiel chyby a bránil zneužitiu. Nespájajú sa s inými údajmi a neposkytujú sa tretím stranám."
-        - heading: "Súbory cookie a miestne údaje"
-          body: "Technicky nevyhnutný relačný súbor cookie si pamätá zvolenú spolkovú krajinu a priebeh aktuálneho skúšobného testu, aby fungoval; zanikne po zatvorení prehliadača. Ak si zvolíte jazyk, druhý súbor cookie si túto voľbu pamätá jeden rok. Ani jeden vás osobne neidentifikuje. Vaše odpovede pri precvičovaní sa neukladajú. Aby boli navštívené stránky dostupné aj offline, prehliadač ich uchováva vo vlastnej vyrovnávacej pamäti, ktorá zostáva vo vašom zariadení."
-        - heading: "Žiadne tretie strany"
-          body: "Stránka nenačítava písma, skripty ani obrázky z iných serverov. Nie sú tu žiadne účty, prihlasovanie ani formuláre, do ktorých by ste museli zadávať osobné údaje."
-        - heading: "Zdroj otázok"
-          body: "Otázky a odpovede pochádzajú z oficiálneho katalógu “Leben in Deutschland” Spolkového úradu pre migráciu a utečencov (BAMF). Túto službu neprevádzkuje BAMF."
-        - heading: "Vaše práva"
-          body: "Máte právo na prístup k svojim údajom, ich opravu, vymazanie a obmedzenie spracúvania a právo podať sťažnosť úradu na ochranu údajov. Keďže sa o vás ako osobe neukladajú žiadne údaje, zvyčajne nie je čo poskytnúť."
-      contact_heading: "Zodpovedná osoba"
-      contact_missing: "Pre túto inštaláciu nebola nastavená kontaktná adresa."
   questions:
     home:
       title: "Úvod"

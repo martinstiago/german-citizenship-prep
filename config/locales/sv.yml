@@ -59,7 +59,7 @@
     privacy:
       title: "Integritet"
       heading: "Integritetspolicy"
-      intro: "Kort sagt: den här appen och webbplatsen samlar inte in några personuppgifter, visar ingen reklam och använder inga analys- eller spårningstjänster."
+      intro: "Kort sagt: den här appen och webbplatsen visar ingen reklam, använder inga analys- eller spårningstjänster och kräver inget konto. Servern loggar endast tekniska uppgifter, som beskrivs nedan."
       sections:
         - heading: "Vad som händer när du öppnar en sida"
           body: "När du öppnar en sida skickar din enhet av nödvändighet sin IP-adress, den begärda adressen och webbläsartypen till servern. Servern skriver detta i en driftlogg för att hitta fel och avvärja missbruk. Uppgifterna kombineras inte med andra data och lämnas inte vidare till tredje part."
@@ -70,7 +70,7 @@
         - heading: "Frågornas källa"
           body: "Frågorna och svaren kommer från den officiella frågekatalogen “Leben in Deutschland” från den tyska federala myndigheten för migration och flyktingar (BAMF). Tjänsten drivs inte av BAMF."
         - heading: "Dina rättigheter"
-          body: "Du har rätt till tillgång, rättelse, radering och begränsning av behandlingen av dina uppgifter samt att klaga hos en dataskyddsmyndighet. Eftersom inga uppgifter om dig som person sparas finns det oftast inget att lämna ut."
+          body: "Du har rätt att få tillgång till, rätta, radera och begränsa behandlingen av dina uppgifter samt att klaga hos en dataskyddsmyndighet. Förutom serverloggen som beskrivs ovan sparas inget om dig, så det finns oftast inte mycket att lämna ut."
       contact_heading: "Ansvarig person"
       contact_missing: "Ingen kontaktadress har angetts för den här installationen."
   questions:

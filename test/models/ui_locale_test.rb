@@ -3,12 +3,28 @@ require "native_strings"
 
 class UiLocaleTest < ActiveSupport::TestCase
   SOURCE = "en-US"
+  LEGAL_KEYS = /\A(pages\.privacy\.|legal\.disclaimer\z)/
 
   test "finds a locale for browser and device language tags" do
     {"en" => "en-US", "en-GB" => "en-US", "de-AT" => "de", "pt" => "pt-BR", "pt-PT" => "pt-PT", "fr-CA" => "fr-CA",
      "fr-CH" => "fr", "zh-Hant-HK" => "zh-TW", "zh-CN" => "zh-CN", "iw" => "he", "nb-NO" => "nb", "tl" => "fil"}
       .each { |tag, locale| assert_equal locale, UiLocale.find(tag), tag }
     assert_nil UiLocale.find("xx")
+  end
+
+  test "knows the other tags some devices send" do
+    {"pa-PK" => "pa-Arab", "pa-IN" => "pa", "nqo" => "bm-Nkoo", "mni" => "mni-Mtei", "zgh" => "ber", "kmr" => "ku"}
+      .each { |tag, locale| assert_equal locale, UiLocale.find(tag), tag }
+  end
+
+  test "ignores absurdly long tags and headers quickly" do
+    long = "a-" * 100_000
+    started = Process.clock_gettime(Process::CLOCK_MONOTONIC)
+    assert_nil UiLocale.find(long)
+    assert_nil UiLocale.from_header(long)
+    assert_nil UiLocale.from_header("#{long}," * 3)
+    UiLocale.suggested(long)
+    assert_operator Process.clock_gettime(Process::CLOCK_MONOTONIC) - started, :<, 1
   end
 
   test "takes the most preferred language of the browser that exists" do
@@ -22,7 +38,8 @@ class UiLocaleTest < ActiveSupport::TestCase
 
     UiLocale.codes.each do |locale|
       translated = strings(locale)
-      assert_equal source.keys.sort, translated.keys.sort, "#{locale}: keys differ"
+      expected = UiLocale::LEGAL.include?(locale) ? source.keys : source.keys.grep_v(LEGAL_KEYS)
+      assert_equal expected.sort, translated.keys.sort, "#{locale}: keys differ"
       translated.each do |key, value|
         assert_predicate value.to_s.strip, :present?, "#{locale}: #{key} is empty"
         assert_equal placeholders(source[key]), placeholders(value), "#{locale}: #{key}"

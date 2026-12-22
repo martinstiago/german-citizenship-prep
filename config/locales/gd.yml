@@ -36,7 +36,6 @@
     source_code: "Còd tùsail (Ceadachas MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Inneal cleachdaidh neo-eisimeileach. Chan eil ceangal aige ri Oifis Feadarail na h-Imrich is nam Fògarrach (BAMF), agus chan e BAMF a tha ga ruith, ga sgrùdadh no a' toirt taic dha. Is ann le BAMF a tha na còraichean uile air ceistean, freagairtean agus dealbhan a' chatalog “Leben in Deutschland”. Gun bharantas; chan eil ach an deuchainn oifigeil a' cunntadh."
   areas:
     democracy: "Beatha ann an deamocrasaidh"
     history: "Eachdraidh agus dleastanas"
@@ -55,24 +54,6 @@
     gesellschaft: "Teaghlach, beatha làitheil agus a bhith beò còmhla"
     religion: "Creideamh, làithean-fèille agus cultar"
     landeskunde: "Ceistean mun stàit feadarail"
-  pages:
-    privacy:
-      title: "Prìobhaideachd"
-      heading: "Poileasaidh prìobhaideachd"
-      intro: "Ann am beagan fhaclan: cha chruinnich an aplacaid is an làrach-lìn seo dàta pearsanta sam bith, cha seall iad sanasan agus cha chleachd iad seirbheisean anailis no tracaidh."
-      sections:
-        - heading: "Dè thachras nuair a dh'fhosglas tu duilleag"
-          body: "Nuair a dh'fhosglas tu duilleag, feumaidh an t-uidheam agad an seòladh IP, an seòladh a chaidh iarraidh agus seòrsa a' bhrabhsair a chur dhan fhrithealaiche. Sgrìobhaidh am frithealaiche seo ann an loga obrachaidh gus mearachdan a lorg agus mì-chleachdadh a bhacadh. Cha tèid a chur còmhla ri dàta eile agus cha tèid a thoirt do threas phàrtaidhean."
-        - heading: "Briosgaidean agus dàta ionadail"
-          body: "Cuimhnichidh briosgaid seisein a tha riatanach gu teicnigeach air an stàit feadarail a thagh thu agus air d' adhartas san deuchainn-obrach làithreach, gus an obraich i; falbhaidh i nuair a dhùineas tu am brabhsair. Ma thaghas tu cànan, cuimhnichidh an dàrna briosgaid air an roghainn sin fad bliadhna. Chan aithnich gin dhiubh cò thu. Cha tèid na freagairtean cleachdaidh agad a stòradh. Gus am bi duilleagan air an do thadhail thu ri fhaighinn far loidhne cuideachd, cumaidh am brabhsair iad san tasgadan aige fhèin, a dh'fhuiricheas air an uidheam agad."
-        - heading: "Gun treas phàrtaidhean"
-          body: "Cha luchdaich an làrach clò-ghnèithean, sgriobtaichean no dealbhan o fhrithealaichean eile. Chan eil cunntasan, clàradh a-steach no foirmean ann far am feum thu fiosrachadh pearsanta a chur a-steach."
-        - heading: "Tùs nan ceistean"
-          body: "Thig na ceistean is na freagairtean on chatalog cheistean oifigeil “Leben in Deutschland” aig Oifis Feadarail na h-Imrich is nam Fògarrach (BAMF). Chan e BAMF a tha a' ruith na seirbheise seo."
-        - heading: "Na còraichean agad"
-          body: "Tha còir agad air cothrom air an dàta agad, a cheartachadh, a sguabadh às agus an giullachd aige a chuingealachadh, agus gearan a dhèanamh ri ùghdarras dìon dàta. Leis nach eil dàta sam bith mu do dheidhinn mar neach ga stòradh, mar as trice chan eil dad ri fhoillseachadh."
-      contact_heading: "An neach air a bheil uallach"
-      contact_missing: "Cha deach seòladh conaltraidh a shuidheachadh airson an stàlaidh seo."
   questions:
     home:
       title: "Toiseach"

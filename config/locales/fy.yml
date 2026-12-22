@@ -36,7 +36,6 @@
     source_code: "Boarnekoade (MIT-lisinsje)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Unôfhinklik oefenark. It is net ferbûn mei it Federaal Buro foar Migraasje en Flechtlingen (BAMF) en wurdt net troch it BAMF beheard, neisjoen of oanrekommandearre. Alle rjochten op de fragen, antwurden en ôfbyldingen fan de katalogus “Leben in Deutschland” lizze by it BAMF. Gjin garânsje; allinnich de offisjele test jildt."
   areas:
     democracy: "Libje yn in demokrasy"
     history: "Skiednis en ferantwurdlikens"
@@ -55,24 +54,6 @@
     gesellschaft: "Famylje, deistich libben en gearlibjen"
     religion: "Religy, feestdagen en kultuer"
     landeskunde: "Fragen oer de dielsteat"
-  pages:
-    privacy:
-      title: "Privacy"
-      heading: "Privacyferklearring"
-      intro: "Koartsein: dizze app en webside sammelje gjin persoanlike gegevens, litte gjin advertinsjes sjen en brûke gjin analyze- of folchtsjinsten."
-      sections:
-        - heading: "Wat bart der as jo in side iepenje"
-          body: "As jo in side iepenje, stjoert jo apparaat needsaaklikerwize it IP-adres, it opfrege adres en it blêdertype nei de server. De server skriuwt dat yn in technysk loch om flaters te finen en misbrûk tsjin te gean. It wurdt net mei oare gegevens kombinearre en net oan tredden trochjûn."
-        - heading: "Cookies en lokale gegevens"
-          body: "In technysk needsaaklike sesjecookie ûnthâldt de keazen dielsteat en de fuortgong fan de aktuele proeftest, sadat dy wurket; er ferrint as jo de blêder slute. As jo in taal kieze, ûnthâldt in twadde cookie dy kar in jier lang. Gjin fan beide cookies identifisearret jo persoanlik. Jo oefenantwurden wurde net bewarre. Sadat besochte siden ek offline beskikber binne, bewarret de blêder se yn syn eigen cache, dy't op jo apparaat bliuwt."
-        - heading: "Gjin tredden"
-          body: "De side laadt gjin lettertypen, skripts of ôfbyldingen fan oare servers. Der binne gjin akkounts, gjin oanmelding en gjin formulieren dêr't jo persoanlike gegevens yn ynfolle moatte."
-        - heading: "Boarne fan de fragen"
-          body: "De fragen en antwurden komme út de offisjele fragekatalogus “Leben in Deutschland” fan it Federaal Buro foar Migraasje en Flechtlingen (BAMF). Dizze tsjinst wurdt net troch it BAMF beheard."
-        - heading: "Jo rjochten"
-          body: "Jo hawwe rjocht op ynsjen, korreksje, wiskjen en beheining fan de ferwurking fan jo gegevens, en kinne in klacht yntsjinje by in tafersjochhâlder foar gegevensbeskerming. Omdat der gjin gegevens oer jo as persoan bewarre wurde, is der meastentiids neat te melden."
-      contact_heading: "Ferantwurdlike"
-      contact_missing: "Foar dizze ynstallaasje is gjin kontaktadres ynsteld."
   questions:
     home:
       title: "Start"

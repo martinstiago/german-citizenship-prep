@@ -36,7 +36,6 @@
     source_code: "Kod sumber (Lesen MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latihan bebas. Ia tidak bergabung dengan, dikendalikan, disemak atau disahkan oleh Pejabat Persekutuan bagi Migrasi dan Pelarian (BAMF). BAMF memegang semua hak ke atas soalan, jawapan dan imej katalog “Leben in Deutschland”. Tiada jaminan; hanya ujian rasmi yang diambil kira."
   areas:
     democracy: "Hidup dalam demokrasi"
     history: "Sejarah dan tanggungjawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, kehidupan seharian dan hidup bersama"
     religion: "Agama, cuti dan budaya"
     landeskunde: "Soalan negeri persekutuan"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Dasar privasi"
-      intro: "Ringkasnya: aplikasi dan laman web ini tidak mengumpul data peribadi, tidak memaparkan iklan dan tidak menggunakan perkhidmatan analitik atau penjejakan."
-      sections:
-        - heading: "Apa yang berlaku apabila anda membuka halaman"
-          body: "Apabila anda membuka halaman, peranti anda semestinya menghantar alamat IP, alamat yang diminta dan jenis pelayar kepada pelayan. Pelayan menulisnya ke dalam log operasi untuk mencari ralat dan menangkis penyalahgunaan. Ia tidak digabungkan dengan data lain dan tidak diserahkan kepada pihak ketiga."
-        - heading: "Kuki dan data setempat"
-          body: "Kuki sesi yang perlu dari segi teknikal mengingati negeri persekutuan pilihan anda dan kemajuan ujian percubaan semasa, supaya ia berfungsi; ia tamat apabila anda menutup pelayar. Jika anda memilih bahasa, kuki kedua mengingati pilihan itu selama setahun. Kedua-dua kuki tidak mengenal pasti anda secara peribadi. Jawapan latihan anda tidak disimpan. Supaya halaman yang dilawati turut tersedia di luar talian, pelayar menyimpannya dalam cachenya sendiri, yang kekal pada peranti anda."
-        - heading: "Tiada pihak ketiga"
-          body: "Laman ini tidak memuatkan fon, skrip atau imej daripada pelayan lain. Tiada akaun, tiada log masuk dan tiada borang yang memerlukan anda memasukkan maklumat peribadi."
-        - heading: "Sumber soalan"
-          body: "Soalan dan jawapan diambil daripada katalog soalan rasmi “Leben in Deutschland” oleh Pejabat Persekutuan bagi Migrasi dan Pelarian (BAMF). Perkhidmatan ini tidak dikendalikan oleh BAMF."
-        - heading: "Hak anda"
-          body: "Anda berhak mengakses, membetulkan, memadam dan menyekat pemprosesan data anda, serta membuat aduan kepada pihak berkuasa perlindungan data. Oleh sebab tiada data tentang anda sebagai individu disimpan, biasanya tiada apa-apa untuk didedahkan."
-      contact_heading: "Orang yang bertanggungjawab"
-      contact_missing: "Tiada alamat hubungan ditetapkan untuk pemasangan ini."
   questions:
     home:
       title: "Mula"

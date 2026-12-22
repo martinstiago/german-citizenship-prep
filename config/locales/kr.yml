@@ -36,7 +36,6 @@
     source_code: "Kod asutibe (Laisən MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Cida kəraye kəlanzəbe. Ofis Federal Kuraye-a Kargawa-a (BAMF)-a awo kəla-a bawo, shiye gozə bawo, ruzə bawo, amarzə bawo. BAMF hakki tambayawa, jawabwa-a fotowa-a kitawu “Leben in Deutschland”-be samma mbeji. Alkawar ba; jarawa hukumabe ngawo."
   areas:
     democracy: "Demokuradiya lan zama"
     history: "Tarihi-a nəm amana-a"
@@ -55,24 +54,6 @@
     gesellschaft: "Yim, zaman kawu kawu-a kamten zama-a"
     religion: "Addin, kawuli idi-a al'ada-a"
     landeskunde: "Tambayawa jiha federal-ben"
-  pages:
-    privacy:
-      title: "Sirri"
-      heading: "Manufa sirribe"
-      intro: "Gana-ro: app-a website-a adə bayani kamube raksa bawo, talla fəlejin bawo, cida kəla amgaye faidajin bawo."
-      sections:
-          - heading: "Kakkadu cinəmmin awi waljin"
-            body: "Kakkadu cinəmmin, waya-nəm IP address-nzə, address nəm kərmo-a ndu browser-a server-ro zuwujin. Server dəga kuskure fandoro-a cida dibi dawaro-a kakkadu cidaben ruwozəna. Bayani gade-a kam gade-ro cin bawo."
-          - heading: "Cookie-a bayani waya-ben-a"
-            body: "Cookie zaman-be fasaha-be jiha nəm kasa-a jarawa gadera-nəm na isaye-a tazəna, cidaro; browser nəm cakkəmin kozəna. Təlam nəm kasamin, cookie kən indimi sawa təlo tazəna. Cookie ndiso nyi asutəgəra bawo. Jawabwa kəraye-nəm raksa bawo. Kakkadu nəm rumma internet ba lan-ma fandoro, browser cache-nzə-lan raksa, waya-nəm lan gaji."
-          - heading: "Kam yaskəmi ba"
-            body: "Site adə font, script, foto-a server gade-ben goji bawo. Akaunt ba, gaye ba, form bayani-nəm ruworo-a ba."
-          - heading: "Asuti tambayawube"
-            body: "Tambayawa-a jawabwa-a kitawu hukumabe “Leben in Deutschland” Ofis Federal Kuraye-a Kargawa-a (BAMF)-ben isəna. BAMF cida adə gozəna bawo."
-          - heading: "Hakkinəm"
-            body: "Bayani-nəm ruworo, fuworo, kəlaworo, cida-nzə dakkaworo hakki mbeji, hukuma tsare bayani-ro kəla gozaworo-ma. Bayani kəla-nəmben raksa bawo sammaro awo fəleye ba."
-      contact_heading: "Kam amanabe"
-      contact_missing: "Address sədiyabe cida adəro cirawo bawo."
   questions:
     home:
       title: "Badiya"

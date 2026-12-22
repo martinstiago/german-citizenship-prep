@@ -36,7 +36,6 @@
     source_code: "Lähtekood (MIT litsents)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sõltumatu harjutusvahend. See ei ole seotud Saksamaa föderaalse rände- ja pagulasametiga (BAMF) ega ole selle hallatav, kontrollitud ega heaks kiidetud. BAMF-ile kuuluvad kõik õigused küsimustiku “Leben in Deutschland” küsimustele, vastustele ja piltidele. Garantiid ei anta; arvesse läheb ainult ametlik test."
   areas:
     democracy: "Elu demokraatias"
     history: "Ajalugu ja vastutus"
@@ -55,24 +54,6 @@
     gesellschaft: "Perekond, igapäevaelu ja kooselu"
     religion: "Religioon, pühad ja kultuur"
     landeskunde: "Liidumaa küsimused"
-  pages:
-    privacy:
-      title: "Privaatsus"
-      heading: "Privaatsuspoliitika"
-      intro: "Lühidalt: see rakendus ja veebisait ei kogu isikuandmeid, ei näita reklaame ega kasuta analüüsi- ega jälgimisteenuseid."
-      sections:
-        - heading: "Mis juhtub lehe avamisel"
-          body: "Lehe avamisel saadab teie seade paratamatult serverile oma IP-aadressi, küsitud aadressi ja brauseri tüübi. Server kirjutab need töölogisse, et leida vigu ja tõrjuda kuritarvitusi. Neid ei ühendata muude andmetega ega edastata kolmandatele isikutele."
-        - heading: "Küpsised ja kohalikud andmed"
-          body: "Tehniliselt vajalik seansiküpsis jätab meelde valitud liidumaa ja käimasoleva proovitesti edenemise, et test toimiks; see aegub brauseri sulgemisel. Kui valite keele, jätab teine küpsis selle valiku aastaks meelde. Kumbki küpsis ei tuvasta teid isiklikult. Teie harjutusvastuseid ei salvestata. Et külastatud lehed oleksid saadaval ka võrguühenduseta, hoiab brauser neid oma vahemälus, mis jääb teie seadmesse."
-        - heading: "Kolmandaid osapooli pole"
-          body: "Sait ei laadi fonte, skripte ega pilte teistest serveritest. Puuduvad kontod, sisselogimine ja vormid, kuhu peaks sisestama isiklikku teavet."
-        - heading: "Küsimuste allikas"
-          body: "Küsimused ja vastused pärinevad föderaalse rände- ja pagulasameti (BAMF) ametlikust küsimustikust “Leben in Deutschland”. BAMF seda teenust ei halda."
-        - heading: "Teie õigused"
-          body: "Teil on õigus tutvuda oma andmetega, neid parandada, kustutada ja piirata nende töötlemist ning esitada kaebus andmekaitseasutusele. Kuna teie kui isiku kohta andmeid ei salvestata, pole tavaliselt midagi avaldada."
-      contact_heading: "Vastutav isik"
-      contact_missing: "Selle paigalduse jaoks pole kontaktaadressi määratud."
   questions:
     home:
       title: "Avaleht"

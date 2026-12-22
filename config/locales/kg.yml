@@ -36,7 +36,6 @@
     source_code: "Kode ya kisina (Lisansi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kisadilu ya kulonguka ya kimpwanza. Yo kele ve ya Biro ya Federale ya Bambangumuki mpi Bantinamina (BAMF), yo ve ketwadisa yo, kutala yo to kundima yo. BAMF kele ti baluve yonso ya bangiufula, bamvutu ti bifwanisu ya buku “Leben in Deutschland”. Kele ve ti lusilu; kaka ekzame ya leta kele ti mfunu."
   areas:
     democracy: "Kuzinga na demokrasi"
     history: "Disolo mpi mukumba"
@@ -55,24 +54,6 @@
     gesellschaft: "Dibuta, luzingu ya konso kilumbu mpi kuzinga kumosi"
     religion: "Dibundu, bankinzi mpi fu"
     landeskunde: "Bangiufula ya leta ya federale"
-  pages:
-    privacy:
-      title: "Bansweki"
-      heading: "Nsiku ya bansweki"
-      intro: "Na nkufi: aplikasio yai mpi site yai kevukisa ve bansangu ya muntu, kesonga ve bapiblisite mpi kesadila ve bisalu ya kulanda bantu."
-      sections:
-          - heading: "Inki kesalamaka ntangu nge kefungula lukaya"
-            body: "Ntangu nge kefungula lukaya, aparei na nge kefidisa na serveur adresi IP, adresi yina nge lombaka mpi mutindu ya navigateur. Serveur kesonika yo na mikanda na yandi sambu na kuzwa bifu mpi kukanga nzila na kusadila ya mbi. Yo kevukanaka ve ti bansangu ya nkaka mpi kepesamaka ve na bantu ya nkaka."
-          - heading: "Cookie mpi bansangu ya kisika"
-            body: "Cookie mosi ya mfunu ya seansi kebumbaka leta ya federale yina nge me soolaka mpi kisika nge me lunga na ekzame ya kumeka, sambu yo sala; yo kesukaka ntangu nge kekanga navigateur. Kana nge soola ndinga, cookie ya zole kebumbaka yo mvula mosi. Ata cookie mosi ve kezabisa nge nani. Bamvutu na nge ya kulonguka kebumbama ve. Sambu balukaya yina nge talaka monika mpi kukonda Internet, navigateur kebumba yo na cache na yandi, yina kebikala na aparei na nge."
-          - heading: "Bantu ya nkaka ve"
-            body: "Site kebaka ve basonika, bascript to bifwanisu na baserveur ya nkaka. Kele ve ti bakonti, kukota to bafomiliere yina nge fwete sonika bansangu na nge."
-          - heading: "Kisina ya bangiufula"
-            body: "Bangiufula ti bamvutu kekatuka na buku ya leta “Leben in Deutschland” ya Biro ya Federale ya Bambangumuki mpi Bantinamina (BAMF). BAMF ve ketwadisa kisalu yai."
-          - heading: "Baluve na nge"
-            body: "Nge kele ti luve ya kumona, kuyidika, kufwa mpi kukanga kisalu ya bansangu na nge, mpi ya kufunda na bimvuka ya kutanina bansangu. Sambu kele ve ti bansangu ya nge yina bebumbaka, mbala mingi kele ve ti kima ya kupesa."
-      contact_heading: "Muntu ya mukumba"
-      contact_missing: "Ata adresi ve ya kusolula me tulama sambu na instalasio yai."
   questions:
     home:
       title: "Luyantiku"

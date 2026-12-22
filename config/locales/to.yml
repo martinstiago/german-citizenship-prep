@@ -36,7 +36,6 @@
     source_code: "Kouti tupuʻanga (Laiseni MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Meʻangāue ako tauʻatāina. ʻOku ʻikai fekauʻaki mo e ʻŌfisi Fakapuleʻanga ki he Hikifonua mo e Kumi Hūfanga (BAMF), ʻoku ʻikai te nau fakalele, sivisiviʻi pe fakangofua. ʻOku maʻu ʻe he BAMF ʻa e ngaahi totonu kotoa ki he fehuʻi, tali mo e fakatātā ʻo e tānaki “Leben in Deutschland”. ʻOku ʻikai ha fakapapau; ko e sivi fakapuleʻanga pē ʻoku lau."
   areas:
     democracy: "Moʻui ʻi he temokalati"
     history: "Hisitōlia mo e fatongia"
@@ -55,24 +54,6 @@
     gesellschaft: "Fāmili, moʻui fakaʻaho mo e nofo fakataha"
     religion: "Lotu, ʻaho mālōlō mo e anga fakafonua"
     landeskunde: "Fehuʻi ki he siteiti"
-  pages:
-    privacy:
-      title: "Fakapulipuli"
-      heading: "Tuʻutuʻuni fakapulipuli"
-      intro: "Fakanounou: ko e polokalama ko ʻení mo e uepisaiti ʻoku ʻikai tānaki fakamatala fakatāutaha, ʻikai fakahā ha tuʻuaki pea ʻikai ngāueʻaki ha ngāue ki he ʻanalaiso pe muimui."
-      sections:
-        - heading: "Ko e hā ʻoku hoko ʻi hoʻo fakaava ha peesi"
-          body: "ʻI hoʻo fakaava ha peesi, ʻoku pau ke ʻave ʻe hoʻo meʻangāue hono tuʻasila IP, tuʻasila naʻe kole mo e faʻahinga palauisa ki he seva. ʻOku hiki ia ʻe he seva ʻi ha lekooti ngāue ke kumi ai e ngaahi fehālaaki mo taʻofi e ngāuehalaʻaki. ʻOku ʻikai fakatahaʻi ia mo ha fakamatala kehe pe ʻoange ki ha taha kehe."
-        - heading: "Ngaahi kuki mo e fakamatala ʻi he meʻangāue"
-          body: "Ko ha kuki seseni ʻoku fiemaʻu fakatekinikale ʻoku ne manatuʻi e siteiti kuo ke fili mo e fakalakalaka ʻo e sivi ʻahiʻahi lolotonga, koeʻuhi ke ngāue; ʻoku ʻosi ia ʻi hoʻo tāpuni e palauisa. Kapau te ke fili ha lea, ʻoku manatuʻi ʻe ha kuki hono ua e fili ko iá ʻi ha taʻu ʻe taha. ʻOku ʻikai ha kuki te ne ʻiloʻi fakatāutaha koe. ʻOku ʻikai tauhi hoʻo ngaahi tali ako. Ke maʻu taʻeʻinitaneti e ngaahi peesi kuo ke vakai ki ai, ʻoku tauhi ia ʻe he palauisa ʻi heʻene kātoa fakataimi, ʻa ia ʻoku nofo pē ʻi hoʻo meʻangāue."
-        - heading: "ʻIkai ha kau tokotolu"
-          body: "ʻOku ʻikai loka ʻe he saiti ha font, script pe fakatātā mei ha seva kehe. ʻOku ʻikai ha ʻakauni, ʻikai ha hū ki loto pea ʻikai ha foomu ke ke fakafonu ai hoʻo fakamatala fakatāutaha."
-        - heading: "Maʻuʻanga ʻo e ngaahi fehuʻi"
-          body: "Ko e ngaahi fehuʻi mo e tali ʻoku haʻu ia mei he tānaki fehuʻi fakapuleʻanga “Leben in Deutschland” ʻa e ʻŌfisi Fakapuleʻanga ki he Hikifonua mo e Kumi Hūfanga (BAMF). ʻOku ʻikai fakalele ʻe he BAMF e ngāue ko ʻení."
-        - heading: "Hoʻo ngaahi totonu"
-          body: "ʻOku ke maʻu e totonu ke vakai, fakatonutonu, tāmateʻi mo fakangatangata hono ngāueʻaki hoʻo fakamatala, pea ke lāunga ki he mafai maluʻi fakamatala. Koeʻuhi ʻoku ʻikai tauhi ha fakamatala kiate koe ko ha toko taha, ʻoku faʻa ʻikai ha meʻa ke fakahā."
-      contact_heading: "Tokotaha ʻoku fatongia"
-      contact_missing: "ʻOku ʻikai ha tuʻasila fetuʻutaki kuo fokotuʻu ki he fokotuʻu ko ʻení."
   questions:
     home:
       title: "Kamata"

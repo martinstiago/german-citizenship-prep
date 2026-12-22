@@ -1,7 +1,8 @@
 // Offline support for visited pages. Bump VERSION whenever this file's strategy changes; old caches are deleted
 // on activate. Only same-origin GET requests are handled, and anything stateful (answers, the mock test) always
 // goes to the network so feedback and results are never stale.
-const VERSION = "v2"
+// The script differs per language, so choosing another one installs it anew and drops the old language's pages.
+const VERSION = "v3-<%= j I18n.locale.to_s %>"
 const PAGES = `pages-${VERSION}`     // full documents (navigations and Turbo Drive visits)
 const FRAMES = `frames-${VERSION}`   // Turbo Frame responses: same URLs, different layout, so cached separately
 const ASSETS = `assets-${VERSION}`   // fingerprinted CSS/JS/images and the icons
@@ -58,7 +59,8 @@ async function networkFirst(request, cacheName, offlineFallback) {
     if (response.ok && response.type === "basic" && !response.redirected) cache.put(request, response.clone())
     return response
   } catch (error) {
-    const cached = await cache.match(request)
+    // Pages vary by Accept-Language, which the worker's requests don't carry the same way: match on the URL.
+    const cached = await cache.match(request, { ignoreVary: true })
     if (cached) return cached
     if (offlineFallback) return new Response(OFFLINE_PAGE, { headers: { "Content-Type": "text/html; charset=utf-8" } })
     throw error

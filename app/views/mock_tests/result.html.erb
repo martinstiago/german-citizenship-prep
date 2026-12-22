@@ -32,9 +32,9 @@
           <% end %>
           <dl class="grid gap-1 text-sm sm:grid-cols-[auto_1fr] sm:gap-x-3">
             <dt class="text-ink-muted"><%= t("mock_test.result.your_answer") %></dt>
-            <dd class="<%= given ? "text-danger" : "text-ink-muted" %>"><%= given ? (given.body.presence || t("mock_test.result.image_answer", number: given.number)) : t("mock_test.result.no_answer") %></dd>
+            <dd class="<%= given ? "text-danger" : "text-ink-muted" %>"><%= given ? (given.body.presence ? tag.span(given.body, lang: "de", dir: "ltr") : t("mock_test.result.image_answer", number: given.number)) : t("mock_test.result.no_answer") %></dd>
             <dt class="text-ink-muted"><%= t("mock_test.result.correct_answer") %></dt>
-            <dd class="text-success"><%= correct.body.presence || t("mock_test.result.image_answer", number: correct.number) %></dd>
+            <dd class="text-success"><%= correct.body.presence ? tag.span(correct.body, lang: "de", dir: "ltr") : t("mock_test.result.image_answer", number: correct.number) %></dd>
           </dl>
         </li>
       <% end %>

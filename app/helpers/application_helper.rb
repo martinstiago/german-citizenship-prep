@@ -13,13 +13,23 @@ module ApplicationHelper
     AREA_KEYS.key?(area) ? t("areas.#{AREA_KEYS[area]}") : area
   end
 
-  # The page at path, in another language.
+  # The page at path, in another language. The query is not parsed into nested parameters: a crafted one would raise.
   def path_in_language(path, locale)
     uri = URI.parse(path)
-    query = Rack::Utils.parse_nested_query(uri.query).merge("locale" => locale)
-    "#{uri.path}?#{query.to_query}"
-  rescue URI::InvalidURIError
+    query = URI.decode_www_form(uri.query.to_s).reject { |pair| pair.first == "locale" }
+    "#{uri.path}?#{URI.encode_www_form(query + [["locale", locale]])}"
+  rescue URI::InvalidURIError, ArgumentError
     root_path(locale: locale)
+  end
+
+  # Language and direction of the legal texts, which are English where the current language has none.
+  def legal_attributes
+    locale = UiLocale.legal_locale(I18n.locale)
+    {lang: locale, dir: UiLocale.right_to_left?(locale) ? "rtl" : "ltr"}
+  end
+
+  def legal_t(key)
+    t(key, locale: UiLocale.legal_locale(I18n.locale))
   end
 
   def text_direction

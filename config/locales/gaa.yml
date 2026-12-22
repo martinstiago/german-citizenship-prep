@@ -36,7 +36,6 @@
     source_code: "Source code (MIT laisɛŋs)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nikasemɔ nii ni damɔ lɛ diɛŋtsɛ enane nɔ. Ekɛ Federal Office for Migration and Refugees (BAMF) bɛ tsakpaa ko, ni amɛ kwɛɛ nɔ, amɛ pɛiii mli, ni amɛ kpɛlɛɛɛ nɔ. BAMF yɛ hegbɛi fɛɛ yɛ “Leben in Deutschland” sanebimɔi, hetoi kɛ mfonirii lɛ anɔ. Shiwoo ko bɛ; kaa ni akpɛlɛ nɔ lɛ pɛ ji nɔ ni abuɔ."
   areas:
     democracy: "Shihilɛ yɛ demokrase mli"
     history: "Yinɔsane kɛ sɔ̃"
@@ -55,24 +54,6 @@
     gesellschaft: "Weku, gbi fɛɛ gbi shihilɛ kɛ kpaakpa hilɛ"
     religion: "Jamɔ, gbijurɔi kɛ kusum"
     landeskunde: "Sanebimɔi yɛ kpokpaa lɛ he"
-  pages:
-    privacy:
-      title: "Teemɔŋ sane"
-      heading: "Teemɔŋ sane he mla"
-      intro: "Kuku: app nɛɛ kɛ wɛbsait nɛɛ baa bua gbɔmɔ diɛŋtsɛ he saji ko naa, amɛtsɔɔɔ adafitswaa ni amɛkɛ kwɛmɔ loo sɛɛdiɔmɔ nitsumɔi ko tsuuu nii."
-      sections:
-        - heading: "Nɔ ni baa mli be ni ogbele baafa ko"
-          body: "Kɛ ogbele baafa ko lɛ, esa akɛ otɛŋ lɛ maje IP adrɛs, adrɛs ni abiɔ kɛ browser lɛ su kɛya server lɛ. Server lɛ ŋmaa enɛ yɛ nitsumɔ wolo mli koni ana tɔmɔi ni atsi fitemɔ naa. Akɛbɔɔɔ saji krokomɛi ahe ni akɛhaaa mɛi krokomɛi."
-        - heading: "Cookies kɛ saji ni yɔɔ otɛŋ lɛ mli"
-          body: "Session cookie ko ni he hiaa kaiɔ kpokpaa ni ohala kɛ bɔ ni oyaa hiɛ yɛ kaa lɛ mli, koni etsu nii; ebaa naagbee kɛ oŋa browser lɛ mli. Kɛ ohala wiemɔ ko lɛ, cookie ni ji enyɔ kaiɔ halamɔ nɛɛ afi kome. Amɛteŋ ekome po leee bo diɛŋtsɛ. Abooo ohetoi lɛ ato. Koni baafai ni onaku lɛ ahi shi yɛ intanɛt bɛ be lɛ po, browser lɛ toɔ yɛ lɛ diɛŋtsɛ ecache mli, ni hi shi yɛ otɛŋ lɛ mli."
-        - heading: "Mɔ ni ji etɛ bɛ"
-          body: "Wɛbsait lɛ etsɛɛɛ font, script loo mfonirii kɛjɛɛɛ server krokomɛi. Akaunt ko bɛ, mli botemɔ bɛ ni fɔɔmi ko bɛ ni ebaabi ni ongmala ohe saji."
-        - heading: "Sanebimɔi lɛ ahejɛɛmɔ"
-          body: "Sanebimɔi kɛ hetoi lɛ jɛ Federal Office for Migration and Refugees (BAMF) sanebimɔi awolo “Leben in Deutschland” mli. BAMF kwɛɛɛ nitsumɔ nɛɛ nɔ."
-        - heading: "Ohegbɛi"
-          body: "Oyɛ hegbɛ akɛ onaa, ojaje, ojie kɛ otsi bɔ ni akɛ osaji tsuɔ nii naa, ni okɛ naagba aya data hebuu nɔyelɔ ko ŋɔɔ. Akɛni abooo ohe saji ko ato hewɔ lɛ, bei pii lɛ nɔ ko bɛ ni akɛbaakɛɛ."
-      contact_heading: "Mɔ ni hiɛ sɔ̃ lɛ"
-      contact_missing: "Atoko adrɛs ni akɛbaana bo kɛha enɛ."
   questions:
     home:
       title: "Shishijee"

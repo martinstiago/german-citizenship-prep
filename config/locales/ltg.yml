@@ -36,7 +36,6 @@
     source_code: "Olūta kods (MIT liceņceja)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Naatkareigs mūceibu reiks. Jis nav saisteits ar Federalū migracejis i biegļu puorvaļdi (BAMF), BAMF tū natur, nav puorbaudejuse i nav apstyprynuojuse. Vysys tīseibys iz kataloga “Leben in Deutschland” vaicuojumim, atbiļdem i biļdem pīdar BAMF. Bez garanteju; skaitīs tikai oficialais tests."
   areas:
     democracy: "Dzeive demokratejā"
     history: "Viesture i atbiļdeiba"
@@ -55,24 +54,6 @@
     gesellschaft: "Saime, kasdīna i dzeivuošona kūpā"
     religion: "Religeja, svātki i kultura"
     landeskunde: "Federaluos zemis vaicuojumi"
-  pages:
-    privacy:
-      title: "Privatums"
-      heading: "Privatuma politika"
-      intro: "Eisumā: itei aplikaceja i teiklavīta navuoc personys datus, naruoda reklamys i naizmontoj analitikys voi izsekuošonys pakolpuojumu."
-      sections:
-        - heading: "Kas nūteik, attaisūt lopu"
-          body: "Attaisūt lopu, jiusu īreice naizbāgami nūsyuta serveram sovu IP adresi, praseitū adresi i puorlyuka veidu. Servers tū īroksta dorbeibys žurnalā, kab atrostu klaidys i nūvārstu ļaunprateigu izmontuošonu. Itī dati nateik savīnuoti ar cytim datim i nateik nūdūti trešom personom."
-        - heading: "Seikdatnis i vītejī dati"
-          body: "Tehniski vajadzeiga sesejis seikdatne atguodoj izalaseitū federalū zemi i niulenejuo puorbaudis testa gaitu, kab tys struoduotu; jei beidzās, aiztaisūt puorlyuku. Ka izalosit volūdu, ūtra seikdatne itū izvieli atguodoj vīnu godu. Nivīna seikdatne jiusu personeigi naatpazeist. Jiusu mūceibu atbiļdis nateik saglobuotys. Kab apsavārtuos lopys byutu daīmamys ari bez interneta, puorlyuks juos globoj sovā kešatmiņā, kas palīk jiusu īreicē."
-        - heading: "Bez trešūs personu"
-          body: "Teiklavīta naīluodej šriftus, skriptus voi biļdis nu cytim serverim. Nav kontu, pīsaraksteišonys ni formu, kurūs juoīroksta personiskuo informaceja."
-        - heading: "Vaicuojumu olūts"
-          body: "Vaicuojumi i atbiļdis jimti nu Federaluos migracejis i biegļu puorvaļdis (BAMF) oficialuo vaicuojumu kataloga “Leben in Deutschland”. BAMF itū pakolpuojumu natur."
-        - heading: "Jiusu tīseibys"
-          body: "Jums ir tīseibys tikt pi sovu datu, tūs lobuot, dzēst i īrūbežuot jūs apstruodi, kai ari īsnēgt syudzeibu datu aizsardzeibys īstuodē. Tys, ka dati par jiusim kai personu naglobojās, parostai nav kuo snēgt."
-      contact_heading: "Atbiļdeiguo persona"
-      contact_missing: "Itai instalacejai kontaktadrese nav dūta."
   questions:
     home:
       title: "Suokums"

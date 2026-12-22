@@ -36,7 +36,6 @@
     source_code: "Kod (laisens mar MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Gir tiegruok mochung' kende. Ok otudore gi Ofis mar Sirkal mar Jodak kod Joma oringo (BAMF), bende ok BAMF ema tayo, nenonie kata yie kode. BAMF ema nigi ratiro duto mar penjo, duoko gi pichni mag kitap “Leben in Deutschland”. Onge singo; penj ma adier kende ema kwano."
   areas:
     democracy: "Dak e loch mar dhano"
     history: "Sigana mar chon gi ting'"
@@ -55,24 +54,6 @@
     gesellschaft: "Joot, ngima mapile kod dak kanyakla"
     religion: "Din, nyasi kod kit dak"
     landeskunde: "Penjo mag gweng' sirkal"
-  pages:
-    privacy:
-      title: "Weche moling'"
-      heading: "Chik mar weche moling'"
-      intro: "Machuok: app gi websait ni ok chok weche mag ng'ato, ok nyis ohala kendo ok ti gi migepe mag nonro kata luwo ji."
-      sections:
-        - heading: "Gima timore ka iyawo otas"
-          body: "Ka iyawo otas, gimiyo nyaka oor ne sava IP adres mare, adres mokwayi kod kit brausa. Sava ndiko mago e buk mar tich mondo oyud ketho kendo ogeng' tiyo marach. Ok oriw gi weche mamoko kendo ok omi ji mamoko."
-        - heading: "Cookies kod weche manie gir tiyo"
-          body: "Cookie mar session ma dwarore paro gweng' sirkal ma iyiero kod kama ichopoe e penj mar temruok, mondo oti; orumo ka ilor brausa. Ka iyiero dhok, cookie mar ariyo paro yiero cha kuom higa achiel. Onge cookie ma ng'eyo ni in ng'a. Duoko magi mag tiegruok ok kan. Mondo otesa ma isenenono onyud kata ka intanet onge, brausa kanogi e cache mare, ma dong' e girni."
-        - heading: "Onge ji mamoko"
-          body: "Websait ok gol fonts, scripts kata pichni kuom sava mamoko. Onge akaunt, donjo kata fom ma nyaka indikie wecheni."
-        - heading: "Kama penjo oae"
-          body: "Penjo gi duoko oa e kitap penjo ma adier “Leben in Deutschland” mar Ofis mar Sirkal mar Jodak kod Joma oringo (BAMF). Ok BAMF ema tayo tijni."
-        - heading: "Ratiro magi"
-          body: "In gi ratiro mar neno, rieyo, golo kendo tweyo tiyo gi wecheni, kendo mar chwanyruok ne jotend rito weche. Nikech onge weche mag in ng'ato ma okan, kinde mang'eny onge gima inyalo wachi."
-      contact_heading: "Ng'at ma ting' ni kuome"
-      contact_missing: "Onge adres mar tudruok moket ne kete ni."
   questions:
     home:
       title: "Chakruok"

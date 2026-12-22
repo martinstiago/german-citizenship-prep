@@ -36,7 +36,6 @@
     source_code: "Code hramnak (MIT license)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Mah tein dirmi zuamnak hriam. Federal Office for Migration and Refugees (BAMF) he pehtlaihnak a ngei lo, anmah nih an hman lo, an zoh lo, an bawm lo. “Leben in Deutschland” cazin chung biahalnak, lehnak le hmanthlak vialte cungah nawl a ngeitu cu BAMF an si. Aamahkhannak a um lo; camibuai tak lawng rel a si."
   areas:
     democracy: "Democracy ah nunnak"
     history: "Tuanbia le tuanvo"
@@ -55,24 +54,6 @@
     gesellschaft: "Innchungkhar, nitin nunnak le umti"
     religion: "Biaknak, puai le phunglam"
     landeskunde: "Federal ram biahalnak"
-  pages:
-    privacy:
-      title: "Zumhtlak thu"
-      heading: "Zumhtlak phunglam"
-      intro: "Tawinak in: hi app le website hi mi pakhat cio i a thawng a khawm lo, hmutu a langhter lo, zoh fiannak le zulh nak rian a hmang lo."
-      sections:
-        - heading: "Phaw na on tikah zeidah a cang"
-          body: "Phaw na on tikah, na thil nih a IP address, hal mi address le browser phun cu server ah a kuat a herh. Server nih palhnak kawl le a chiat in hman khamnak caah hi cu log ah a ttial. Adang data he a fonh lo i adang mi sinah a pe lo."
-        - heading: "Cookie le khuapi data"
-          body: "A herh ngaimi session cookie nih na thim mi federal ram le hneksaknak camibuai a kal ning a cinken, a rian a tuan khawhnakhnga; browser na khar tikah a dih. Holh na thim ahcun cookie pahnihnak nih kum khat chung a cinken. Cu nih nangmah cu an thei lo. Na zuamnak lehnak cu khon a si lo. Na zoh cangmi phaw hna internet um lo ah hman khawh nakhnga, browser nih a mah cache ah a chiah, na thil chungah a um."
-        - heading: "Adang mi an um lo"
-          body: "Site nih adang server in font, script asiloah hmanthlak a load lo. Account a um lo, luhnak a um lo, mah i thil ttial a herhmi form a um lo."
-        - heading: "Biahalnak a ra nak"
-          body: "Biahalnak le lehnak cu Federal Office for Migration and Refugees (BAMF) i cazin tak “Leben in Deutschland” in an ra. Hi rian cu BAMF nih a hman lo."
-        - heading: "Na nawl"
-          body: "Na data zoh, remh, phiat le a hmannak ri khiah, cun data zuatnak bawi sinah phunzainak tuah nawl na ngei. Nangmah kong data khon a si lo caah, a tam bik ah phuan awk a um lo."
-      contact_heading: "A tuanvo ngeitu"
-      contact_missing: "Hi installation caah pehtlaih nak address chiah a si lo."
   questions:
     home:
       title: "Thawknak"

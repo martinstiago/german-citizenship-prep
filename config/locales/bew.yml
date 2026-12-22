@@ -36,7 +36,6 @@
     source_code: "Kode sumber (lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latian nyang berdiri sendiri. Kagak ade hubungan ame Kantor Federal Migrasi dan Pengungsi (BAMF), kagak dijalanin, diperiksa, atawa didukung ame mereka. BAMF nyang punya semue hak atas pertanyaan, jawaban, ame gambar katalog “Leben in Deutschland”. Kagak ade jaminan; nyang diitung cuman tes resmi."
   areas:
     democracy: "Idup di demokrasi"
     history: "Sejarah ame tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, idup sehari-hari ame idup bareng"
     religion: "Agama, hari raya ame budaya"
     landeskunde: "Pertanyaan soal negara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Pendeknye: aplikasi ame situs ini kagak ngumpulin data pribadi, kagak nampilin iklan, ame kagak pake layanan analisis atawa pelacakan."
-      sections:
-        - heading: "Apa nyang kejadian pas ente buka halaman"
-          body: "Pas ente buka halaman, alat ente mau kagak mau ngirim alamat IP, alamat nyang diminta, ame jenis peramban ke server. Server nyatet itu di log buat nyari kesalahan ame nangkis penyalahgunaan. Kagak digabung ame data laen ame kagak dikasih ke pihak ketiga."
-        - heading: "Cookie ame data lokal"
-          body: "Cookie sesi nyang emang perlu secara teknis nginget negara bagian nyang ente pilih ame kemajuan tes cobaan sekarang, biar bisa jalan; abis pas peramban ditutup. Kalo ente milih basa, cookie kedua nginget pilihan itu setaon. Kagak ade cookie nyang ngenalin ente secara pribadi. Jawaban latian ente kagak disimpen. Biar halaman nyang udeh dibuka bisa dibuka luring juga, peramban nyimpennye di cache sendiri, nyang tetep ade di alat ente."
-        - heading: "Kagak ade pihak ketiga"
-          body: "Situs ini kagak muat font, skrip, atawa gambar dari server laen. Kagak ade akun, kagak ade masuk, ame kagak ade formulir nyang mesti ente isi data pribadi."
-        - heading: "Sumber pertanyaan"
-          body: "Pertanyaan ame jawaban asalnye dari katalog pertanyaan resmi “Leben in Deutschland” punya Kantor Federal Migrasi dan Pengungsi (BAMF). Layanan ini kagak dijalanin ame BAMF."
-        - heading: "Hak ente"
-          body: "Ente berhak liat, benerin, apus, ame batesin pengolahan data ente, ame ngadu ke otoritas pelindungan data. Berhubung kagak ade data soal ente nyang disimpen, biasanye kagak ade nyang bisa dikasih tau."
-      contact_heading: "Orang nyang tanggung jawab"
-      contact_missing: "Belon ade alamat kontak buat pemasangan ini."
   questions:
     home:
       title: "Mulai"

@@ -36,7 +36,6 @@
     source_code: "Codiç sorzint (licence MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Imprest di alenament indipendent. Nol è leât al Ufizi federâl pe migrazion e pai rifugjâts (BAMF) e nol ven gjestît, controlât o aprovât di lui. Il BAMF al à ducj i dirits su lis domandis, lis rispuestis e lis imagjins dal catalic “Leben in Deutschland”. Nissune garanzie; al vâl dome il test uficiâl."
   areas:
     democracy: "Vivi intune democrazie"
     history: "Storie e responsabilitât"
@@ -55,24 +54,6 @@
     gesellschaft: "Famee, vite di ogni dì e convivence"
     religion: "Religjon, fiestis e culture"
     landeskunde: "Domandis sul stât federâl"
-  pages:
-    privacy:
-      title: "Riservatece"
-      heading: "Informative su la riservatece"
-      intro: "In curt: cheste aplicazion e chest sît no tirin dongje dâts personâi, no mostrin publicitât e no doprin servizis di analisi o di traçament."
-      sections:
-        - heading: "Ce che al sucêt cuant che tu vierzis une pagjine"
-          body: "Cuant che tu vierzis une pagjine, il to dispositîf al mande par fuarce al servidôr la sô direzion IP, la direzion domandade e il gjenar di navigadôr. Il servidôr al scrîf chest intun regjistri tecnic par cjatâ erôrs e fermâ abûs. Nol ven unît a altris dâts e nol ven dât a tiercis personis."
-        - heading: "Cookies e dâts locâi"
-          body: "Un cookie di session tecnicamentri necessari al si visâ dal stât federâl sielzût e dal avanzament dal test di prove, par che al funzioni; al scjât cuant che tu sieris il navigadôr. Se tu sielzis une lenghe, un secont cookie al si visâ di chê sielte par un an. Nissun dai doi ti identifiche di persone. Lis tôs rispuestis di alenament no vegnin salvadis. Par che lis pagjinis visitadis a sedin disponibilis ancje fûr rêt, il navigadôr lis ten te sô memorie cache, che e reste sul to dispositîf."
-        - heading: "Nissune tierce persone"
-          body: "Il sît nol cjarie caratars, script o imagjins di altris servidôrs. No son contis, nissun acès e nissun modul là che tu scugnis meti informazions personâls."
-        - heading: "Font des domandis"
-          body: "Lis domandis e lis rispuestis a vegnin dal catalic uficiâl “Leben in Deutschland” dal Ufizi federâl pe migrazion e pai rifugjâts (BAMF). Chest servizi nol è gjestît dal BAMF."
-        - heading: "I tiei dirits"
-          body: "Tu âs il dirit di viodi, coregi, scancelâ e limitâ il tratament dai tiei dâts, e di reclamâ a une autoritât pe protezion dai dâts. Stant che no vegnin salvâts dâts su di te come persone, di solit no je nuie di comunicâ."
-      contact_heading: "Persone responsabile"
-      contact_missing: "Par cheste instalazion no je stade stabilide une direzion di contat."
   questions:
     home:
       title: "Inizi"

@@ -36,7 +36,6 @@
     source_code: "Titiraqsimajuq (MIT laisinga)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ilinniarutiksaq nangminiqtuq. BAMF-kunnut atasuunngittuq, aulatauvaksunilu qaujisaqtauvaksunilu angiqtauvaksunilu pinngittuq. BAMF-kut pisinnaatitaujut apiqqutinik, kiujjutinik, ajjinguanillu “Leben in Deutschland”. Uppirnaqsijjutiqanngittuq; uuktuutituaq atuuttuq."
   areas:
     democracy: "Gavamaqatigiingni inuusiq"
     history: "Piusituqait pijunnautillu"
@@ -55,24 +54,6 @@
     gesellschaft: "Ilagiit, ullumiulirutit"
     religion: "Uppiniq, quviasuktut, piusiit"
     landeskunde: "Nunaliup apiqqutingit"
-  pages:
-    privacy:
-      title: "Kanngunaqtulirijjutit"
-      heading: "Kanngunaqtulirinirmut maligaq"
-      intro: "Nainaaqsimajuq: una apu ikiaqqivillu inungnik titiraqsimajunik katirsuingittut, niuvirviliurutinik takuksautittingittut, malitsinirmillu atuqattaqtut."
-      sections:
-          - heading: "Qanuiliurniq makpiraamik matuiruvit"
-            body: "Makpiraamik matuiruvit, qarasaujaqtit IP, tuksiraut uqausiqlu tuniqattaqtait sivurqanut. Sivuraq titiraqpaktuq tammaqtunik qaujigiarutit. Asinginnik katitiqtaunngittut tunijaunatillu."
-          - heading: "Kuki amma titiraqsimajut"
-            body: "Kuki atuinnaq iqqaumajuq nunaliup niruangnik uuktuutiviullu qanuittuungmangaanik; matujauguni nungupaktuq. Uqausirmik niruaruvit, tuglinga kuki arraagumik iqqaumajuq. Kukiit ilingnik ilisaqsinngittut. Kiujjutitit tuqquqtaunngittut. Makpiraat takujatit qarasaujarnik tuqquqtauvut ikiaqqivik atunngikkuni."
-          - heading: "Asinginnik ilauqanngittuq"
-            body: "Una ikiaqqivik asinginnik ajjinguarnik titiraqtunillu aiqsingittuq. Atirnik titirarvinik piqanngittuq."
-          - heading: "Apiqqutit nakit"
-            body: "Apiqqutit kiujjutillu BAMF-kunnit “Leben in Deutschland”. Una pijitsirniq BAMF-kunnit aulatauvingittuq."
-          - heading: "Pijunnautitit"
-            body: "Titiraqsimajutit takujunnaqtatit, aaqqiksujunnaqtatit, piirsijunnaqtatillu. Ilingnik titiraqsimajuqanngimmat takuksauttiaqtuqanngittuq."
-      contact_heading: "Pijitsirti"
-      contact_missing: "Una aulatauniq uqarvigiarutiqanngittuq."
   questions:
     home:
       title: "Pigiarniq"

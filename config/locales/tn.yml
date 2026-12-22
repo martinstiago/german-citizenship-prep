@@ -36,7 +36,6 @@
     source_code: "Khoutu ya motswedi (Laesense ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sediriswa sa boikatiso se se ikemetseng. Ga se golagane le Kantoro ya Federale ya Bofaladi le Batshabi (BAMF), ga se tsamaisiwe, ga se a sekasekiwa kgotsa go rebolwa ke yona. BAMF e na le ditshwanelo tsotlhe tsa dipotso, dikarabo le ditshwantsho tsa lenaane “Leben in Deutschland”. Ga go na netefatso; ke teko ya semmuso fela e e balwang."
   areas:
     democracy: "Go tshela mo temokerasing"
     history: "Hisitori le maikarabelo"
@@ -55,24 +54,6 @@
     gesellschaft: "Lelapa, botshelo jwa letsatsi le letsatsi le go tshela mmogo"
     religion: "Bodumedi, malatsi a boikhutso le setso"
     landeskunde: "Dipotso tsa porofense"
-  pages:
-    privacy:
-      title: "Sephiri"
-      heading: "Pholisi ya sephiri"
-      intro: "Ka bokhutshwane: app e le webosaete ga di kokoanye tshedimosetso ya motho, ga di bontshe dipapatso e bile ga di dirise ditirelo tsa tshekatsheko kgotsa go sala motho morago."
-      sections:
-        - heading: "Se se diragalang fa o bula tsebe"
-          body: "Fa o bula tsebe, sediriswa sa gago se tshwanetse go romela aterese ya IP, aterese e e kopilweng le mofuta wa sebatli kwa server. Server e di kwala mo bukeng ya tiriso go batla diphoso le go thibela tiriso e e botlhaswa. Ga di kopanngwe le tshedimosetso e nngwe e bile ga di fetisetswe kwa go ba bangwe."
-        - heading: "Di-cookie le tshedimosetso ya sediriswa"
-          body: "Cookie ya session e e tlhokegang ka setegeniki e gakologelwa porofense e o e tlhophileng le kgatelopele ya teko ya boikatiso ya ga jaana, gore e bereke; e a fela fa o tswala sebatli. Fa o tlhopha puo, cookie ya bobedi e gakologelwa tlhopho eo ngwaga o le mongwe. Ga go cookie epe e e go supang ka namana. Dikarabo tsa gago tsa boikatiso ga di bolokwe. Gore ditsebe tse o di etetseng di bonwe le kwa ntle ga inthanete, sebatli se di boloka mo polokelong ya sone, e e nnang mo sedirisweng sa gago."
-        - heading: "Ga go na batho ba boraro"
-          body: "Webosaete ga e laise difonte, disekeripiti kgotsa ditshwantsho go tswa mo di-server tse dingwe. Ga go na diakhaonto, go tsena kgotsa diforomo tse o tshwanetseng go kwala tshedimosetso ya gago mo go tsone."
-        - heading: "Motswedi wa dipotso"
-          body: "Dipotso le dikarabo di tswa mo lenaaneng la semmuso la dipotso “Leben in Deutschland” la Kantoro ya Federale ya Bofaladi le Batshabi (BAMF). Tirelo e ga e tsamaisiwe ke BAMF."
-        - heading: "Ditshwanelo tsa gago"
-          body: "O na le tshwanelo ya go bona, go baakanya, go phimola le go lekanyetsa tiriso ya tshedimosetso ya gago, le go ngongoregela bothati jwa tshireletso ya tshedimosetso. E re ka go se na tshedimosetso ka wena e e bolokwang, gantsi ga go na sepe se se ka senolwang."
-      contact_heading: "Motho yo o rwalang maikarabelo"
-      contact_missing: "Ga go na aterese ya ikgolaganyo e e tsentsweng mo tsenyong e."
   questions:
     home:
       title: "Tshimologo"

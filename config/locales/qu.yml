@@ -36,7 +36,6 @@
     source_code: "Qillqa pukyu (MIT saqillay)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sapaq yachapakuy llamk'ana. Manam Migración y Refugiados Federal Oficinawan (BAMF) tinkisqachu, manam paychu puririchin, qhawan utaq allinninchan. “Leben in Deutschland” qillqap tapuyninkuna, kutichiyninkuna, rikch'ankunapas lliw derechonqa BAMF-pam. Manam ima garantiapas kanchu; chiqap examenllam yupasqa."
   areas:
     democracy: "Democraciapi kawsay"
     history: "Ñawpa kawsay hinaspa hap'ikuy"
@@ -55,24 +54,6 @@
     gesellschaft: "Ayllu, sapa p'unchaw kawsay hinaspa kuska tiyay"
     religion: "Iñiy, raymikuna hinaspa kultura"
     landeskunde: "Federal suyumanta tapuykuna"
-  pages:
-    privacy:
-      title: "Pakasqa kay"
-      heading: "Pakasqa willakuy kamachiy"
-      intro: "Pisillapi: kay app hinaspa web p'anqaqa manam runap willakuyninta huñunchu, manam qhatuy willayta rikuchinchu, manam qhawaq utaq qatiq servicio kaqtapas llamk'achinchu."
-      sections:
-        - heading: "P'anqata kichaspaykiqa imam pasan"
-          body: "P'anqata kichaspaykiqa, llamk'anaykiqa IP direccionniykita, mañasqa direccionta, navegador laya ima servidorman apachinmi. Servidorqa kayta llamk'ay qillqapi qillqan pantaykunata tarinanpaq, mana allin llamk'achiyta hark'ananpaq ima. Manam huk willakuykunawan huñusqachu, manam wakin runamanpas qusqachu."
-        - heading: "Cookies hinaspa llamk'anaykipi willakuy"
-          body: "Huk necesario sesión cookie akllasqayki suyuta yanqa examenpi maykama chayasqaykita yuyan; navegadorta wichq'aptikiqa tukukun. Simita akllaptikiqa, iskay ñiqin cookie huk wata yuyan. Manam mayqin cookiepas qam kasqaykita riqsinchu. Yachapakuy kutichiyniykikunaqa manam waqaychasqachu. Qhawasqayki p'anqakuna mana internetwanpas tarikunanpaq, navegador kikinpa cachenpi waqaychan, chayqa llamk'anaykipim qhiparin."
-        - heading: "Manam huk runakuna"
-          body: "Web p'anqaqa manam huk servidorkunamanta letrakunata, scriptkunata utaq rikch'akunata apamunchu. Manam cuenta, yaykuy utaq formulario kanchu willakuyniyki qillqanaykipaq."
-        - heading: "Tapuykunap maymanta kasqan"
-          body: "Tapuykuna kutichiykunaqa Federal Migración y Refugiados Oficinap (BAMF) chiqap “Leben in Deutschland” qillqanmantam. Kay yanapayqa manam BAMF puririchisqanchu."
-        - heading: "Derechoykikuna"
-          body: "Willakuyniykita qhaway, allinchay, pichay, llamk'ayninta pisiyachiy derechoykim kan, willakuy amachaq kamachiqman quejakuytapas. Runa kasqaykimanta mana ima willakuypas waqaychasqa kaptinqa, yaqa manam imapas willanapaq kanchu."
-      contact_heading: "Umalliq runa"
-      contact_missing: "Kay churasqapaq manam tinkinapaq direccion churasqachu."
   questions:
     home:
       title: "Qallariy"

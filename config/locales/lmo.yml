@@ -36,7 +36,6 @@
     source_code: "Codes sorgent (licenza MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Strument de alenament indipendent. L'è minga ligaa a l'Ufizzi federal per la migrazion e i rifugiaa (BAMF), e l'è minga gestii, controlaa o aprovaa de lor. El BAMF el gh'ha tucc i diritt sui domand, i risposte e i imagin del catalogh “Leben in Deutschland”. Nissuna garanzia; var domà l'esamm uficial."
   areas:
     democracy: "Viver in d'ona democrazia"
     history: "Storia e responsabilità"
@@ -55,24 +54,6 @@
     gesellschaft: "Famiglia, vita de tucc i dì e convivenza"
     religion: "Religion, fest e cultura"
     landeskunde: "Domand sul Stat federaa"
-  pages:
-    privacy:
-      title: "Riservatezza"
-      heading: "Informativa sulla riservatezza"
-      intro: "In curt: questa app e sto sit ceschen su minga dat personai, mostren minga publicità e droeuven minga servizi de analisi o de tracciament."
-      sections:
-        - heading: "Coss succed quand te dervet ona pagina"
-          body: "Quand te dervet ona pagina, el tò dispositiv el manda per forza al server el sò indirizz IP, l'indirizz domandaa e el tipo de navigador. El server el je scriv in d'on register per trovà i error e difendes di abus. Sti dat vegnen minga mettuu insemm con olter e vegnen minga passaa a terz."
-        - heading: "Cookie e dat locai"
-          body: "On cookie de session tecnicament necessari el se regorda el Stat federaa sernii e l'avanzament de l'esamm de prova in cors, per fall funzionà; el scad quand se sara el navigador. Se te sernisset ona lengua, on segond cookie el se regorda quella scelta per on ann. Nissun cookie el te identifica personalment. I tò risposte de alenament vegnen minga salvaa. Per vegh i pagine visitaa disponibil anca fœura linea, el navigador el je tegn in la soa cache, che la resta sul tò dispositiv."
-        - heading: "Nissuna terza part"
-          body: "El sit el carga minga caratter, script o imagin de olter server. Gh'è minga account, access o modul indove dover scriv informazion personai."
-        - heading: "Font di domand"
-          body: "I domand e i risposte vegnen del catalogh uficial “Leben in Deutschland” de l'Ufizzi federal per la migrazion e i rifugiaa (BAMF). Sto servizzi l'è minga gestii del BAMF."
-        - heading: "I tò diritt"
-          body: "Te gh'heet el diritt de acced, coregg, scancelà e limità el tratament di tò dat, e de presentà on reclam a on'autorità per la protezion di dat. Dal moment che vegnen salvaa minga dat su de ti come persona, de solit gh'è nagott de comunicà."
-      contact_heading: "Responsabil"
-      contact_missing: "Per questa instalazion l'è stada minga definida ona direzion de contatt."
   questions:
     home:
       title: "Inizi"

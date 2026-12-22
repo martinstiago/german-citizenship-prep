@@ -36,7 +36,6 @@
     source_code: "Waehere pūtake (Raihana MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "He taputapu whakaharatau motuhake. Kāore e hono ana ki te Tari Kāwanatanga mō te Heke me ngā Rerenga (BAMF), kāore hoki e whakahaerehia, e arotakehia, e tautokohia rānei e rātou. Kei a BAMF ngā mana katoa o ngā pātai, ngā whakautu me ngā whakaahua o te rārangi “Leben in Deutschland”. Kāore he whakamana; ko te whakamātautau ōkawa anake e whai mana ana."
   areas:
     democracy: "Te noho i roto i te manapori"
     history: "Te hītori me te kawenga"
@@ -55,24 +54,6 @@
     gesellschaft: "Te whānau, te ao o ia rā me te noho tahi"
     religion: "Te whakapono, ngā hararei me te ahurea"
     landeskunde: "Ngā pātai mō te whenua takiwā"
-  pages:
-    privacy:
-      title: "Tūmataitinga"
-      heading: "Kaupapahere tūmataitinga"
-      intro: "Hei whakarāpopoto: kāore tēnei taupānga me tēnei paetukutuku e kohi raraunga whaiaro, kāore he pānui hokohoko, kāore hoki e whakamahi ratonga tātari, aroturuki rānei."
-      sections:
-        - heading: "He aha ka pā ina huakina e koe he whārangi"
-          body: "Ina huakina e koe he whārangi, me tuku tō pūrere i tōna wāhitau IP, te wāhitau i tonoa me te momo pūtirotiro ki te tūmau. Ka tuhia e te tūmau ki tētahi rangitaki mahi hei kimi hapa, hei ārai hoki i te tūkino. Kāore e whakakotahitia ki ētahi atu raraunga, kāore hoki e tukuna ki tangata kē."
-        - heading: "Pihikete me ngā raraunga paetata"
-          body: "Ka mahara tētahi pihikete wātū e hiahiatia ana ā-hangarau ki te whenua takiwā i tīpakohia e koe me te kokenga o te whakamātautau whakaharatau o nāianei, kia mahi ai; ka mutu ina katia te pūtirotiro. Ki te tīpako koe i tētahi reo, ka mahara tētahi pihikete tuarua ki taua kōwhiringa mō te tau kotahi. Kāore tētahi pihikete e tautohu i a koe ake. Kāore ō whakautu whakaharatau e penapena. Kia wātea tuimotu hoki ngā whārangi kua torohia, ka pupuri te pūtirotiro i aua whārangi ki tōna ake keteroki, ā, ka noho tonu ki tō pūrere."
-        - heading: "Kāore he rōpū tuatoru"
-          body: "Kāore te paetukutuku e uta momotuhi, tuhinga waehere, whakaahua rānei i ētahi atu tūmau. Kāore he pūkete, kāore he takiuru, kāore hoki he puka hei tāuru i ō mōhiohio whaiaro."
-        - heading: "Mātāpuna o ngā pātai"
-          body: "Ko ngā pātai me ngā whakautu nō te rārangi pātai ōkawa “Leben in Deutschland” a te Tari Kāwanatanga mō te Heke me ngā Rerenga (BAMF). Kāore a BAMF e whakahaere i tēnei ratonga."
-        - heading: "Ō mōtika"
-          body: "He mōtika tōu ki te toro, ki te whakatika, ki te muku me te whakawhāiti i te tukatukanga o ō raraunga, me te amuamu ki tētahi mana tiaki raraunga. I te mea kāore he raraunga mōu hei tangata e penapena ana, i te nuinga o te wā kāore he mea hei whākī."
-      contact_heading: "Te tangata whai kawenga"
-      contact_missing: "Kāore anō kia tautuhia he wāhitau whakapā mō tēnei tāutanga."
   questions:
     home:
       title: "Tīmata"

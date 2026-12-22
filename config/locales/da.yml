@@ -36,7 +36,6 @@
     source_code: "Kildekode (MIT-licens)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Uafhængigt øveværktøj. Det er ikke tilknyttet, drevet, gennemgået eller godkendt af Tysklands forbundskontor for migration og flygtninge (BAMF). BAMF har alle rettigheder til spørgsmålene, svarene og billederne i kataloget “Leben in Deutschland”. Ingen garanti; kun den officielle prøve tæller."
   areas:
     democracy: "At leve i et demokrati"
     history: "Historie og ansvar"
@@ -55,24 +54,6 @@
     gesellschaft: "Familie, hverdag og samliv"
     religion: "Religion, højtider og kultur"
     landeskunde: "Spørgsmål om delstaten"
-  pages:
-    privacy:
-      title: "Privatliv"
-      heading: "Privatlivspolitik"
-      intro: "Kort sagt: Denne app og hjemmeside indsamler ingen personoplysninger, viser ingen reklamer og bruger ingen analyse- eller sporingstjenester."
-      sections:
-        - heading: "Hvad der sker, når du åbner en side"
-          body: "Når du åbner en side, sender din enhed nødvendigvis sin IP-adresse, den ønskede adresse og browsertypen til serveren. Serveren skriver det i en driftslog for at finde fejl og afværge misbrug. Det kombineres ikke med andre data og videregives ikke til tredjeparter."
-        - heading: "Cookies og lokale data"
-          body: "En teknisk nødvendig sessionscookie husker din valgte delstat og fremskridtet i den igangværende prøvetest, så den virker; den udløber, når du lukker browseren. Hvis du vælger et sprog, husker en anden cookie valget i et år. Ingen af dem identificerer dig personligt. Dine øvesvar gemmes ikke. For at besøgte sider også er tilgængelige offline, gemmer browseren dem i sin egen cache, som bliver på din enhed."
-        - heading: "Ingen tredjeparter"
-          body: "Siden indlæser ingen skrifttyper, scripts eller billeder fra andre servere. Der er ingen konti, intet login og ingen formularer, hvor du skal indtaste personlige oplysninger."
-        - heading: "Spørgsmålenes kilde"
-          body: "Spørgsmål og svar stammer fra det officielle spørgsmålskatalog “Leben in Deutschland” fra forbundskontoret for migration og flygtninge (BAMF). Denne tjeneste drives ikke af BAMF."
-        - heading: "Dine rettigheder"
-          body: "Du har ret til indsigt, berigtigelse, sletning og begrænsning af behandlingen af dine data og til at klage til en datatilsynsmyndighed. Da der ikke gemmes data om dig som person, er der normalt intet at oplyse."
-      contact_heading: "Ansvarlig"
-      contact_missing: "Der er ikke angivet en kontaktadresse for denne installation."
   questions:
     home:
       title: "Start"

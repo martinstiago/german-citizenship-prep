@@ -36,7 +36,6 @@
     source_code: "Koodu isi (Ikike MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ngwa mmụta nọọrọ onwe ya. O nweghị njikọ na Ụlọ Ọrụ Gọọmentị Etiti maka Mbata na Ndị Gbara Ọsọ Ndụ (BAMF), ọ bụghịkwa ha na-elekọta, na-enyocha ma ọ bụ na-akwado ya. BAMF nwe ikike niile n'ajụjụ, azịza na onyonyo dị na katalọgụ “Leben in Deutschland”. Enweghị nkwa; naanị ule gọọmentị bụ nke a na-agụ."
   areas:
     democracy: "Ibi ndụ n'ọchịchị onye kwuo uche ya"
     history: "Akụkọ ihe mere eme na ọrụ dịịrị mmadụ"
@@ -55,24 +54,6 @@
     gesellschaft: "Ezinụlọ, ndụ kwa ụbọchị na ibikọ ọnụ"
     religion: "Okpukpe, ememme na omenala"
     landeskunde: "Ajụjụ gbasara steeti"
-  pages:
-    privacy:
-      title: "Nzuzo"
-      heading: "Iwu nzuzo"
-      intro: "Na nkenke: ngwa na weebụsaịtị a anaghị anakọta data nkeonwe, anaghị egosi mgbasa ozi, anaghịkwa eji ọrụ nyocha ma ọ bụ nsochi."
-      sections:
-        - heading: "Ihe na-eme mgbe ị meghere ibe"
-          body: "Mgbe ị meghere ibe, ngwaọrụ gị ga-ezigara sava ahụ adreesị IP ya, adreesị a rịọrọ na ụdị ihe nchọgharị. Sava ahụ na-ede nke a n'akwụkwọ ndekọ ọrụ iji chọta mperi ma gbochie iji ya eme ihe ọjọọ. A naghị ejikọta ya na data ọzọ, a naghịkwa enye ya ndị ọzọ."
-        - heading: "Kuki na data dị n'ime ngwaọrụ"
-          body: "Kuki oge nnọkọ dị mkpa n'ụzọ teknụzụ na-echeta steeti ị họọrọ na ebe ị ruru n'ule nnwale ugbu a, ka o wee rụọ ọrụ; ọ na-agwụ mgbe ị mechiri ihe nchọgharị. Ọ bụrụ na ị họrọ asụsụ, kuki nke abụọ na-echeta nhọrọ ahụ ruo otu afọ. Nke ọ bụla n'ime ha anaghị amata onye ị bụ. A naghị echekwa azịza mmụta gị. Ka ibe ndị ị letara dịkwa mgbe ịntanetị adịghị, ihe nchọgharị na-edebe ha n'ebe nchekwa nke ya, nke na-anọ na ngwaọrụ gị."
-        - heading: "Enweghị ndị nke atọ"
-          body: "Saịtị a anaghị ebu mkpụrụ akwụkwọ, edemede mmemme ma ọ bụ onyonyo site na sava ndị ọzọ. Enweghị akaụntụ, nbanye ma ọ bụ fọm ị ga-etinye ozi nkeonwe."
-        - heading: "Isi mmalite ajụjụ"
-          body: "Ajụjụ na azịza sitere na katalọgụ ajụjụ gọọmentị “Leben in Deutschland” nke Ụlọ Ọrụ Gọọmentị Etiti maka Mbata na Ndị Gbara Ọsọ Ndụ (BAMF). Ọ bụghị BAMF na-arụ ọrụ a."
-        - heading: "Ikike gị"
-          body: "Ị nwere ikike ịhụ, idozi, ihichapụ na igbochi nhazi data gị, na ime mkpesa nye ụlọ ọrụ nchekwa data. Ebe ọ bụ na echekwaghị data ọ bụla gbasara gị dị ka mmadụ, ọ dịkarịghị ihe a ga-egosi."
-      contact_heading: "Onye na-ahụ maka ya"
-      contact_missing: "E debeghị adreesị nkwurịta okwu maka ntinye a."
   questions:
     home:
       title: "Mbido"

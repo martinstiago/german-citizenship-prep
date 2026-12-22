@@ -36,7 +36,6 @@
     source_code: "Kod punca (Lesen MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latih ti bebas. Iya nadai bekaul enggau Pejabat Persekutuan ke Migrasi enggau Orang Pelarian (BAMF), lalu ukai dikemendar, dipansik tauka disukung sida. BAMF empu semua hak ba tanya, saut enggau gambar katalog “Leben in Deutschland”. Nadai jaminan; semina ujian resmi aja diitung."
   areas:
     democracy: "Idup dalam demokrasi"
     history: "Sejarah enggau tanggungjawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Bilik, pengidup ari ke ari enggau diau sama"
     religion: "Pengarap, hari gawai enggau budaya"
     landeskunde: "Tanya pasal menua persekutuan"
-  pages:
-    privacy:
-      title: "Peribadi"
-      heading: "Polisi peribadi"
-      intro: "Ringkas: aplikasi enggau laman web tu enda ngumpul data peribadi, enda mandangka iklan lalu enda ngena servis analisis tauka penyiasat."
-      sections:
-        - heading: "Nama nyadi lebuh nuan muka lambar"
-          body: "Lebuh nuan muka lambar, peranti nuan mesti nganjung alamat IP iya, alamat ti dipinta enggau bansa browser ngagai server. Server nulis tu dalam log operasi ke ngiga penyalah sereta nagang penyalahguna. Iya enda digabung enggau data bukai lalu enda diberi ngagai orang bukai."
-        - heading: "Cookie enggau data lokal"
-          body: "Siti cookie sesi ti perlu ingat menua persekutuan ti dipilih nuan enggau pemanah ujian cubaan diatu, ngambika iya ulih bejalai; iya tembu lebuh nuan nutup browser. Enti nuan milih jaku, cookie kedua ingat pilih nya sepanjai setaun. Nadai siti cookie ngelala diri nuan. Saut latih nuan enda disimpan. Ngambika lambar ti udah diperatika ulih dikena luar talian, browser nyimpan iya dalam cache diri empu, ti bedau ba peranti nuan."
-        - heading: "Nadai pihak ketiga"
-          body: "Laman tu enda muatka fon, skrip tauka gambar ari server bukai. Nadai akaun, nadai log masuk lalu nadai borang ti minta nuan ngisi berita peribadi."
-        - heading: "Punca tanya"
-          body: "Tanya enggau saut datai ari katalog tanya resmi “Leben in Deutschland” Pejabat Persekutuan ke Migrasi enggau Orang Pelarian (BAMF). Servis tu ukai dikemendar BAMF."
-        - heading: "Hak nuan"
-          body: "Nuan bisi hak meda, meresaka, mupus sereta ngehad pemroses data nuan, enggau ngadu ngagai pihak berkuasa pelindung data. Laban nadai data pasal nuan nyadi orang disimpan, selalu nadai utai deka dipadahka."
-      contact_heading: "Orang ti betanggungjawab"
-      contact_missing: "Nadai alamat bekaul ditetapka ke pemasang tu."
   questions:
     home:
       title: "Belabuh"

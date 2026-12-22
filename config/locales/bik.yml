@@ -36,7 +36,6 @@
     source_code: "Source code (Lisensyang MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Independienteng gamit sa pagsanay. Mayo ining koneksyon, dai pigpapadalagan, pigrerepaso o piginduso kan Federal Office for Migration and Refugees (BAMF). An BAMF an may gabos na deretso sa mga hapot, simbag asin ladawan kan katalogo “Leben in Deutschland”. Mayong garantiya; an opisyal na eksamen sana an binibilang."
   areas:
     democracy: "Pag-erok sa demokrasya"
     history: "Kasaysayan asin responsibilidad"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, aroaldaw na buhay asin pag-iriba"
     religion: "Relihiyon, piyesta asin kultura"
     landeskunde: "Mga hapot manongod sa pederal na estado"
-  pages:
-    privacy:
-      title: "Pribasidad"
-      heading: "Palakaw sa pribasidad"
-      intro: "Sa halipot: an app asin website na ini dai nagkokolekta nin personal na datos, mayong anunsyo asin mayong gamit na serbisyo nin analytics o pagsubaybay."
-      sections:
-        - heading: "Ano an nangyayari pag nagbukas ka nin pahina"
-          body: "Pag nagbukas ka nin pahina, kaipuhan na ipadara kan saimong device an IP address kaini, an hinahagad na address asin an klase nin browser sa server. Isinusurat ini kan server sa sarong log tanganing mahanap an mga sala asin mapugulan an pag-abuso. Dai ini isinasalak sa ibang datos asin dai itinatao sa ikatolong partido."
-        - heading: "Cookies asin lokal na datos"
-          body: "An sarong teknikal na kaipuhan na session cookie nakakagirumdom kan saimong pinili na pederal na estado asin kan progreso kan presenteng sanay na eksamen, tanganing umandar ini; natatapos ini pag isinara mo an browser. Kun magpili ka nin tataramon, an ikaduwang cookie nakakagirumdom kaiyan sa laog nin sarong taon. Mayo sa duwa an nakakabisto saimo bilang tawo. Dai itinatago an saimong mga simbag sa pagsanay. Tanganing magagamit man offline an mga binisitang pahina, itinatago iyan kan browser sa sadiri niyang cache, na nagdadanay sa saimong device."
-        - heading: "Mayong ikatolong partido"
-          body: "An site dai naglo-load nin font, script o ladawan hale sa ibang server. Mayong account, mayong sign-in asin mayong porma na kaipuhan mong kaagan nin personal na impormasyon."
-        - heading: "Ginikanan kan mga hapot"
-          body: "An mga hapot asin simbag hale sa opisyal na katalogo “Leben in Deutschland” kan Federal Office for Migration and Refugees (BAMF). An serbisyong ini dai pigpapadalagan kan BAMF."
-        - heading: "Saimong mga deretso"
-          body: "May deretso kang mahiling, itama, puraon asin limitaran an pagproseso kan saimong datos, asin magreklamo sa awtoridad sa proteksyon nin datos. Huling mayong datos manongod saimo bilang tawo an itinatago, kadalasan mayong maibubunyag."
-      contact_heading: "Responsableng tawo"
-      contact_missing: "Mayong address nin kontak na ibinugtak para sa instalasyon na ini."
   questions:
     home:
       title: "Kapinunan"

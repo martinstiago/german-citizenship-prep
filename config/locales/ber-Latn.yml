@@ -36,7 +36,6 @@
     source_code: "Tangalt taɣbalut (turagt MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Allal n usemres ilelli. Ur yeqqin ara ɣer Tmaṣlayt tafidiralit n tunigin d yimrewlen (BAMF), ur t-tsefrak ara, ur t-tsenqed ara, ur t-teqbil ara. BAMF tesɛa akk izerfan n yisteqsiyen, tririyin d tugniwin n umuɣ “Leben in Deutschland”. Ulac ṭṭmana; d akayad unṣib kan i yettwaḥesben."
   areas:
     democracy: "Tudert deg tugdut"
     history: "Amezruy d tmasit"
@@ -55,24 +54,6 @@
     gesellschaft: "Tawacult, tudert n yal ass d tudert taddukli"
     religion: "Asɣan, ileqqafen d yidles"
     landeskunde: "Isteqsiyen ɣef tmurt tafidiralit"
-  pages:
-    privacy:
-      title: "Tabaḍnit"
-      heading: "Tasertit n tbaḍnit"
-      intro: "S wawal wezzilen: asnas-a d usmel-a ur d-leqqḍen ara isefka udmawanen, ur d-skanen ara adellel, ur sseqdacen ara imeẓla n tesleḍt neɣ n uḍfar."
-      sections:
-        - heading: "Acu iḍerrun mi teldiḍ asebter"
-          body: "Mi teldiḍ asebter, ibenk-ik yettazen s tilin tansa IP, tansa yettwasutren d wanaw n yiminig ɣer uqeddac. Aqeddac yettaru-t deg uɣmis n umahil akken ad d-yaf tuccḍiwin u ad yessewwet aseqdec ayaran. Ur yettwarnu ara ɣer yisefka nniḍen, ur yettwamudd ara i wiyaḍ."
-        - heading: "Inagan n tuqqna d yisefka idiganen"
-          body: "Anagi n tɣimit yeḥtaǧen s tɣara tatiknikit yettcfu ɣef tmurt tafidiralit i tferneḍ d usufeɣ n ukayad n uɛraḍ amiran, akken ad yeddu; yettfakka mi tmedleḍ iminig. Ma tferneḍ tutlayt, anagi wis sin yettcfu ɣef ufran-a i yiwen useggas. Ula d yiwen deg-sen ur k-id-yessin ara s timmad-ik. Tiririyin-ik n usemres ur ttwakelsent ara. Akken isebtar i teẓriḍ ad ilin ula war tuqqna, iminig yeḥrez-iten deg tuffirt-is, i yeqqimen deg yibenk-ik."
-        - heading: "Ulac wiyaḍ"
-          body: "Asmel ur d-yessalay ara tisefsiyin, iskripten neɣ tugniwin seg yiqeddacen nniḍen. Ulac imiḍanen, ulac anekcum, ulac tiferkiyin ideg ilaq ad teskecmeḍ isefka udmawanen."
-        - heading: "Aɣbalu n yisteqsiyen"
-          body: "Isteqsiyen d tririyin kkan-d seg umuɣ unṣib “Leben in Deutschland” n Tmaṣlayt tafidiralit n tunigin d yimrewlen (BAMF). Ameẓlu-a ur t-tsefrak ara BAMF."
-        - heading: "Izerfan-ik"
-          body: "Tesɛiḍ azref ad teẓreḍ, ad tseɣtiḍ, ad tekkseḍ u ad tḥeddeḍ asesfer n yisefka-inek, u ad tecckiḍ ɣer tneflit n ummesten n yisefka. Imi ur llin ara yisefka fell-ak yettwakelsen, s umata ulac acu ara d-yettwasken."
-      contact_heading: "Amdan amasay"
-      contact_missing: "Ulac tansa n unermis yettwasbadun i usebded-a."
   questions:
     home:
       title: "Tazwara"

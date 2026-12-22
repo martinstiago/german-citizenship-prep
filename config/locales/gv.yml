@@ -36,7 +36,6 @@
     source_code: "Coad bun (Kiedoonys MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Greie cliaghtee neuchrogheydagh. Cha nel kiangley echey rish Oik Feddaralagh son Arraghey as Fosteeyn (BAMF), as cha nel eh er ny reaghey, scrutaghey ny cur scansh da liorish. Ta dagh kiart er feyshtyn, freggyrtyn as jallooyn y chaayr-rolley “Leben in Deutschland” ec BAMF. Gyn barrantys; cha nel agh y prowal oikoil coontey."
   areas:
     democracy: "Beaghey ayns deynlaght"
     history: "Shennaghys as freggyrtys"
@@ -55,24 +54,6 @@
     gesellschaft: "Lught-thie, bea gagh laa as cummal cooidjagh"
     religion: "Craueeaght, feaillaghyn as cultoor"
     landeskunde: "Feyshtyn mychione y steat feddaralagh"
-  pages:
-    privacy:
-      title: "Preevaadjys"
-      heading: "Polasee preevaadjys"
-      intro: "Dy giare: cha nel y app as y wheillal shoh chaglym fysseree persoonagh erbee, cha nel ad taishbyney soilsheeyn as cha nel ad jannoo ymmyd jeh shirveishyn anaylys ny follal."
-      sections:
-        - heading: "Cre ta taghyrt tra t'ou fosley duillag"
-          body: "Tra t'ou fosley duillag, shegin da'n greie ayd cur yn enmys IP echey, yn enmys shirrit as sorçh y yeeagheyder gys y shirveishagh. Ta'n shirveishagh screeu shoh ayns lioar-chooishyn obbree dy gheddyn marranyn as dy chumrail drogh-ymmyd. Cha nel eh currit marish fysseree elley ny currit da sleih elley."
-        - heading: "Brishtagyn as fysseree ynnydagh"
-          body: "Ta brishtag seshoon feumagh cooinaghtyn er y steat feddaralagh reih oo as er dty yannoo magh sy phrowal cliaghtee, myr shen dy n'obbree eh; t'eh goll er jerrey tra t'ou dooney y yeeagheyder. My reihys oo çhengey, ta'n nah vrishtag cooinaghtyn er son blein. Cha nel un jeu enmys oo hene. Cha nel ny freggyrtyn cliaghtee ayd er nyn dashtey. Dy vod oo fakin duillagyn ren oo jeeaghyn orroo ass linney, ta'n yeeagheyder freayll ad ayns tashtey echey hene, ta tannaghtyn er y greie ayd."
-        - heading: "Gyn sleih elley"
-          body: "Cha nel y wheillal lughtey claghyn, screeunyn ny jallooyn veih shirveishee elley. Cha nel coontyssyn ayn, ny logh stiagh, ny formyn raad shegin dhyt cur fysseree persoonagh."
-        - heading: "Farrane ny feyshtyn"
-          body: "Ta ny feyshtyn as ny freggyrtyn çheet veih caayr-rolley oikoil feyshtyn “Leben in Deutschland” jeh'n Oik Feddaralagh son Arraghey as Fosteeyn (BAMF). Cha nel BAMF reaghey yn çhirveish shoh."
-        - heading: "Dty chiartyn"
-          body: "Ta kiart ayd dy 'akin, dy chiartaghey, dy scryssey as dy chur crioghyn er jannoo-ymmyd jeh'n fysseree ayd, as dy yannoo accan rish pooar coadey fysseree. Er yn oyr nagh vel fysseree erbee mychione oo myr persoon er ny hashtey, mie dy liooar cha nel red erbee dy insh."
-      contact_heading: "Persoon freggyrtagh"
-      contact_missing: "Cha row enmys co-chaglym soiaghit son y lhiaghey shoh."
   questions:
     home:
       title: "Toshiaght"

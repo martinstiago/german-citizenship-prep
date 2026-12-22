@@ -36,7 +36,6 @@
     source_code: "Source code (MIT ahkang)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Tinang hkrai galaw ai sharin rai. Federal Office for Migration and Refugees (BAMF) hte n seng ai, shanhte n woi ai, n jep ai, n hkap la ai. “Leben in Deutschland” laika na ga san, mahtai hte sumla ni a ahkaw ahkang yawng BAMF a re. N ga tau ai; masat dingsat ai chyam dinglik sha teng ai."
   areas:
     democracy: "Democracy mungdan hta nga ai"
     history: "Labau hte lit"
@@ -55,24 +54,6 @@
     gesellschaft: "Dinghku, shani shagu a prat hte rau nga ai"
     religion: "Makam masham, poi nhtoi hte htung hkying"
     landeskunde: "Federal mungdaw ga san"
-  pages:
-    privacy:
-      title: "Shinggyim makoi ra lam"
-      heading: "Shinggyim makoi ra lam tara"
-      intro: "Kadun ga: ndai app hte website gaw tinang a makoi ra ai lam n hta ai, ads n madun ai, hkan yu ai amu n jai lang ai."
-      sections:
-          - heading: "Laika man hpaw yang hpa byin"
-            body: "Laika man hpaw yang, na a rai gaw IP address, hpyi ai address hte browser amyu hpe server de sa shangun ra ai. Server gaw shut ai hpe tam na hte n hkru ai jai lang hpe makawp na log hta ka da ai. Kaga data hte n gayau ai, kaga masha hpe n jaw ai."
-          - heading: "Cookie hte na rai hta nga ai data"
-            body: "Ra ai session cookie langai gaw na lata ai federal mungdaw hte ya na chyam dinglik a du sai shara hpe matsing da ai; browser pat yang mat mat ai. Ga lata yang, cookie lahkawng ngu na gaw shaning mi matsing da ai. Cookie yan gaw nang hpe n masat ai. Na sharin mahtai ni hpe n mazing ai. Yu sai laika man ni hpe offline hta lu yu na matu, browser gaw shi a cache hta mazing ai, dai gaw na rai hta sha nga ai."
-          - heading: "Kaga uhpung n lawm"
-            body: "Ndai site gaw kaga server na font, script, sumla n la ai. Account n nga, shang ra ai n nga, na lam ka bang ra ai form n nga."
-          - heading: "Ga san ni a pru wa ai shara"
-            body: "Ga san hte mahtai ni gaw Federal Office for Migration and Refugees (BAMF) a masat dingsat ai “Leben in Deutschland” laika na re. BAMF gaw ndai amu hpe n woi ai."
-          - heading: "Na a ahkaw ahkang"
-            body: "Na data hpe yu na, gram na, shamat na, jai lang ai hpe jahkring na hte data makawp uhpung de mara shagun na ahkang nang lu ai. Nang a lam data n mazing ai majaw, jaw ra ai n nga ai."
-      contact_heading: "Lit la ai wa"
-      contact_missing: "Ndai install a matu matut mahkai address n bang ga ai."
   questions:
     home:
       title: "Hpang"

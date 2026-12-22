@@ -36,7 +36,6 @@
     source_code: "Source code (lisensya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Independiente a gamit ed panagsanay. Agya konektado, pinapaakar, sinuri odino inaprobaan na Federal Office for Migration and Refugees (BAMF). Kukuen na BAMF so amin a karbengan ed saray tepet, ebat tan litrato na katalogo a “Leben in Deutschland”. Anggapoy garantiya; say opisyal labat ya eksamen so bibilangen."
   areas:
     democracy: "Panagbilay ed demokrasya"
     history: "Awaran tan responsibilidad"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, inagew-agew a bilay tan pankakasakey"
     religion: "Relihiyon, piesta tan kultura"
     landeskunde: "Saray tepet ed estado federal"
-  pages:
-    privacy:
-      title: "Pribasidad"
-      heading: "Patakaran ed pribasidad"
-      intro: "Antikey: agmantitipon na personal a datos iyan app tan website, agmangipapanengneng na anunsyo tan agmanguusar na serbisyo na analytics odino tracking."
-      sections:
-        - heading: "Antoy nagagawa no lukasan mo so pahina"
-          body: "No lukasan mo so pahina, ibabaki na gamit mo so IP address to, say address a kekerewen tan klase na browser ed server. Isusulat na server iya ed log pian naanap iray lingo tan naebitan so pang-abuso. Agya ilalaok ed arum a datos tan agiiter ed arum a totoo."
-        - heading: "Cookies tan lokal a datos"
-          body: "Say session cookie a kaukolan ed teknikal et tatandaanan to so pinilim ya estado tan progreso na sanay ya eksamen pian ombayat; nasumpal no iserra mo so browser. No mamili ka na salita, tatandaanan na komadua a cookie itan diad sakey a taon. Anggapoy cookie a mangibibir ed sika bilang totoo. Aginsisimpen iray ebat mo ed panagsanay. Pian nausar met no offline iray binisitam a pahina, isisimpen na browser iratan ed cache to, a manaalagar ed gamit mo."
-        - heading: "Anggapoy arum a partido"
-          body: "Agmangangala na font, script odino litrato ed arum a server iyan site. Anggapoy account, anggapoy sign-in tan anggapoy pormas a nakaukolan ya isulat mo so personal ya impormasyon."
-        - heading: "Nanlapuan na saray tepet"
-          body: "Saray tepet tan ebat so nanlapud opisyal a katalogo na tepet ya “Leben in Deutschland” na Federal Office for Migration and Refugees (BAMF). Agya papaakaren na BAMF iyan serbisyo."
-        - heading: "Saray karbengam"
-          body: "Walay karbengam a nengnengen, petegen, punasen tan limitaran so pang-usar ed datos mo, tan mandarum ed opisina na proteksyon na datos. Lapud anggapoy datos nipaakar ed sika ya insimpen, masansan anggapoy nayarin ipakabat."
-      contact_heading: "Responsable a totoo"
-      contact_missing: "Anggapoy address a niyan a instalasyon."
   questions:
     home:
       title: "Gapo"

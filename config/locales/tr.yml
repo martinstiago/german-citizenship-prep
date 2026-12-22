@@ -59,7 +59,7 @@
     privacy:
       title: "Gizlilik"
       heading: "Gizlilik politikası"
-      intro: "Kısacası: bu uygulama ve web sitesi kişisel veri toplamaz, reklam göstermez, analiz veya izleme hizmeti kullanmaz."
+      intro: "Kısaca: bu uygulama ve web sitesi reklam göstermez, analiz veya izleme hizmeti kullanmaz ve hesap gerektirmez. Sunucu yalnızca aşağıda açıklanan teknik verileri kaydeder."
       sections:
         - heading: "Bir sayfayı açtığınızda ne olur"
           body: "Bir sayfayı açtığınızda cihazınız IP adresini, istenen adresi ve tarayıcı türünü zorunlu olarak sunucuya gönderir. Sunucu, hataları bulmak ve kötüye kullanımı önlemek için bunları bir işletim günlüğüne yazar. Bu veriler başka verilerle birleştirilmez ve üçüncü kişilere aktarılmaz."
@@ -70,7 +70,7 @@
         - heading: "Soruların kaynağı"
           body: "Sorular ve cevaplar, Federal Göç ve Mülteciler Dairesi'nin (BAMF) resmi “Leben in Deutschland” soru kataloğundan alınmıştır. Bu hizmet BAMF tarafından işletilmemektedir."
         - heading: "Haklarınız"
-          body: "Verilerinize erişme, onları düzeltme, silme ve işlenmesini kısıtlama ile veri koruma kurumuna şikâyette bulunma hakkına sahipsiniz. Kişi olarak sizinle ilgili veri saklanmadığından genellikle bildirilecek bir şey yoktur."
+          body: "Verilerinize erişme, bunları düzeltme, silme ve işlenmesini kısıtlama ile bir veri koruma kurumuna şikâyette bulunma hakkınız vardır. Yukarıda açıklanan sunucu kaydı dışında hakkınızda hiçbir şey saklanmaz; bu nedenle genellikle bildirilecek pek bir şey yoktur."
       contact_heading: "Sorumlu kişi"
       contact_missing: "Bu kurulum için iletişim adresi belirlenmemiş."
   questions:

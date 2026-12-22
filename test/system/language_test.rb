@@ -18,4 +18,14 @@ class LanguageTest < ApplicationSystemTestCase
     assert_text "No language found"
     assert_no_selector "li[data-search]"
   end
+
+  test "a language code picks that language, and Enter while composing text picks none" do
+    visit languages_path(return_to: "/")
+    find("input[type=search]").send_keys("es")
+    execute_script("document.querySelector('input[type=search]').dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', isComposing: true, bubbles: true}))")
+    assert_current_path languages_path(return_to: "/")
+
+    find("input[type=search]").send_keys(:enter)
+    assert_selector "html[lang=es]", visible: :all
+  end
 end

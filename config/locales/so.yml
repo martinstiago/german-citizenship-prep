@@ -36,7 +36,6 @@
     source_code: "Koodhka asalka ah (liisanka MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Qalab tababar oo madax-bannaan. Kuma xirna Xafiiska Federaalka ee Socdaalka iyo Qaxootiga (BAMF), mana maamulo, mana eegin, mana ansixin. BAMF ayaa leh dhammaan xuquuqda su'aalaha, jawaabaha iyo sawirrada buugga “Leben in Deutschland”. Dammaanad ma leh; kaliya imtixaanka rasmiga ah ayaa la tiriyaa."
   areas:
     democracy: "Ku noolaanshaha dimuqraadiyad"
     history: "Taariikhda iyo mas'uuliyadda"
@@ -55,24 +54,6 @@
     gesellschaft: "Qoyska, nolol maalmeedka iyo wada noolaanshaha"
     religion: "Diinta, ciidaha iyo dhaqanka"
     landeskunde: "Su'aalaha gobolka"
-  pages:
-    privacy:
-      title: "Asturnaanta"
-      heading: "Siyaasadda asturnaanta"
-      intro: "Si kooban: abkan iyo websaydhkan ma ururiyaan xog shakhsi ah, ma muujiyaan xayeysiis, mana adeegsadaan adeegyo falanqayn ama raadraac."
-      sections:
-        - heading: "Waxa dhaca markaad furto bog"
-          body: "Markaad furto bog, qalabkaagu waxa uu khasab ahaan server-ka u diraa cinwaanka IP, cinwaanka la codsaday iyo nooca biraawsarka. Server-ku waxa uu ku qoraa diiwaan hawleed si loo helo khaladaad loogana hortago adeegsi xun. Laguma daro xog kale, qolo saddexaadna lama siiyo."
-        - heading: "Cookies iyo xogta maxalliga ah"
-          body: "Cookie fadhi oo farsamo ahaan lagama maarmaan ah ayaa xasuusta gobolka aad dooratay iyo horumarka imtixaanka tijaabada ah, si uu u shaqeeyo; wuu dhammaadaa markaad xirto biraawsarka. Haddaad doorato luqad, cookie labaad ayaa doorashadaas xasuusta hal sano. Midkoodna shakhsi ahaan kuuma aqoonsado. Jawaabaha tababarkaaga lama kaydiyo. Si bogagga aad booqatay loo helo internet la'aan, biraawsarku waxa uu ku kaydiyaa kaydkiisa, oo ku hadha qalabkaaga."
-        - heading: "Qolo saddexaad ma jirto"
-          body: "Boggu ma soo dejiyo farta, qoraallada barnaamijka ama sawirro server kale. Ma jiraan akoonno, soo gelid ama foomam aad xog shakhsi ah geliso."
-        - heading: "Isha su'aalaha"
-          body: "Su'aalaha iyo jawaabaha waxay ka yimaadeen buugga rasmiga ah “Leben in Deutschland” ee Xafiiska Federaalka ee Socdaalka iyo Qaxootiga (BAMF). Adeeggan BAMF ma maamulo."
-        - heading: "Xuquuqdaada"
-          body: "Waxaad xaq u leedahay inaad hesho, saxdo, tirtirto oo aad xaddiddo ka shaqaynta xogtaada, iyo inaad u cabato hay'adda ilaalinta xogta. Maadaama aan xog adiga shakhsi ahaan kugu saabsan la kaydin, badanaa wax la sheego ma jiraan."
-      contact_heading: "Qofka mas'uulka ah"
-      contact_missing: "Cinwaan xiriir looma dejin rakibaaddan."
   questions:
     home:
       title: "Bilow"

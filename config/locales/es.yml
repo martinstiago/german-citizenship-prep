@@ -59,7 +59,7 @@
     privacy:
       title: "Privacidad"
       heading: "Política de privacidad"
-      intro: "En resumen: esta aplicación y este sitio web no recogen datos personales, no muestran publicidad ni utilizan servicios de análisis o seguimiento."
+      intro: "En resumen: esta aplicación y este sitio web no muestran publicidad, no usan servicios de análisis ni de seguimiento y no requieren cuenta. El servidor solo registra datos técnicos, descritos más abajo."
       sections:
         - heading: "Qué ocurre al abrir una página"
           body: "Al abrir una página, tu dispositivo envía necesariamente al servidor su dirección IP, la dirección solicitada y el tipo de navegador. El servidor lo anota en un registro técnico para detectar errores y frenar abusos. No se combina con otros datos ni se cede a terceros."
@@ -70,7 +70,7 @@
         - heading: "Origen de las preguntas"
           body: "Las preguntas y respuestas proceden del catálogo oficial “Leben in Deutschland” de la Oficina Federal de Migración y Refugiados (BAMF). Este servicio no lo gestiona el BAMF."
         - heading: "Tus derechos"
-          body: "Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos y limitar su tratamiento, así como a reclamar ante una autoridad de protección de datos. Como no se guarda ningún dato sobre tu persona, normalmente no hay nada que comunicar."
+          body: "Tienes derecho a acceder a tus datos, rectificarlos, suprimirlos y limitar su tratamiento, y a presentar una reclamación ante una autoridad de protección de datos. Aparte del registro del servidor descrito arriba, no se guarda nada sobre ti, por lo que normalmente hay poco que comunicar."
       contact_heading: "Responsable"
       contact_missing: "No se ha definido ninguna dirección de contacto para esta instalación."
   questions:

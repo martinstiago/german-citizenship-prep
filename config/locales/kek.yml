@@ -36,7 +36,6 @@
     source_code: "Xtzʼiibʼankil li código (MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kʼanjelobʼaal re tzolok jwal xjunes. Inkʼaʼ komon rikʼin li Federal Office for Migration and Refugees (BAMF), inkʼaʼ naʼberesiman, inkʼaʼ tzʼilbʼil chi moko kʼulbʼil xbʼaan. Li BAMF aj e chixjunil li patzʼom, sumenk ut jalam uuch re li hu “Leben in Deutschland”. Maakaʼ xyeechiʼinkil; kaʼajwiʼ li tzʼaqal yaleʼk nakʼulman."
   areas:
     democracy: "Yuʼam saʼ jun li democracia"
     history: "Resilal li najter ut li rahom"
@@ -55,24 +54,6 @@
     gesellschaft: "Junkabʼal, rajlal kutan ut wank saʼ komonil"
     religion: "Paabʼal, ninqʼe ut naʼleb"
     landeskunde: "Patzʼom chirix li estado federal"
-  pages:
-    privacy:
-      title: "Muqmuukil aatin"
-      heading: "Xchaqʼrabil li muqmuukil aatin"
-      intro: "Saʼ chʼina aatin: li kʼanjelobʼaal ut li na aʼin inkʼaʼ nekeʼxchʼutub li muqmuukil aatin, inkʼaʼ nekeʼxkʼut kʼaytesink ut inkʼaʼ nekeʼxtaaqe li poyanam."
-      sections:
-          - heading: "Kʼaru nakʼulman naq nakatehe jun perel"
-            body: "Naq nakatehe jun perel, laa chʼiichʼ tento tixtaqla li rIP, li xbʼehil patzʼbʼil ut li xmetzʼew li navegador saʼ li servidor. Li servidor naxtzʼiibʼa aʼin saʼ jun li hu re xtawbʼal li paltil ut re xkolbʼal ribʼ. Inkʼaʼ najunajiman rikʼin jalan chik ut inkʼaʼ nakʼeheʼk re jalan."
-          - heading: "Cookie ut li kʼa re ru saʼ laa chʼiichʼ"
-            body: "Jun cookie aajel ru naxnaʼtesi li estado li xaasikʼ ut bʼar xatwulak wiʼ saʼ li yaleʼk, re naq tâkʼanjelaq; naʼoso naq nakatzʼap li navegador. Wi nakasikʼ jun aatinobʼaal, li xkabʼ cookie naxnaʼtesi chiru jun chihabʼ. Chi xkabʼichaleb inkʼaʼ nekeʼxyeebʼ anihat. Laa sumenk saʼ tzolok inkʼaʼ naxxok. Re naq li perel ilbʼil tâkʼanjelaq chi maakaʼ internet, li navegador naxxok saʼ xcache, li nakana saʼ laa chʼiichʼ."
-          - heading: "Maakaʼ jalan chik"
-            body: "Li na aʼin inkʼaʼ nixkʼam li tzʼiibʼ, script chi moko jalam uuch saʼ jalan servidor. Maakaʼ cuenta, maakaʼ okem ut maakaʼ hu li tento taanujtesi rikʼin laawesilal."
-          - heading: "Bʼar xchal li patzʼom"
-            body: "Li patzʼom ut sumenk nachal saʼ li tzʼaqal hu “Leben in Deutschland” re li Federal Office for Migration and Refugees (BAMF). Li kʼanjel aʼin inkʼaʼ naʼberesiman xbʼaan li BAMF."
-          - heading: "Laa kʼulubʼej"
-            body: "Wan aakʼulubʼ rilbʼal, xtusbʼal, risinkil ut xramik rukʼinkil laawesilal, ut xjitok chiru li molam re kolok esilal. Xbʼaan naq inkʼaʼ xxoqeʼk esilal chawix, maakaʼ kʼaru teʼxkʼut."
-      contact_heading: "Li nakʼamok bʼe"
-      contact_missing: "Maakaʼ xbʼehil re aatinak qʼaxtesinbʼil re aʼin."
   questions:
     home:
       title: "Tiklajik"

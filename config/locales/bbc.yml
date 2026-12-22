@@ -36,7 +36,6 @@
     source_code: "Kode sumber (lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latihan na jongjong sandiri. Ndang adong hubunganna tu Kantor Federal Migrasi dohot Pengungsi (BAMF), ndang dijalankan, diparesa manang didukung nasida. BAMF do nampuna sude hak ni sungkun-sungkun, alus dohot gambar ni katalog “Leben in Deutschland”. Ndang adong jaminan; holan ujian resmi do na diitung."
   areas:
     democracy: "Mangolu di demokrasi"
     history: "Sejarah dohot tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, ngolu siganup ari dohot mangolu rap"
     religion: "Agama, ari raya dohot budaya"
     landeskunde: "Sungkun-sungkun taringot negara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Hatorangan na pendek: aplikasi dohot situs on ndang manjalo data pribadi, ndang patuduhon iklan jala ndang mamangke layanan analisis manang pelacakan."
-      sections:
-        - heading: "Aha na masa molo dibuka hamu halaman"
-          body: "Molo dibuka hamu halaman, pintor dikirim alat muna alamat IP, alamat na dipangido dohot jenis browser tu server. Disurat server i di log laho mangalului hasalaan jala mangambati parsalahgunaan. Ndang dipadomu tu data na asing jala ndang dilehon tu pihak patoluhon."
-        - heading: "Cookie dohot data lokal"
-          body: "Cookie sesi na ingkon adong do mangingot negara bagian na pinillit muna dohot hamajuon ni ujian latihan, asa boi mardalan; salpu do i molo ditutup browser. Molo dipillit hamu hata, cookie paduahon mangingot pillitan i satahun. Ndang adong cookie na mananda hamu songon pribadi. Ndang disimpan alus latihan muna. Asa boi dibuka offline halaman naung diida, disimpan browser i di cache na, na tading di alat muna."
-        - heading: "Ndang adong pihak patoluhon"
-          body: "Situs on ndang mamuat font, skrip manang gambar sian server na asing. Ndang adong akun, ndang adong login jala ndang adong formulir na ingkon isionmuna data pribadi."
-        - heading: "Sumber ni sungkun-sungkun"
-          body: "Sungkun-sungkun dohot alusna ro sian katalog sungkun-sungkun resmi “Leben in Deutschland” ni Kantor Federal Migrasi dohot Pengungsi (BAMF). Ndang BAMF na menjalankan layanan on."
-        - heading: "Hak muna"
-          body: "Adong hak muna mamereng, mangoreksi, manghapus dohot mambatasi pangolahan data muna, jala mangadu tu otoritas parlindungan data. Alana ndang adong data muna na disimpan, biasana ndang adong na boi dipatuduhon."
-      contact_heading: "Jolma na bertanggung jawab"
-      contact_missing: "Ndang adong alamat kontak di pamasangan on."
   questions:
     home:
       title: "Mulai"

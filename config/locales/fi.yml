@@ -36,7 +36,6 @@
     source_code: "Lähdekoodi (MIT-lisenssi)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Riippumaton harjoitustyökalu. Se ei ole yhteydessä Saksan liittotasavallan maahanmuutto- ja pakolaisvirastoon (BAMF), eikä virasto ylläpidä, ole tarkastanut tai hyväksynyt sitä. BAMF:lla on kaikki oikeudet kysymyspankin “Leben in Deutschland” kysymyksiin, vastauksiin ja kuviin. Ei takuuta; vain virallinen koe ratkaisee."
   areas:
     democracy: "Elämä demokratiassa"
     history: "Historia ja vastuu"
@@ -55,24 +54,6 @@
     gesellschaft: "Perhe, arki ja yhteiselo"
     religion: "Uskonto, juhlapyhät ja kulttuuri"
     landeskunde: "Osavaltiota koskevat kysymykset"
-  pages:
-    privacy:
-      title: "Tietosuoja"
-      heading: "Tietosuojaseloste"
-      intro: "Lyhyesti: tämä sovellus ja verkkosivusto eivät kerää henkilötietoja, näytä mainoksia eivätkä käytä analytiikka- tai seurantapalveluita."
-      sections:
-        - heading: "Mitä tapahtuu, kun avaat sivun"
-          body: "Kun avaat sivun, laitteesi lähettää väistämättä palvelimelle IP-osoitteensa, pyydetyn osoitteen ja selaimen tyypin. Palvelin kirjaa ne ylläpitolokiin virheiden löytämiseksi ja väärinkäytösten torjumiseksi. Tietoja ei yhdistetä muihin tietoihin eikä luovuteta kolmansille osapuolille."
-        - heading: "Evästeet ja paikalliset tiedot"
-          body: "Teknisesti välttämätön istuntoeväste muistaa valitsemasi osavaltion ja käynnissä olevan harjoituskokeen etenemisen, jotta koe toimii; se vanhenee, kun suljet selaimen. Jos valitset kielen, toinen eväste muistaa valinnan vuoden ajan. Kumpikaan eväste ei tunnista sinua henkilökohtaisesti. Harjoitusvastauksiasi ei tallenneta. Jotta avatut sivut olisivat käytettävissä myös offline-tilassa, selain säilyttää ne omassa välimuistissaan, joka pysyy laitteellasi."
-        - heading: "Ei kolmansia osapuolia"
-          body: "Sivusto ei lataa fontteja, skriptejä tai kuvia muilta palvelimilta. Tilejä, kirjautumista tai henkilötietoja pyytäviä lomakkeita ei ole."
-        - heading: "Kysymysten lähde"
-          body: "Kysymykset ja vastaukset ovat maahanmuutto- ja pakolaisviraston (BAMF) virallisesta kysymyspankista “Leben in Deutschland”. BAMF ei ylläpidä tätä palvelua."
-        - heading: "Oikeutesi"
-          body: "Sinulla on oikeus saada pääsy tietoihisi, oikaista ja poistaa ne ja rajoittaa niiden käsittelyä sekä tehdä valitus tietosuojaviranomaiselle. Koska sinusta henkilönä ei tallenneta tietoja, luovutettavaa ei yleensä ole."
-      contact_heading: "Vastuuhenkilö"
-      contact_missing: "Tälle asennukselle ei ole määritetty yhteysosoitetta."
   questions:
     home:
       title: "Etusivu"

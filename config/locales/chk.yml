@@ -36,7 +36,6 @@
     source_code: "Code popun (License MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Pisekin káé mi pwisin wor. Ese riri, ese nemeni, ese cheki, me ese apporu ewe Federal Office for Migration and Refugees (BAMF). BAMF a nemeni meinisin ekkewe kapas eis, pélúwer me sasing lón ewe taropw “Leben in Deutschland”. Ese wor pwonen; chék ewe tes mi pwúng a aia."
   areas:
     democracy: "Manaw lón democracy"
     history: "Uruo me wisen"
@@ -55,24 +54,6 @@
     gesellschaft: "Famili, manaw iteiten rán me nónnóm fengen"
     religion: "Lamalam, rán in pwapwa me eoreni"
     landeskunde: "Kapas eisin state lón federation"
-  pages:
-    privacy:
-      title: "Monomonen pwóróus"
-      heading: "Alluken monomonen pwóróus"
-      intro: "Mokutukut: ei app me website ese ioni pwóróusen aramas, ese pwári mwéch, me ese aea angangen analysis ika tapweni."
-      sections:
-        - heading: "Met a fis nge ka suuki eew pwóróus"
-          body: "Nge ka suuki eew pwóróus, noum we piisek a tinano ngeni ewe server an IP address, ewe address ka tingor me meni sókkun browser. Ewe server a makkei lón log pwe epwe kúna mwáál me pinei áeá mwáál. Ese kofot fengen ngeni pwal ekkoch data me ese awora ngeni pwal eman."
-        - heading: "Cookies me data lon noum piisek"
-          body: "Eew session cookie mi aúchea a chechemeni state ka filata me ewe angangen tesin káé, pwe epwe angang; a sópwóló nge ka kúpi ewe browser. Nge ka fini eew fósun, aruuwan cookie a chechemeni ren eu ier. Esap ew cookie a sinei en pwisin. Pélúwen káé esap iseis. Pwe ekkewe pwóróus ka nengeni repwe wor nge ese wor internet, ewe browser a iseis lón an cache, mi nom wón noum piisek."
-        - heading: "Ese wor pwal eman"
-          body: "Ewe site ese load font, script ika sasing seni pwal ekkoch server. Ese wor account, sign-in ika form ka wiisen makkei pwóróusom."
-        - heading: "Popun ekkewe kapas eis"
-          body: "Ekkewe kapas eis me pélúwer ra feito seni ewe taropwen mi pwúng “Leben in Deutschland” seni Federal Office for Migration and Refugees (BAMF). Ei aninis esap BAMF a nemeni."
-        - heading: "Om pwúng"
-          body: "Ka tongeni nengeni, awenewenaata, tumwunu seni, me pinei angangen om data, me ka tongeni pwal tingor ngeni ofesin tumwunun data. Pokiten ese wor data wón en, ekkoch fansoun ese wor mettoch epwe pwáretá."
-      contact_heading: "Aramas mi wisen"
-      contact_missing: "Ese wor address ren kokkóón ren ei installation."
   questions:
     home:
       title: "Popun"

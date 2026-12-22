@@ -59,7 +59,7 @@
     privacy:
       title: "Privacitat"
       heading: "Política de privacitat"
-      intro: "En resum: aquesta aplicació i aquest lloc web no recullen dades personals, no mostren anuncis i no fan servir serveis d'anàlisi ni de seguiment."
+      intro: "En resum: aquesta aplicació i aquest lloc web no mostren anuncis, no fan servir serveis d’anàlisi ni de seguiment i no requereixen cap compte. El servidor només registra dades tècniques, descrites més avall."
       sections:
         - heading: "Què passa quan obres una pàgina"
           body: "Quan obres una pàgina, el teu dispositiu envia necessàriament al servidor la seva adreça IP, l'adreça sol·licitada i el tipus de navegador. El servidor ho anota en un registre operatiu per detectar errors i evitar abusos. No es combina amb altres dades ni es cedeix a tercers."
@@ -70,7 +70,7 @@
         - heading: "Origen de les preguntes"
           body: "Les preguntes i respostes provenen del catàleg oficial “Leben in Deutschland” de l'Oficina Federal de Migració i Refugiats (BAMF). Aquest servei no el gestiona el BAMF."
         - heading: "Els teus drets"
-          body: "Tens dret a accedir, rectificar, suprimir i limitar el tractament de les teves dades, i a presentar una reclamació davant una autoritat de protecció de dades. Com que no es desa cap dada sobre tu com a persona, normalment no hi ha res a comunicar."
+          body: "Teniu dret a accedir a les vostres dades, rectificar-les, suprimir-les i limitar-ne el tractament, i a presentar una reclamació davant d’una autoritat de protecció de dades. A part del registre del servidor descrit més amunt, no es desa res sobre vós, de manera que normalment hi ha poc a comunicar."
       contact_heading: "Persona responsable"
       contact_missing: "No s'ha definit cap adreça de contacte per a aquesta instal·lació."
   questions:

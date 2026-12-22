@@ -36,7 +36,6 @@
     source_code: "Khodi ya xihlovo (Layisense ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Xitirhisiwa xo titoloveta lexi tiyimeleke. A xi yelani na Hofisi ya Federal ya Vurhurheri na Vabaleki (BAMF), a xi fambisiwi, a xi kamberiwanga kumbe ku pfumeleriwa hi yona. BAMF yi na timfanelo hinkwato ta swivutiso, tinhlamulo na swifaniso swa nxaxamelo “Leben in Deutschland”. A ku na xitiyisiso; ku hlayiwa xikambelo xa ximfumo ntsena."
   areas:
     democracy: "Ku hanya eka xidemokirasi"
     history: "Matimu na vutihlamuleri"
@@ -55,24 +54,6 @@
     gesellschaft: "Ndyangu, vutomi bya siku na siku na ku hanya swin'we"
     religion: "Vukhongeri, tiholideyi na ndhavuko"
     landeskunde: "Swivutiso swa xifundzha"
-  pages:
-    privacy:
-      title: "Xihundla"
-      heading: "Pholisi ya xihundla"
-      intro: "Hi ku komisa: app leyi na webusayiti a swi hlengeleti vuxokoxoko bya munhu, a swi kombisi switiviso naswona a swi tirhisi vukorhokeri byo xopaxopa kumbe byo landzelela."
-      sections:
-        - heading: "Leswi humelelaka loko u pfula pheji"
-          body: "Loko u pfula pheji, xitirhisiwa xa wena xi boheka ku rhumela adirese ya IP, adirese leyi komberiweke na muxaka wa browser eka server. Server yi swi tsala eka buku ya matirhelo ku kuma swihoxo na ku sivela ku tirhisiwa ko biha. A swi hlanganisiwi na vuxokoxoko byin'wana naswona a swi nyikiwi van'wana."
-        - heading: "Tikhuki na vuxokoxoko bya xitirhisiwa"
-          body: "Khuki ya session leyi lavekaka hi xithekiniki yi tsundzuka xifundzha lexi u xi hlawuleke na nhluvuko wa xikambelo xo titoloveta xa sweswi, leswaku xi tirha; yi hela loko u pfala browser. Loko u hlawula ririmi, khuki ya vumbirhi yi tsundzuka nhlawulo wolowo lembe rin'we. A ku na khuki leyi ku tivisaka hi wexe. Tinhlamulo ta wena to titoloveta a ti hlayisiwi. Leswaku mapheji lama u ma endzeleke ma kumeka ni handle ka inthanete, browser yi ma hlayisa eka vuhlayiselo bya yona, lebyi tshamaka eka xitirhisiwa xa wena."
-        - heading: "A ku na vanhu van'wana"
-          body: "Webusayiti a yi layichi tifonti, swikripiti kumbe swifaniso ku suka eka ti-server tin'wana. A ku na tiakhawunti, ku nghena kumbe tifomo leti u faneleke ku tsala vuxokoxoko bya wena eka tona."
-        - heading: "Xihlovo xa swivutiso"
-          body: "Swivutiso na tinhlamulo swi huma eka nxaxamelo wa ximfumo wa swivutiso “Leben in Deutschland” wa Hofisi ya Federal ya Vurhurheri na Vabaleki (BAMF). Vukorhokeri lebyi a byi fambisiwi hi BAMF."
-        - heading: "Timfanelo ta wena"
-          body: "U na mfanelo yo vona, ku lulamisa, ku sula na ku pimanyeta ku tirhisiwa ka vuxokoxoko bya wena, na ku vilela eka vulawuri bya nsirhelelo wa vuxokoxoko. Leswi ku nga hlayisiwiki vuxokoxoko hi wena, hi ntolovelo a ku na nchumu lowu nga paluxiwaka."
-      contact_heading: "Munhu la nga na vutihlamuleri"
-      contact_missing: "A ku na adirese yo tihlanganisa leyi vekiweke eka ku nghenisiwa loku."
   questions:
     home:
       title: "Masungulo"

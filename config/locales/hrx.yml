@@ -36,7 +36,6 @@
     source_code: "Quellkood (MIT-Lizenz)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Unabhängiches Iebprogramm. Es hot nix se tun mit dem Bundesamt fer Migrazion un Flüchtlinge (BAMF) un wird net fon dem betrieb, geprieft orrer unnerstitzt. All Rechte an de Frooche, Antworte un Bilder fum Katalog “Leben in Deutschland” gehiere dem BAMF. Kee Garantie; nuar de offizielle Test zählt."
   areas:
     democracy: "Lewe in der Demokratie"
     history: "Geschicht un Verantwortung"
@@ -55,24 +54,6 @@
     gesellschaft: "Familje, Alltach un Zusammelewe"
     religion: "Religion, Feiertache un Kultur"
     landeskunde: "Frooche zum Bundesland"
-  pages:
-    privacy:
-      title: "Dateschutz"
-      heading: "Dateschutzerklärung"
-      intro: "Korz gesaat: die App un die Websayt sammle kee persönliche Date, zeiche kee Werbung un benutze kee Analys- orrer Tracking-Dienste."
-      sections:
-        - heading: "Was passiert, wann du en Sayt uffmachst"
-          body: "Wann du en Sayt uffmachst, schickt dein Gerät netwendich sein IP-Adress, die verlangte Adress un de Browsertyp an de Server. De Server schreibt das in en Betriebsprotokoll, um Fehler se finne un Missbrauch abzuwehre. Es wird net mit annre Date zusammegebrung un net an Dritte weitergeb."
-        - heading: "Cookies un lokale Date"
-          body: "En technisch netwendiches Sitzungscookie merkt sich das gewählte Bundesland un de Fortschritt im aktuelle Prowetest, damit er funktioniert; es leeft ab, wann du de Browser zumachst. Wann du en Sprooch wählst, merkt sich en zweites Cookie die Wahl fer een Johr. Kees fon beide identifiziert dich persönlich. Dein Iebantworte werre net gespeichert. Damit besuchte Sayte aach offline do sin, halt de Browser se in seim eichne Cache, wo uff deim Gerät bleibt."
-        - heading: "Kee Dritte"
-          body: "Die Sayt lad kee Schrifte, Skripte orrer Bilder fon annre Server. Es gebt kee Konte, kee Aanmeldung un kee Formulare, wo du persönliche Aangabe mache muscht."
-        - heading: "Quell fon de Frooche"
-          body: "Die Frooche un Antworte komme aus dem offiziella Froocheverzeichnis “Leben in Deutschland” fum Bundesamt fer Migrazion un Flüchtlinge (BAMF). Der Dienst wird net fum BAMF betrieb."
-        - heading: "Dein Rechte"
-          body: "Du host das Recht, dein Date se sehn, se korrigiere, se lösche un die Veraarweitung inzuschränke, un dich bey en Dateschutzbehörd se beschweere. Weil kee Date iwer dich als Person gespeichert werre, gebt es meistens nix mitzuteele."
-      contact_heading: "Verantwortliche Person"
-      contact_missing: "Fer die Installazion is kee Kontaktadress ingestellt."
   questions:
     home:
       title: "Start"

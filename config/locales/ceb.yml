@@ -36,7 +36,6 @@
     source_code: "Source code (Lisensyang MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Independenteng himan sa pagpraktis. Wala kini kalambigitan, wala gipadagan, gisusi o gi-endorso sa Federal Office for Migration and Refugees (BAMF). Ang BAMF ang nanag-iya sa tanang katungod sa mga pangutana, tubag ug hulagway sa katalogo “Leben in Deutschland”. Walay garantiya; ang opisyal nga eksamin lang ang giisip."
   areas:
     democracy: "Pagpuyo sa demokrasya"
     history: "Kasaysayan ug responsibilidad"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, adlaw-adlaw nga kinabuhi ug pagpuyo uban sa uban"
     religion: "Relihiyon, pista ug kultura"
     landeskunde: "Mga pangutana bahin sa pederal nga estado"
-  pages:
-    privacy:
-      title: "Pribasidad"
-      heading: "Palisiya sa pribasidad"
-      intro: "Sa mubo: kining app ug website wala mangolekta og personal nga datos, walay anunsyo, ug walay gigamit nga serbisyo sa analytics o pagsubay."
-      sections:
-        - heading: "Unsay mahitabo kon mag-abli ka og panid"
-          body: "Kon mag-abli ka og panid, kinahanglang ipadala sa imong device ang IP address niini, ang gihangyong adres ug ang klase sa browser ngadto sa server. Isulat kini sa server sa usa ka log aron makit-an ang mga sayop ug mapugngan ang pag-abuso. Dili kini isagol sa ubang datos ug dili ihatag sa ikatulong partido."
-        - heading: "Cookies ug lokal nga datos"
-          body: "Ang usa ka teknikal nga gikinahanglang session cookie mohinumdom sa imong gipiling pederal nga estado ug sa pag-uswag sa kasamtangang praktis nga eksamin, aron mogana kini; matapos kini kon isira nimo ang browser. Kon mopili ka og pinulongan, ang ikaduhang cookie mohinumdom niana sulod sa usa ka tuig. Walay usa niini ang makaila kanimo isip tawo. Ang imong mga tubag sa praktis dili tipigan. Aron magamit offline ang mga nabisitang panid, tipigan kini sa browser sa kaugalingon niyang cache, nga magpabilin sa imong device."
-        - heading: "Walay ikatulong partido"
-          body: "Ang site wala mag-load og mga font, script o hulagway gikan sa ubang server. Walay account, walay sign-in ug walay porma nga kinahanglan nimong butangan og personal nga impormasyon."
-        - heading: "Tinubdan sa mga pangutana"
-          body: "Ang mga pangutana ug tubag gikan sa opisyal nga katalogo “Leben in Deutschland” sa Federal Office for Migration and Refugees (BAMF). Kining serbisyoha wala gipadagan sa BAMF."
-        - heading: "Imong mga katungod"
-          body: "Aduna kay katungod sa pag-access, pagtul-id, pagpapas ug paglimite sa pagproseso sa imong datos, ug sa pagreklamo sa awtoridad sa pagpanalipod sa datos. Tungod kay walay datos bahin kanimo ang gitipigan, kasagaran walay ikapadayag."
-      contact_heading: "Responsableng tawo"
-      contact_missing: "Walay adres sa kontak nga gitakda para niining instalasyon."
   questions:
     home:
       title: "Sinugdanan"

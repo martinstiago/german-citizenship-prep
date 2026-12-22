@@ -36,7 +36,6 @@
     source_code: "Kodi burimor (licenca MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Mjet i pavarur ushtrimi. Nuk është i lidhur me Zyrën Federale për Migracionin dhe Refugjatët (BAMF), nuk operohet, nuk shqyrtohet dhe nuk miratohet prej saj. BAMF zotëron të gjitha të drejtat mbi pyetjet, përgjigjet dhe pamjet e katalogut “Leben in Deutschland”. Pa asnjë garanci; vlen vetëm testi zyrtar."
   areas:
     democracy: "Të jetosh në demokraci"
     history: "Historia dhe përgjegjësia"
@@ -55,24 +54,6 @@
     gesellschaft: "Familja, jeta e përditshme dhe bashkëjetesa"
     religion: "Feja, festat dhe kultura"
     landeskunde: "Pyetje për landet federale"
-  pages:
-    privacy:
-      title: "Privatësia"
-      heading: "Politika e privatësisë"
-      intro: "Shkurt: ky aplikacion dhe faqe interneti nuk mbledhin të dhëna personale, nuk shfaqin reklama dhe nuk përdorin shërbime analize apo gjurmimi."
-      sections:
-        - heading: "Çfarë ndodh kur hapni një faqe"
-          body: "Kur hapni një faqe, pajisja juaj i dërgon domosdoshmërisht serverit adresën IP, adresën e kërkuar dhe llojin e shfletuesit. Serveri i shënon këto në një regjistër operativ për të gjetur gabime dhe për të penguar abuzimet. Ato nuk kombinohen me të dhëna të tjera dhe nuk u jepen palëve të treta."
-        - heading: "Cookie dhe të dhënat lokale"
-          body: "Një cookie sesioni i nevojshëm teknikisht mban mend landin federal që keni zgjedhur dhe ecurinë e testit aktual të provës, që ai të funksionojë; ai fshihet kur mbyllni shfletuesin. Nëse zgjidhni një gjuhë, një cookie i dytë e mban mend zgjedhjen për një vit. Asnjëri prej tyre nuk ju identifikon personalisht. Përgjigjet tuaja të ushtrimit nuk ruhen. Që faqet e vizituara të jenë të disponueshme edhe jashtë linje, shfletuesi i ruan në memorien e vet, e cila mbetet në pajisjen tuaj."
-        - heading: "Pa palë të treta"
-          body: "Faqja nuk ngarkon fonte, skripte apo pamje nga serverë të tjerë. Nuk ka llogari, as identifikim dhe as formularë ku duhet të jepni të dhëna personale."
-        - heading: "Burimi i pyetjeve"
-          body: "Pyetjet dhe përgjigjet vijnë nga katalogu zyrtar i pyetjeve “Leben in Deutschland” i Zyrës Federale për Migracionin dhe Refugjatët (BAMF). Ky shërbim nuk operohet nga BAMF."
-        - heading: "Të drejtat tuaja"
-          body: "Keni të drejtë të kërkoni informacion, korrigjim, fshirje dhe kufizim të përpunimit të të dhënave tuaja, si dhe të ankoheni te një autoritet për mbrojtjen e të dhënave. Meqë nuk ruhen të dhëna për ju si person, zakonisht nuk ka çfarë të jepet."
-      contact_heading: "Personi përgjegjës"
-      contact_missing: "Për këtë instalim nuk është vendosur asnjë adresë kontakti."
   questions:
     home:
       title: "Fillimi"

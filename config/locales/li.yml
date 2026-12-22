@@ -36,7 +36,6 @@
     source_code: "Brónkode (MIT-licentie)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ónaafhenkelik oefenhulpmiddel. 't Is neet verbónje aan 't Federaal Bureau veur Migratie en Vlöchtelinge (BAMF) en weurt neet door 't BAMF beheerd, gekontroleerd of goodgekäörd. 't BAMF haet alle rechte op de vraoge, antwäörd en aafbeildinge van de catalogus “Leben in Deutschland”. Gein garantie; allein de officieel toets telt."
   areas:
     democracy: "Laeve in 'n democratie"
     history: "Gesjiedenis en verantwoordelikheid"
@@ -55,24 +54,6 @@
     gesellschaft: "Femilie, daagelik laeve en samelaeve"
     religion: "Religie, fieëste en cultuur"
     landeskunde: "Vraoge euver de deilstaot"
-  pages:
-    privacy:
-      title: "Privacy"
-      heading: "Privacyverklaoring"
-      intro: "Kórtóm: dees app en website verzamele gein persoonlike gegaeves, tuine gein reclame en gebroeke gein analyse- of volgdeenste."
-      sections:
-        - heading: "Wat gebäört es geer 'n pagina äöpent"
-          body: "Es geer 'n pagina äöpent, sjik eur apparaat noodzakelikerwies 't IP-adres, 't opgevraogde adres en 't soort browser nao de server. De server sjrief dat in 'n logbook óm foute te vinje en misbroek taege te gaon. 't Weurt neet mèt angere gegaeves gecombineerd en neet aan derde doorgegaeve."
-        - heading: "Cookies en lokaal gegaeves"
-          body: "'n Technisch noodzakelike sessiecookie óntheilt eur gekaoze deilstaot en de veurtgank van de huidige proeftoets, zoedet dae wèrk; hae versjwindj es geer de browser sloet. Es geer 'n taol kees, óntheilt 'n twieëde cookie die keus ei jaor lank. Gein van de cookies identificeert uch persoonlik. Eur oefenantwäörd waere neet bewaard. Óm bezochte pagina's ouch offline besjikbaar te höbbe, bewaart de browser ze in zien eige cache, dae op eur apparaat blief."
-        - heading: "Gein derde"
-          body: "De site laadt gein lèttertiepe, scripts of aafbeildinge van angere servers. D'r zien gein accounts, gein aanmelding en gein formuliere boe geer persoonlike gegaeves in mót völle."
-        - heading: "Brón van de vraoge"
-          body: "De vraoge en antwäörd kómme oet de officieel vraogecatalogus “Leben in Deutschland” van 't Federaal Bureau veur Migratie en Vlöchtelinge (BAMF). Dees deens weurt neet door 't BAMF beheerd."
-        - heading: "Eur rechte"
-          body: "Geer höb 't rech óm eur gegaeves in te zeen, te verbaetere, te wisse en de verwèrking te beperke, en óm te klage bie 'n toezichthawwer veur gegaevesbesjerming. Umdet d'r gein gegaeves euver uch es persoon bewaard waere, is d'r meistal niks te melde."
-      contact_heading: "Verantwoordelike"
-      contact_missing: "Veur dees installatie is gein contactadres ingesteld."
   questions:
     home:
       title: "Start"

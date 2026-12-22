@@ -36,7 +36,6 @@
     source_code: "Ikhodi yomthombo (Ilayisensi ye-MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ithuluzi lokuzilolonga elizimele. Alihlangene ne-Federal Office for Migration and Refugees (BAMF), aliqhutshwa, alibuyekezwanga futhi alivunyelwanga yiyo. I-BAMF inawo wonke amalungelo emibuzo, izimpendulo nezithombe zohlu “Leben in Deutschland”. Asikho isiqinisekiso; kubalwa ukuhlolwa okusemthethweni kuphela."
   areas:
     democracy: "Ukuphila ngaphansi kwentando yeningi"
     history: "Umlando nomthwalo wemfanelo"
@@ -55,24 +54,6 @@
     gesellschaft: "Umndeni, impilo yansuku zonke nokuhlalisana"
     religion: "Inkolo, amaholide namasiko"
     landeskunde: "Imibuzo yesifundazwe"
-  pages:
-    privacy:
-      title: "Ubumfihlo"
-      heading: "Inqubomgomo yobumfihlo"
-      intro: "Kafushane: le app newebhusayithi ayiqoqi imininingwane yomuntu siqu, ayibonisi zikhangiso futhi ayisebenzisi zinsiza zokuhlaziya noma zokulandelela."
-      sections:
-        - heading: "Kwenzekani uma uvula ikhasi"
-          body: "Uma uvula ikhasi, idivayisi yakho kumele ithumele ikheli le-IP, ikheli elicelwayo nohlobo lwesiphequluli kuseva. Iseva ikubhala kurekhodi lokusebenza ukuze ithole amaphutha futhi ivimbele ukusetshenziswa kabi. Akuhlanganiswa neminye imininingwane futhi akudluliselwa kwabanye."
-        - heading: "Amakhukhi nemininingwane yasendaweni"
-          body: "Ikhukhi leseshini elidingekayo ngokobuchwepheshe likhumbula isifundazwe osikhethile nenqubekelaphambili yokuhlolwa kokuzilolonga; liphela uma uvala isiphequluli. Uma ukhetha ulimi, ikhukhi lesibili likhumbula lokho kukhetha unyaka owodwa. Alikho ikhukhi elikuveza wena siqu. Izimpendulo zakho zokuzilolonga azigcinwa. Ukuze amakhasi owavulile atholakale ngaphandle kwe-inthanethi, isiphequluli siwagcina ku-cache yaso, ehlala kudivayisi yakho."
-        - heading: "Abekho abantu besithathu"
-          body: "Isayithi alilayishi amafonti, izikripthi noma izithombe kwamanye amaseva. Awekho ama-akhawunti, ukungena ngemvume noma amafomu okufanele ufake kuwo imininingwane yakho."
-        - heading: "Umthombo wemibuzo"
-          body: "Imibuzo nezimpendulo kuvela ohlwini olusemthethweni “Leben in Deutschland” lwe-Federal Office for Migration and Refugees (BAMF). Le nsizakalo ayiqhutshwa yi-BAMF."
-        - heading: "Amalungelo akho"
-          body: "Unelungelo lokufinyelela, lokulungisa, lokusula nelokukhawulela ukucutshungulwa kwemininingwane yakho, nelokufaka isikhalazo esiphathimandleni sokuvikelwa kwemininingwane. Njengoba ingekho imininingwane ngawe egcinwayo, ngokuvamile ayikho into engadalulwa."
-      contact_heading: "Umuntu obhekele"
-      contact_missing: "Alikho ikheli lokuxhumana elisethiwe kulokhu kufakwa."
   questions:
     home:
       title: "Qala"

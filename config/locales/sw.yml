@@ -59,7 +59,7 @@
     privacy:
       title: "Faragha"
       heading: "Sera ya faragha"
-      intro: "Kwa ufupi: programu na tovuti hii haikusanyi data binafsi, haionyeshi matangazo na haitumii huduma za uchambuzi au ufuatiliaji."
+      intro: "Kwa ufupi: programu na tovuti hii hazionyeshi matangazo, hazitumii huduma za uchambuzi wala ufuatiliaji na hazihitaji akaunti. Seva hurekodi data ya kiufundi pekee, iliyoelezwa hapa chini."
       sections:
         - heading: "Kinachotokea unapofungua ukurasa"
           body: "Unapofungua ukurasa, kifaa chako lazima kitume anwani yake ya IP, anwani iliyoombwa na aina ya kivinjari kwa seva. Seva huandika haya kwenye kumbukumbu ya uendeshaji ili kupata hitilafu na kuzuia matumizi mabaya. Hayaunganishwi na data nyingine wala kupewa wahusika wengine."
@@ -70,7 +70,7 @@
         - heading: "Chanzo cha maswali"
           body: "Maswali na majibu yanatoka kwenye katalogi rasmi ya maswali “Leben in Deutschland” ya Ofisi ya Shirikisho ya Uhamiaji na Wakimbizi (BAMF). Huduma hii haiendeshwi na BAMF."
         - heading: "Haki zako"
-          body: "Una haki ya kupata, kusahihisha, kufuta na kuzuia uchakataji wa data yako, na kulalamika kwa mamlaka ya ulinzi wa data. Kwa kuwa hakuna data inayokuhusu kama mtu inayohifadhiwa, kwa kawaida hakuna cha kutoa."
+          body: "Una haki ya kufikia, kusahihisha, kufuta na kuzuia uchakataji wa data yako, na kulalamika kwa mamlaka ya ulinzi wa data. Mbali na kumbukumbu za seva zilizoelezwa hapo juu, hakuna kitu kukuhusu kinachohifadhiwa, kwa hivyo kwa kawaida kuna machache ya kufichua."
       contact_heading: "Mtu anayewajibika"
       contact_missing: "Hakuna anwani ya mawasiliano iliyowekwa kwa usakinishaji huu."
   questions:

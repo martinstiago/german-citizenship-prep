@@ -36,7 +36,6 @@
     source_code: "Source code (Lisensia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nawaya a ramit ti panagsanay. Saan a nainaig iti Pederal nga Opisina para iti Migrasion ken Refugee (BAMF), ken saan a patarayen, sukimaten wenno anamungan daytoy. Ti BAMF ti makinkukua kadagiti amin a karbengan kadagiti saludsod, sungbat ken ladawan ti katalogo “Leben in Deutschland”. Awan garantia; ti laeng opisial nga eksamen ti maibilang."
   areas:
     democracy: "Panagbiag iti demokrasia"
     history: "Pakasaritaan ken responsibilidad"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilia, inaldaw a biag ken panagkakadua"
     religion: "Relihion, piesta ken kultura"
     landeskunde: "Saludsod maipapan iti pederal nga estado"
-  pages:
-    privacy:
-      title: "Kinapribado"
-      heading: "Annuroten ti kinapribado"
-      intro: "Iti ababa: saan nga agurnong daytoy nga app ken website iti personal a datos, awan ipakitana a patalastas ken saan nga agus-usar kadagiti serbisio ti analisis wenno panagsurot."
-      sections:
-        - heading: "Ania ti mapasamak no manglukatka iti panid"
-          body: "No manglukatka iti panid, masapul nga ipatulod ti aparatom iti server ti IP address-na, ti nakiddaw nga adres ken ti kita ti browser. Isurat daytoy ti server iti listaan ti operasion tapno masarakan dagiti biddut ken malapdan ti panagabuso. Saan a maitipon iti sabali a datos ken saan a maited iti sabali."
-        - heading: "Cookies ken lokal a datos"
-          body: "Laglagipen ti kasapulan a session cookie ti napilim a pederal nga estado ken ti irarang-ay ti agdama a panagsanay nga eksamen, tapno agandar; agpatingga no irikepmo ti browser. No agpilika iti pagsasao, laglagipen ti maikadua a cookie dayta a pili iti makatawen. Awan kadagitoy ti mangam-ammo kenka a mismo. Saan a maidulin dagiti sungbatmo iti panagsanay. Tapno magun-od met uray offline dagiti nabisita a panid, idulin ida ti browser iti bukodna a cache, a mabati iti aparatom."
-        - heading: "Awan sabali a partido"
-          body: "Saan nga agikarga ti site iti font, script wenno ladawan manipud kadagiti sabali a server. Awan account, awan panag-sign in ken awan porma a masapul nga ikabilmo ti personal nga impormasion."
-        - heading: "Gubuayan dagiti saludsod"
-          body: "Naggapu dagiti saludsod ken sungbat iti opisial a katalogo ti saludsod “Leben in Deutschland” ti Pederal nga Opisina para iti Migrasion ken Refugee (BAMF). Saan a patarayen ti BAMF daytoy a serbisio."
-        - heading: "Dagiti karbengam"
-          body: "Adda karbengam a mangkita, mangatur, mangikkat ken mangpatingga iti panangproseso ti datosmo, ken agidarum iti autoridad ti salaknib ti datos. Gapu ta awan naidulin a datos maipapan kenka kas tao, kadawyan nga awan ti maipakaammo."
-      contact_heading: "Responsable a tao"
-      contact_missing: "Awan naikeddeng nga adres ti pannakiuman para iti daytoy nga instalasion."
   questions:
     home:
       title: "Rugi"

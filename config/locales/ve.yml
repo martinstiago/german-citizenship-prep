@@ -36,7 +36,6 @@
     source_code: "Khoudu ya tshiko (ḽaisentsi ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Tshishumiswa tsha u ḓigudisa tsho ḓiimisaho. A tshi na vhushaka na Ofisi ya Federal ya Vhupfuluwi na Vhashavhi (BAMF), a tshi langwi, a tsho ngo sedzuluswa kana u tendelwa nga yone. BAMF i na pfanelo dzoṱhe dza mbudziso, phindulo na zwifanyiso zwa “Leben in Deutschland”. A hu na khwaṱhisedzo; hu vhalelwa mulingo wa tshiofisi fhedzi."
   areas:
     democracy: "U tshila kha demokirasi"
     history: "Ḓivhazwakale na vhuḓifhinduleli"
@@ -55,24 +54,6 @@
     gesellschaft: "Muṱa, vhutshilo ha ḓuvha na ḓuvha na u dzulisana"
     religion: "Vhurereli, maḓuvha a u awela na mvelele"
     landeskunde: "Mbudziso dza vundu"
-  pages:
-    privacy:
-      title: "Tshiphiri"
-      heading: "Mbekanyamaitele ya tshiphiri"
-      intro: "Nga zwipfufhi: app iyi na webusaithi a zwi kuvhanganyi mafhungo a muthu, a zwi sumbedzi khunguwedzo nahone a zwi shumisi tshumelo dza u saukanya kana u tevhelela."
-      sections:
-        - heading: "Hu itea mini musi ni tshi vula siaṱari"
-          body: "Musi ni tshi vula siaṱari, tshishumiswa tshaṋu tshi rumela ḓiresi ya IP, ḓiresi yo humbelwaho na lushaka lwa burausa kha seva. Seva i zwi ṅwala kha rekhodo u itela u wana vhukhakhi na u thivhela u shumiswa nga nḓila mmbi. A zwi ṱanganyiswi na maṅwe mafhungo nahone a zwi ṋekedzwi vhaṅwe."
-        - heading: "Dzikhukhi na mafhungo a tshishumiswa"
-          body: "Khukhi ya tshifhinganyana i ṱoḓeaho i humbula vundu ḽe na ḽi khetha na mvelaphanḓa ya mulingo wa u ḓilingedza; i fhela musi ni tshi vala burausa. Arali na khetha luambo, khukhi ya vhuvhili i humbula khetho iyo ṅwaha muthihi. A hu na ine ya ni ḓivha inwi muṋe. Phindulo dzaṋu dza u ḓigudisa a dzi vhulungwi. Uri masiaṱari e na a vhona a wanale nnḓa ha inthanethe, burausa i a vhulunga kha cache yayo, ine ya sala kha tshishumiswa tshaṋu."
-        - heading: "A hu na vhaṅwe"
-          body: "Saithi a i ḽoudi fontu, zwikiripiti kana zwifanyiso u bva kha dziṅwe seva. A hu na akhaunthu, u dzhena kana fomo dza u ḓadza mafhungo aṋu."
-        - heading: "Tshiko tsha mbudziso"
-          body: "Mbudziso na phindulo zwi bva kha mutevhe wa tshiofisi “Leben in Deutschland” wa Ofisi ya Federal ya Vhupfuluwi na Vhashavhi (BAMF). Tshumelo iyi a i langwi nga BAMF."
-        - heading: "Pfanelo dzaṋu"
-          body: "Ni na pfanelo ya u vhona, u khakhulula, u phumula na u fhungudza u shumiswa ha mafhungo aṋu, na u vhilaela kha vhulanguli ha tsireledzo ya mafhungo. Samusi hu si na mafhungo nga haṋu o vhulungwaho, kanzhi a hu na zwa u bvisela khagala."
-      contact_heading: "Muthu ane a vha na vhuḓifhinduleli"
-      contact_missing: "A hu na ḓiresi ya vhukwamani yo vhewaho."
   questions:
     home:
       title: "Thomani"

@@ -36,7 +36,6 @@
     source_code: "Kode ni porokaramu (laiseni MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Iyaya ni vakatovotovo tu vakaikoya. E sega ni semati, liutaki, dikevi se tokoni mai na Tabacakacaka ni Matanitu ni Toki kei na Vakaruru (BAMF). E taukena na BAMF na dodonu kece ni taro, isau ni taro kei na iyaloyalo ni ivola “Leben in Deutschland”. E sega na veivakadeitaki; na vakatarogi dina ga e wiliki."
   areas:
     democracy: "Bula ena matanitu ni lewe vuqa"
     history: "Itukutuku makawa kei na itavi"
@@ -55,24 +54,6 @@
     gesellschaft: "Vuvale, bula e veisiga kei na tiko vata"
     religion: "Lotu, siga tabu kei na itovo vakavanua"
     landeskunde: "Taro me baleta na vanua vakamatanitu"
-  pages:
-    privacy:
-      title: "Ka vakayago"
-      heading: "Lawatu ni ka vakayago"
-      intro: "Me leka: na porokaramu kei na website oqo e sega ni kumuna na itukutuku vakayago, sega ni vakaraitaka na kacivaki, ka sega ni vakayagataka na veiqaravi ni vakadidike se muri tamata."
-      sections:
-        - heading: "Na cava e yaco ni o dolava e dua na tabana"
-          body: "Ni o dolava e dua na tabana, e dodonu me vakauta na nomu misini ki na sava na kena tikina IP, na tikina e kerei kei na mataqali browser. E vola na sava me kunea kina na cala ka tarova na vakayagataki ca. E sega ni semati kei na itukutuku tale eso ka sega ni soli vei ira tale eso."
-        - heading: "Cookie kei na itukutuku ena nomu misini"
-          body: "E dua na cookie e gadrevi e nanuma na vanua o digitaka kei na nomu toso ena vakatovotovo, me cakacaka vinaka; e oti ni o sogota na browser. Ke o digitaka e dua na vosa, e dua tale na cookie e nanuma ena dua na yabaki. E sega ni dua vei rau e kila se o cei o iko. E sega ni maroroi na nomu isau ni vakatovotovo. Me rawa ni raici tale na tabana ke sega na initaneti, e maroroya na browser ena nomu misini."
-        - heading: "Sega na ikatolu ni ilawalawa"
-          body: "Na website e sega ni kauta mai na mataqali vola, script se iyaloyalo mai na sava tale eso. E sega na akaude, sega na curu, sega na foomu me vola kina na itukutuku vakayago."
-        - heading: "Ivurevure ni taro"
-          body: "Na taro kei na kena isau e lako mai na ivola dina “Leben in Deutschland” ni Tabacakacaka ni Toki kei na Vakaruru (BAMF). E sega ni liutaka na BAMF na veiqaravi oqo."
-        - heading: "Nomu dodonu"
-          body: "E tiko na nomu dodonu mo raica, vakadodonutaka, bokoca ka vakaiyalataka na kena vakayagataki na nomu itukutuku, ka kudru ki na matanitu e taqomaka na itukutuku. Ni sega ni maroroi e dua na itukutuku me baleti iko, e levu na gauna e sega na ka me vakaraitaki."
-      contact_heading: "Tamata e lewa"
-      contact_missing: "E sega ni vakarautaki e dua na tikina ni veitaratara."
   questions:
     home:
       title: "Itekivu"

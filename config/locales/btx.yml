@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latihen si mandiri. La lit hubungenna ras Kantor Federal Migrasi ras Pengungsi (BAMF), janah la ikelola, iperiksa ntah idukung kalak enda. BAMF kap si empu kerina hak man penungkunen, jababen ras gambar katalog “Leben in Deutschland”. La lit jaminen; ujian resmi ngenca si iperhitungken."
   areas:
     democracy: "Nggeluh i bas demokrasi"
     history: "Sejarah ras tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, kegeluhen sehari-hari ras nggeluh rembak"
     religion: "Agama, wari raya ras budaya"
     landeskunde: "Penungkunen kerna negara bagin"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijaken privasi"
-      intro: "Ringkasna: aplikasi ras situs enda la mpepulung data pribadi, la nuduhken iklan janah la make layanan analisis ntah pelacaken."
-      sections:
-        - heading: "Kai si jadi adi ibukandu halaman"
-          body: "Adi ibukandu halaman, perangkatndu arus ngirimken alamat IP-na, alamat si ipindo ras jenis browser ku server. Server nuliskenca ku bas log guna ndarami si salah ras ngambati penyalahgunaen. La igabungken ras data si deban janah la iberiken man pihak peteluken."
-        - heading: "Cookie ras data lokal"
-          body: "Sada cookie sesi si perlu secara teknis ngingetken negara bagin si ipilihndu ras perkembangen ujian latihen, gelah banci erdalan; dung kenca itutupndu browser. Adi ipilihndu cakap, cookie peduaken ngingetken pilihen e setahun. La lit si ngasup nandai kam secara pribadi. Jababen latihenndu la isimpan. Gelah halaman si nggo idahi banci ibuka offline, browser nimpanna i bas cache-na, si tading i bas perangkatndu."
-        - heading: "La lit pihak peteluken"
-          body: "Situs enda la mbuat font, skrip ntah gambar i bas server si deban. La lit akun, la lit login janah la lit formulir si maksa kam ngisi informasi pribadi."
-        - heading: "Sumber penungkunen"
-          body: "Penungkunen ras jababen reh i bas katalog resmi “Leben in Deutschland” Kantor Federal Migrasi ras Pengungsi (BAMF). Layanan enda la ikelola BAMF."
-        - heading: "Hakndu"
-          body: "Lit hakndu guna ngidah, mbenaken, mbuang ras mbatasi pengolahen datandu, janah ngadu man otoritas perlindungen data. Erkiteken la lit data kerna dirindu isimpan, biasana la lit si perlu ipeseh."
-      contact_heading: "Jelma si ertanggung jawab"
-      contact_missing: "La lit alamat kontak si itetapken guna instalasi enda."
   questions:
     home:
       title: "Pemena"

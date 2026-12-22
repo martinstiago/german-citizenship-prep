@@ -36,7 +36,6 @@
     source_code: "Khoutu ya mohlodi (Laesense ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sesebediswa se ikemetseng sa boikwetliso. Ha se amahane le Ofisi ya Federale ya Bofalledi le Baphaphathehi (BAMF), ha se tsamaiswe, ha se a hlahlojwa kapa ho amohelwa ke yona. BAMF e na le ditokelo tsohle tsa dipotso, dikarabo le ditshwantsho tsa lethathamo “Leben in Deutschland”. Ha ho na tiisetso; ke teko ya semmuso feela e balwang."
   areas:
     democracy: "Ho phela puso ya batho ka batho"
     history: "Nalane le boikarabelo"
@@ -55,24 +54,6 @@
     gesellschaft: "Lelapa, bophelo ba letsatsi le letsatsi le ho phela mmoho"
     religion: "Bodumedi, matsatsi a phomolo le setso"
     landeskunde: "Dipotso tsa porofense"
-  pages:
-    privacy:
-      title: "Lekunutu"
-      heading: "Leano la lekunutu"
-      intro: "Ka bokgutshwanyane: app ena le websaete ha di bokelle tlhahisoleseding ya motho, ha di bontshe dipapatso mme ha di sebedise ditshebeletso tsa tlhahlobo kapa ho latela motho."
-      sections:
-        - heading: "Ho etsahalang ha o bula leqephe"
-          body: "Ha o bula leqephe, sesebediswa sa hao se tlameha ho romela aterese ya IP, aterese e kopilweng le mofuta wa sebadi ho server. Server e di ngola bukeng ya tshebetso ho fumana diphoso le ho thibela tshebediso e mpe. Ha di kopanngwe le tlhahisoleseding e nngwe mme ha di fetisetswe ho batho ba bang."
-        - heading: "Di-cookie le tlhahisoleseding ya sesebediswa"
-          body: "Cookie ya session e hlokehang ka setegeniki e hopola porofense eo o e kgethileng le tswelopele ya teko ya boikwetliso ya hajwale, hore e sebetse; e fela ha o kwala sebadi. Haeba o kgetha puo, cookie ya bobedi e hopola kgetho eo selemo se le seng. Ha ho cookie e o tsebahatsang ka seqo. Dikarabo tsa hao tsa boikwetliso ha di bolokwe. Hore maqephe ao o a etetseng a fumanehe le ntle le inthanete, sebadi se a boloka polokelong ya sona, e dulang sesebedisweng sa hao."
-        - heading: "Ha ho batho ba boraro"
-          body: "Websaete ha e kenye difonte, diskripte kapa ditshwantsho ho tswa di-server tse ding. Ha ho na diakhaonto, ho kena kapa diforomo tseo o tlamehang ho ngola tlhahisoleseding ya hao ho tsona."
-        - heading: "Mohlodi wa dipotso"
-          body: "Dipotso le dikarabo di tswa lethathamong la semmuso la dipotso “Leben in Deutschland” la Ofisi ya Federale ya Bofalledi le Baphaphathehi (BAMF). Tshebeletso ena ha e tsamaiswe ke BAMF."
-        - heading: "Ditokelo tsa hao"
-          body: "O na le tokelo ya ho bona, ho lokisa, ho hlakola le ho thibela tshebetso ya tlhahisoleseding ya hao, le ho tletleba ho balaodi ba tshireletso ya tlhahisoleseding. Kaha ha ho tlhahisoleseding ya hao e bolokwang, hangata ha ho letho le ka senolwang."
-      contact_heading: "Motho ya ikarabellang"
-      contact_missing: "Ha ho aterese ya boikopanyo e kentsweng bakeng sa kenyo ena."
   questions:
     home:
       title: "Qalo"

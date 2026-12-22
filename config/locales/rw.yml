@@ -36,7 +36,6 @@
     source_code: "Kode y'inkomoko (uruhushya rwa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Igikoresho cyigenga cyo kwitoza. Ntigifitanye isano n'Ibiro bya Leta bishinzwe Abimukira n'Impunzi (BAMF), ntikiyoborwa, ntikigenzurwa cyangwa ngo cyemezwe na byo. BAMF ni yo ifite uburenganzira bwose ku bibazo, ibisubizo n'amashusho byo mu rutonde “Leben in Deutschland”. Nta ngwate; ikizamini cyemewe ni cyo cyonyine kibarwa."
   areas:
     democracy: "Kuba muri demokarasi"
     history: "Amateka n'inshingano"
@@ -55,24 +54,6 @@
     gesellschaft: "Umuryango, ubuzima bwa buri munsi no kubana"
     religion: "Idini, iminsi mikuru n'umuco"
     landeskunde: "Ibibazo byerekeye intara"
-  pages:
-    privacy:
-      title: "Ubuzima bwite"
-      heading: "Politiki y'ubuzima bwite"
-      intro: "Muri make: iyi porogaramu n'urubuga ntibikusanya amakuru yawe bwite, ntibyerekana iyamamaza kandi ntibikoresha serivisi zisesengura cyangwa zikurikirana."
-      sections:
-        - heading: "Ibiba iyo ufunguye paji"
-          body: "Iyo ufunguye paji, igikoresho cyawe cyohereza byanze bikunze aderesi ya IP, aderesi usabye n'ubwoko bwa mushakisha kuri seriveri. Seriveri ibyandika mu gitabo cy'imikorere kugira ngo ibone amakosa kandi ikumire ikoreshwa nabi. Ntibihuzwa n'andi makuru kandi ntibihabwa abandi."
-        - heading: "Kuki n'amakuru abitse ku gikoresho"
-          body: "Kuki y'igihe cyo gusura ikenewe mu buryo bwa tekiniki yibuka intara wahisemo n'aho ugeze mu kizamini cyo kwigeragezaho, kugira ngo gikore; irangira iyo ufunze mushakisha. Iyo uhisemo ururimi, kuki ya kabiri ibika ayo mahitamo umwaka umwe. Nta n'imwe ikumenya ku giti cyawe. Ibisubizo utanga witoza ntibibikwa. Kugira ngo paji wasuye ziboneke no nta interineti, mushakisha izibika mu bubiko bwayo, buguma ku gikoresho cyawe."
-        - heading: "Nta bandi bantu"
-          body: "Urubuga ntirukura imyandikire, inyandiko za porogaramu cyangwa amashusho ku zindi seriveri. Nta konti, nta kwinjira, nta n'impapuro ugomba kwandikamo amakuru yawe bwite."
-        - heading: "Inkomoko y'ibibazo"
-          body: "Ibibazo n'ibisubizo bikomoka mu rutonde rwemewe “Leben in Deutschland” rw'Ibiro bya Leta bishinzwe Abimukira n'Impunzi (BAMF). Iyi serivisi ntiyoborwa na BAMF."
-        - heading: "Uburenganzira bwawe"
-          body: "Ufite uburenganzira bwo kubona, gukosora, gusiba no kugabanya itunganywa ry'amakuru yawe, no kuregera urwego rushinzwe kurinda amakuru. Kubera ko nta makuru akwerekeyeho abikwa, akenshi nta cyo gutangaza gihari."
-      contact_heading: "Ubishinzwe"
-      contact_missing: "Nta aderesi yo kuvugana yashyizweho kuri ubu bushyirwaho."
   questions:
     home:
       title: "Itangiriro"

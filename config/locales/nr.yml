@@ -36,7 +36,6 @@
     source_code: "Ikhowudi yomthombo (ilayisense ye-MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ithulusi lokuzijayeza elizijameleko. Alihlangani, alisetjenziswa, alikahlolwa namkha alikavunyelwa yi-Ofisi yeFederali yezokuFuduka neembaleki (BAMF). I-BAMF inawo woke amalungelo emibuzo, iimpendulo neenthombe zerhemba “Leben in Deutschland”. Akunasiqiniseko; kubalwa ihlolo elisemthethweni kwaphela."
   areas:
     democracy: "Ukuphila ngedemokhrasi"
     history: "Umlando nesibopho"
@@ -55,24 +54,6 @@
     gesellschaft: "Umndeni, ipilo yamalanga nokuhlalisana"
     religion: "Ikolo, amalanga wokuphumula namasiko"
     landeskunde: "Imibuzo yesifunda serhubhululiko"
-  pages:
-    privacy:
-      title: "Ubumfihlo"
-      heading: "Umthethomgomo wobumfihlo"
-      intro: "Ngamafitjhani: i-app newebhusayithi le ayibuthi idatha yomuntu, ayikhombisi iinkhangiso begodu ayisebenzisi amasevisi wokuhlaziya namkha wokulandelela."
-      sections:
-        - heading: "Kwenzekani nawuvula ikhasi"
-          body: "Nawuvula ikhasi, ithulusi lakho kufuze lithumele i-adresi yalo ye-IP, i-adresi ebawiweko nomhlobo we-browser ku-server. I-server ikutlola ku-log yokusebenza bona ifumane amaphoso begodu ivikele ukusetjenziswa kumbi. Akuhlanganiswa nenye idatha begodu akunikelwa abanye."
-        - heading: "Ama-cookie nedatha yendawo"
-          body: "I-cookie yeseshini etlhogekako ngokwethekhnoloji ikhumbula isifunda osikhethileko nendlela oragela ngayo phambili ehlolweni lokuzijayeza langanje, bona lisebenze; iphela nawuvala i-browser. Nawukhetha ilimi, i-cookie yesibili ikhumbula ikhetho elo umnyaka munye. Azikho ezikutjhwayako ngomuntu siqu. Iimpendulo zakho zokuzijayeza azibulungwa. Bona amakhasi owavakatjheleko afumaneke nawungekho ku-inthanethi, i-browser iwabulunga ku-cache yayo, ehlala ethulusini lakho."
-        - heading: "Akunabanye abathintekako"
-          body: "Isayithi le ayilayitjhi amafonti, ama-script namkha iinthombe kwamanye ama-server. Akunama-akhawundi, akunakungena begodu akunamafomu lapho kufuze ufake khona imininingwana yakho."
-        - heading: "Umthombo wemibuzo"
-          body: "Imibuzo neempendulo zivela erhembeni lemibuzo elisemthethweni “Leben in Deutschland” le-Ofisi yeFederali yezokuFuduka neembaleki (BAMF). Isevisi le ayiphathwa yi-BAMF."
-        - heading: "Amalungelo wakho"
-          body: "Unelungelo lokubona, ukulungisa, ukucima nokukhawulela ukusetjenzwa kwedatha yakho, nokunghonghoyila kubaphathi bokuvikelwa kwedatha. Njengombana kungabulungwa idatha ngawe njengomuntu, kanengi akunalitho elingavezwa."
-      contact_heading: "Umuntu ophetheko"
-      contact_missing: "Akuna-adresi yokuthintana ebekelwe ukufakwa lokhu."
   questions:
     home:
       title: "Thoma"

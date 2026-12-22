@@ -36,7 +36,6 @@
     source_code: "Koodi y'ensibuko (Olukusa rwa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ekikwato ky'okwegyezaho ekyetengire. Tikiine kakwate n'Ofiisi ya Gavumenti y'ahagati ey'Abataahi n'Abahungi (BAMF), kandi tibarikukitwara, tibarikicwekyerereza nainga okukihagira. BAMF niyo eine obugabe bwona aha bibuuzo, ebigarukwamu n'ebishushani by'orukarara “Leben in Deutschland”. Tihariho buhame; ekigyezo ky'obutegyeki kyonka nikyo kibarwa."
   areas:
     democracy: "Okutuura omu butegyeki bw'abantu"
     history: "Ebyafaayo n'obujunaanizibwa"
@@ -55,24 +54,6 @@
     gesellschaft: "Eka, amagara ga buri izooba n'okutuura hamwe"
     religion: "Ediini, ebiro bikuru n'obuhangwa"
     landeskunde: "Ebibuuzo by'eihanga ry'omukago"
-  pages:
-    privacy:
-      title: "Eby'ekihama"
-      heading: "Enkora y'eby'ekihama"
-      intro: "Omu bufunzi: porogulaamu egi n'omutimbagano tibirikusorooza makuru g'omuntu, tibirikworeka birango kandi tibirikukozesa buheereza bw'okucwekyereza nainga okukuratira."
-      sections:
-        - heading: "Ni ki ekibaho waigura orupapura"
-          body: "Waigura orupapura, ekyoma kyawe nikiteekwa kusindikira seeva endagiriro yaakyo ya IP, endagiriro eyabuuzibwa n'omuringo gwa burawuza. Seeva nebiwandiika omu kitabo ky'emikorere kushanga enshobi n'okuzibira okukozesa kubi. Tibirikugaitirwa hamwe n'agandi makuru kandi tibirikuhebwa omuntu ondiijo."
-        - heading: "Cookies n'amakuru g'omu mwanya"
-          body: "Cookie erikwetengwa omu by'obukorikori neyijuka eihanga ry'omukago eri watoorana n'okugumizamu kw'ekigyezo, ngu kibaase kukora; neherera waigara burawuza. Waatoorana orurimi, cookie ya kabiri neryijuka okumara omwaka gumwe. Tihariho erikukumanya nk'omuntu. Ebigarukwamu byawe by'okwegyezaho tibirikubiikwa. Ngu empapura ezi waarebireho zibaase kuboneka hatariho yintaneeti, burawuza nezibiika omu kyanya kyayo, ekiguma ahari ekyoma kyawe."
-        - heading: "Tihariho muntu ondiijo"
-          body: "Omutimbagano tigurikwiha mirango, sukuriputi nainga ebishushani aha zindi seeva. Tihariho akawunti, okutaahamu nainga foomu ezi orikuteekwa kuteeramu amakuru gaawe."
-        - heading: "Ensibuko y'ebibuuzo"
-          body: "Ebibuuzo n'ebigarukwamu niriruga omu rukarara rw'obutegyeki “Leben in Deutschland” rwa Ofiisi y'Abataahi n'Abahungi (BAMF). Obuheereza obu tiburikutwarwa BAMF."
-        - heading: "Obugabe bwawe"
-          body: "Oine obugabe bw'okureeba, okugorora, okusiimuura n'okukomaho enkozesa y'amakuru gaawe, n'okwetonganira ekitongore ky'okurinda amakuru. Ahakuba tihariho makuru agarikukukwataho agabiikirwe, obwingi tihariho eky'okugamba."
-      contact_heading: "Omuntu ou kirikureeba"
-      contact_missing: "Tihariho ndagiriro y'okuhikirizaho eteirweho ebi."
   questions:
     home:
       title: "Entandikwa"

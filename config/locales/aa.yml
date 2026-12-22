@@ -36,7 +36,6 @@
     source_code: "Maaxa kod (MIT idini)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Xiinissoh barittô massa. Federalih Hijra kee Carte-waytuh Biiro (BAMF) luk angaaraw mayu, usun kaa ma taamitan, ma wagitan, ma oggolan. BAMF “Leben in Deutschland” katalogih esserô, gaca kee bicsah inkih madqa lem. Dhiibô mayan; rasmi mokorro dibuk loowimta."
   areas:
     democracy: "Demokrasih addat manô"
     history: "Taarik kee angaaraw"
@@ -55,24 +54,6 @@
     gesellschaft: "Buxa, ayrol ayro manô kee tittel manô"
     religion: "Diini, ayyaamat kee caada"
     landeskunde: "Federalih baxah esserô"
-  pages:
-    privacy:
-      title: "Qellec"
-      heading: "Qellecih madqa"
-      intro: "Caboh: ta app kee web-site num-qellec ma gaaboysan, wargitte ma ruddan, kee wagittô hee kataatô taama ma faydistan."
-      sections:
-        - heading: "Wagitta fakteh maca taaxige"
-          body: "Wagitta fakteh koo massa IP adresi, essero yan adresi kee browser caddo serverih ruubta. Server tama ginaacih kee xumih amo waruh logit xaagisa. Kalah mayu kee akah num-qellec ma akkalan, adda-hinnah ma yacee."
-        - heading: "Cookie kee ku massah qellec"
-          body: "Teknikih tu-seeccô yan session cookie koh doorte federalih baxa kee away yan qimbisô mokorroh gexsita qusta, akkuk taamittaamah; browser alifteh baxxaqimta. Af doorittek, lammey cookie tama dooritta inki sanatih qusta. Inki cookie koo num ma aaxiga. Ku barittô gaca ma dacrisan. Tubleh tan wagitta internet sinnih geytimtaamah, browser ken cache addat daccayta, ta ku massal raqta."
-        - heading: "Adda-hinna mayan"
-          body: "Web-site akah hee serverik fontitte, scriptitte hee bicsa ma xayyoysa. Akawnti mayu, culma mayu, num-qellec aktub elle faxxiima formitte mayan."
-        - heading: "Esserô maaxa"
-          body: "Esserô kee gaca Federalih Hijra kee Carte-waytuh Biiro (BAMF) rasmi esserô kataloga “Leben in Deutschland” fanak temeete. Ta taama BAMF ma gexsita."
-        - heading: "Ku madqa"
-          body: "Ku qellec tubluh, sissikuh, dabbaluh kee kaa taama xiqisuh, qellec dacaysoh buxal abeesuh madqa litoh. Koo num yan qellec mabbaco kinnih, hayyih muddoh hee tu mayu."
-      contact_heading: "Angaaraw le num"
-      contact_missing: "Ta rikah angaaraw adresi mabicca."
   questions:
     home:
       title: "Qimbo"

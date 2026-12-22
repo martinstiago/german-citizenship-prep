@@ -36,7 +36,6 @@
     source_code: "Khodi yoyambira (laisensi ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Chida chodziyimira pachokha choyeserera. Sichilumikizidwa, sichiyendetsedwa, sichinawunikidwe kapena kuvomerezedwa ndi Ofesi ya Federal ya Anthu Osamukira ndi Othawa Kwawo (BAMF). BAMF ili ndi maufulu onse a mafunso, mayankho ndi zithunzi za mndandanda wa “Leben in Deutschland”. Palibe chitsimikizo; mayeso ovomerezeka okha ndi omwe amawerengedwa."
   areas:
     democracy: "Kukhala mu demokalase"
     history: "Mbiri ndi udindo"
@@ -55,24 +54,6 @@
     gesellschaft: "Banja, moyo watsiku ndi tsiku ndi kukhalira limodzi"
     religion: "Chipembedzo, maholide ndi chikhalidwe"
     landeskunde: "Mafunso a boma la m'chigawo"
-  pages:
-    privacy:
-      title: "Zinsinsi"
-      heading: "Ndondomeko ya zinsinsi"
-      intro: "Mwachidule: pulogalamu iyi ndi webusaiti sizitolera zambiri za munthu, sizionetsa zotsatsa ndipo sizigwiritsa ntchito ntchito zowunika kapena zotsatira anthu."
-      sections:
-        - heading: "Zomwe zimachitika mukatsegula tsamba"
-          body: "Mukatsegula tsamba, chipangizo chanu chimatumiza adiresi yake ya IP, adiresi yopemphedwa ndi mtundu wa browser ku seva. Seva imalemba zimenezi m'kaundula wa ntchito kuti ipeze zolakwika ndi kuletsa kugwiritsa ntchito molakwika. Sizophatikizidwa ndi zambiri zina ndipo sizipatsidwa kwa anthu ena."
-        - heading: "Ma cookie ndi zambiri za m'chipangizo"
-          body: "Cookie ya gawo yofunikira paukadaulo imakumbukira boma la m'chigawo lomwe mwasankha ndi momwe mayeso oyeserera apano akuyendera, kuti agwire ntchito; imatha mukatseka browser. Mukasankha chilankhulo, cookie yachiwiri imakumbukira chisankhocho kwa chaka chimodzi. Palibe cookie yomwe imakuzindikiritsani panokha. Mayankho anu oyeserera sasungidwa. Kuti masamba omwe mwawaona apezekenso popanda intaneti, browser imawasunga m'cache yake, yomwe imakhala pa chipangizo chanu."
-        - heading: "Palibe anthu ena"
-          body: "Webusaiti iyi sitenga mafonti, ma script kapena zithunzi kuchokera ku ma seva ena. Palibe maakaunti, palibe kulowa ndipo palibe mafomu omwe muyenera kulembamo zambiri zanu."
-        - heading: "Gwero la mafunso"
-          body: "Mafunso ndi mayankho achokera pa mndandanda wovomerezeka wa mafunso “Leben in Deutschland” wa Ofesi ya Federal ya Anthu Osamukira ndi Othawa Kwawo (BAMF). Ntchito iyi sikuyendetsedwa ndi BAMF."
-        - heading: "Maufulu anu"
-          body: "Muli ndi ufulu woona, kukonza, kufufuta ndi kuletsa kagwiritsidwe ntchito ka zambiri zanu, komanso kudandaula ku bungwe loteteza zambiri. Popeza palibe zambiri za inu monga munthu zomwe zimasungidwa, nthawi zambiri palibe choulula."
-      contact_heading: "Munthu woyang'anira"
-      contact_missing: "Palibe adiresi yolumikizirana yomwe yakhazikitsidwa pa kuyika uku."
   questions:
     home:
       title: "Yambani"

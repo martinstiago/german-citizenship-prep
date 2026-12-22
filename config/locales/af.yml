@@ -59,7 +59,7 @@
     privacy:
       title: "Privaatheid"
       heading: "Privaatheidsbeleid"
-      intro: "Kortom: hierdie toepassing en webwerf versamel geen persoonlike data nie, wys geen advertensies nie en gebruik geen ontledings- of opsporingsdienste nie."
+      intro: "Kortom: hierdie toepassing en webwerf wys geen advertensies nie, gebruik geen ontledings- of naspeurdienste nie en vereis geen rekening nie. Die bediener teken slegs tegniese data aan, wat hieronder beskryf word."
       sections:
         - heading: "Wat gebeur wanneer jy 'n bladsy oopmaak"
           body: "Wanneer jy 'n bladsy oopmaak, stuur jou toestel noodwendig sy IP-adres, die aangevraagde adres en die blaaiertipe na die bediener. Die bediener skryf dit in 'n bedryfslogboek om foute te vind en misbruik af te weer. Dit word nie met ander data gekombineer of aan derde partye deurgegee nie."
@@ -70,7 +70,7 @@
         - heading: "Bron van die vrae"
           body: "Die vrae en antwoorde kom uit die amptelike vraekatalogus “Leben in Deutschland” van die Federale Kantoor vir Migrasie en Vlugtelinge (BAMF). Hierdie diens word nie deur die BAMF bedryf nie."
         - heading: "Jou regte"
-          body: "Jy het die reg op toegang tot jou data, om dit reg te stel, uit te vee en die verwerking daarvan te beperk, en om by 'n databeskermingsowerheid te kla. Aangesien geen data oor jou as persoon gestoor word nie, is daar gewoonlik niks om te openbaar nie."
+          body: "Jy het die reg om toegang tot jou data te kry, dit reg te stel, uit te vee en die verwerking daarvan te beperk, en om by ’n databeskermingsowerheid te kla. Afgesien van die bedienerlogboek hierbo beskryf, word niks oor jou gestoor nie, dus is daar gewoonlik min om bekend te maak."
       contact_heading: "Verantwoordelike persoon"
       contact_missing: "Geen kontakadres is vir hierdie installasie ingestel nie."
   questions:

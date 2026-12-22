@@ -36,7 +36,6 @@
     source_code: "Pirmkods (MIT licence)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Neatkarīgs mācību rīks. Tas nav saistīts ar Federālo migrācijas un bēgļu pārvaldi (BAMF), BAMF to neuztur, nav pārbaudījusi un nav apstiprinājusi. Visas tiesības uz kataloga “Leben in Deutschland” jautājumiem, atbildēm un attēliem pieder BAMF. Bez garantijām; spēkā ir tikai oficiālais tests."
   areas:
     democracy: "Dzīve demokrātijā"
     history: "Vēsture un atbildība"
@@ -55,24 +54,6 @@
     gesellschaft: "Ģimene, ikdiena un kopdzīve"
     religion: "Reliģija, svētki un kultūra"
     landeskunde: "Federālās zemes jautājumi"
-  pages:
-    privacy:
-      title: "Privātums"
-      heading: "Privātuma politika"
-      intro: "Īsumā: šī lietotne un vietne nevāc personas datus, nerāda reklāmas un neizmanto analītikas vai izsekošanas pakalpojumus."
-      sections:
-        - heading: "Kas notiek, atverot lapu"
-          body: "Atverot lapu, jūsu ierīce neizbēgami nosūta serverim savu IP adresi, pieprasīto adresi un pārlūka veidu. Serveris to ieraksta darbības žurnālā, lai atrastu kļūdas un novērstu ļaunprātīgu izmantošanu. Šie dati netiek apvienoti ar citiem datiem un netiek nodoti trešajām personām."
-        - heading: "Sīkdatnes un lokālie dati"
-          body: "Tehniski nepieciešama sesijas sīkdatne atceras izvēlēto federālo zemi un pašreizējā izmēģinājuma testa gaitu, lai tests darbotos; tā beidzas, aizverot pārlūku. Ja izvēlaties valodu, otra sīkdatne šo izvēli atceras vienu gadu. Neviena sīkdatne jūs personīgi neidentificē. Jūsu mācību atbildes netiek saglabātas. Lai apmeklētās lapas būtu pieejamas arī bezsaistē, pārlūks tās glabā savā kešatmiņā, kas paliek jūsu ierīcē."
-        - heading: "Bez trešajām personām"
-          body: "Vietne neielādē fontus, skriptus vai attēlus no citiem serveriem. Nav kontu, pierakstīšanās un veidlapu, kurās jāievada personas informācija."
-        - heading: "Jautājumu avots"
-          body: "Jautājumi un atbildes ņemti no Federālās migrācijas un bēgļu pārvaldes (BAMF) oficiālā jautājumu kataloga “Leben in Deutschland”. BAMF šo pakalpojumu neuztur."
-        - heading: "Jūsu tiesības"
-          body: "Jums ir tiesības piekļūt saviem datiem, tos labot, dzēst un ierobežot to apstrādi, kā arī iesniegt sūdzību datu aizsardzības iestādē. Tā kā dati par jums kā personu netiek glabāti, parasti nav ko sniegt."
-      contact_heading: "Atbildīgā persona"
-      contact_missing: "Šai instalācijai kontaktadrese nav norādīta."
   questions:
     home:
       title: "Sākums"

@@ -36,7 +36,6 @@
     source_code: "Code ma kiketo (twero me MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Gin me pwonyere ma cung kene. Pe tye ki kube ki Ofic me Gamente madit pi Wot i lobo ki Luring (BAMF), pe gitiyo kwede, pe gineno onyo giye. BAMF aye tye ki twero ducu i kom lapeny, lagam ki cal pa buk “Leben in Deutschland”. Gwok peke; peny me gamente keken aye kwano."
   areas:
     democracy: "Kwo i demokracy"
     history: "Gin mukato ki tic ma myero kitim"
@@ -55,24 +54,6 @@
     gesellschaft: "Gang, kwo me nino ducu ki bedo karacel"
     religion: "Dini, karama ki kit kwo"
     landeskunde: "Lapeny me dul lobo"
-  pages:
-    privacy:
-      title: "Mung"
-      heading: "Cik me mung"
-      intro: "Macek: app man ki websait man pe gicoko ngec pa ngat mo, pe ginyuto cato jami, dok pe gitiyo ki tic me neno onyo lubo kor dano."
-      sections:
-        - heading: "Ngo ma time ka iyabo pot buk"
-          body: "Ka iyabo pot buk, nyonyo mamegi myero ocwal IP address mere, address ma ipenyo ki kit browser bot server. Server coyo man i buk me tic me nongo bal ki gengo tic marac. Pe kirubu ki ngec mukene dok pe kimiyo bot jo mukene."
-        - heading: "Cookie ki ngec ma i nyonyo"
-          body: "Cookie me session ma mite poo i kom dul lobo ma iyero ki kama idong iye i peny me atema, wek otii; tum ka iloro browser. Ka iyero leb, cookie me aryo poo i kom yer meno pi mwaka acel. Cookie acel keken pe ngeyi calo ngat. Lagam mamegi me pwonyere pe kigwoko. Wek pot buk ma dong ilimo obed tye labongo intanet, browser gwokogi i cache mere, ma dong i nyonyo mamegi."
-        - heading: "Jo mukene peke"
-          body: "Websait pe kwanyo coc, script onyo cal ki i server mukene. Akaunt peke, donyo iye peke, dok foom ma myero iket iye ngec mamegi peke."
-        - heading: "Kama lapeny oa iye"
-          body: "Lapeny ki lagam oa ki i buk lapeny me gamente “Leben in Deutschland” pa Ofic me Gamente pi Wot i lobo ki Luring (BAMF). Tic man BAMF pe aye tiyo."
-        - heading: "Twero mamegi"
-          body: "Itye ki twero me neno, yubu, kwanyo ki gengo tic ki ngec mamegi, ki me koko bot dul ma gwoko ngec. Pien ngec mo i komi calo ngat pe kigwoko, kare mapol gin mo me nyutu peke."
-      contact_heading: "Ngat ma cung pire"
-      contact_missing: "Address me kube pe kiketo pi keto man."
   questions:
     home:
       title: "Acaki"

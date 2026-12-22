@@ -36,7 +36,6 @@
     source_code: "Kildekode (MIT-licens)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sungiusaat namminersortoq. Federal Office for Migration and Refugees (BAMF) peqatiginngilaa, taassumanngaanniillu ingerlanneqarani, misissorneqarani akuerineqaraniluunniit. BAMF apeqqutinik, akissutinik assinillu “Leben in Deutschland”-imi pisinnaatitaaffinnik tamanik piginnittuuvoq. Qularnaveeqqutisineqanngilaq; misilitsinneq piviusoq kisimi atuuppoq."
   areas:
     democracy: "Demokratimi inuuneq"
     history: "Oqaluttuarisaaneq akisussaaffillu"
@@ -55,24 +54,6 @@
     gesellschaft: "Ilaqutariit, ulluinnarni inuuneq ataatsimoornerlu"
     religion: "Upperisaq, nalliuttut kulturilu"
     landeskunde: "Delstati pillugu apeqqutit"
-  pages:
-    privacy:
-      title: "Paasissutissanik illersuineq"
-      heading: "Paasissutissanik illersuinermi politikki"
-      intro: "Naatsumik: app nittartakkallu inummut tunngasunik paasissutissanik katersinngillat, ussassaarinngillat malinnaaffiginnillutillu kiffartuussinernik atuinngillat."
-      sections:
-          - heading: "Quppernermik ammaaninni susoqartarpa"
-            body: "Quppernermik ammaaninni atortorissaarutip IP-adresse, adresse piniarneqartoq browserilu serverimut nassiuttarpai. Serveri kukkunernik nassaarniarluni atornerluinerlu pinngitsoorniarlugu allattorsimaffimmi allattarpaa. Paasissutissanut allanut ilanngunneqanngillat allanullu ingerlateqqinneqaratik."
-          - heading: "Cookies paasissutissallu najukkami"
-            body: "Cookie pisariaqartoq delstat qinikkat misiliinerullu ingerlanera eqqaamavai; browser matugukku peertarpoq. Oqaatsit qinikkukkit cookie aappaat ukioq ataaseq eqqaamassavaa. Cookie-t taakku inuttut ilinnik ilisarinnittanngillat. Sungiusarnermi akissutitit toqqorneqanngillat. Quppernerit takusatit internettimut atanatik takuneqarsinnaaqqullugit browser cache-miinni toqqortarpaa, taannalu atortorissaarutinniittarpoq."
-          - heading: "Allanik peqanngilaq"
-            body: "Nittartakkap serverinit allanit allannerit, scripit assilluunniit aanngilai. Konto-qanngilaq, isernermik formularinillu inummut tunngasunik immersugassanik peqanngilaq."
-          - heading: "Apeqqutit sumit pisuunersut"
-            body: "Apeqqutit akissutillu BAMF-ip allattorsimaffianit piviusumit “Leben in Deutschland”-imit pisuupput. Kiffartuussineq una BAMF-ip ingerlanngilaa."
-          - heading: "Pisinnaatitaaffiit"
-            body: "Paasissutissatit takusinnaavatit, iluarsisinnaallugit, piissinnaallugit atorneqarnerallu killilersinnaallugu, paasissutissanillu illersuinermik oqartussanut maalaarsinnaavutit. Inuttut ilinnut tunngasunik toqqorneqartoqanngimmat amerlanertigut takutitassaqartoq ajorpoq."
-      contact_heading: "Akisussaasoq"
-      contact_missing: "Ikkussinermut uunga attavissamik adresse aalajangersarneqanngilaq."
   questions:
     home:
       title: "Aallarniut"

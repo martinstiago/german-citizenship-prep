@@ -36,7 +36,6 @@
     source_code: "Frumkóði (MIT-leyfi)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sjálfstætt æfingatól. Það tengist ekki Sambandsstofnun um fólksflutninga og flóttamenn (BAMF), er hvorki rekið, yfirfarið né samþykkt af henni. BAMF á allan rétt á spurningum, svörum og myndum í spurningalistanum “Leben in Deutschland”. Engin ábyrgð er veitt; aðeins opinbera prófið gildir."
   areas:
     democracy: "Að búa í lýðræðisríki"
     history: "Saga og ábyrgð"
@@ -55,24 +54,6 @@
     gesellschaft: "Fjölskylda, daglegt líf og sambúð"
     religion: "Trúarbrögð, hátíðir og menning"
     landeskunde: "Spurningar um sambandslandið"
-  pages:
-    privacy:
-      title: "Persónuvernd"
-      heading: "Persónuverndarstefna"
-      intro: "Í stuttu máli: þetta forrit og vefsíða safna engum persónuupplýsingum, sýna engar auglýsingar og nota enga greiningar- eða rakningarþjónustu."
-      sections:
-          - heading: "Hvað gerist þegar þú opnar síðu"
-            body: "Þegar þú opnar síðu sendir tækið þitt óhjákvæmilega IP-tölu sína, umbeðið vistfang og tegund vafra til netþjónsins. Netþjónninn skráir þetta í rekstrarskrá til að finna villur og verjast misnotkun. Upplýsingarnar eru ekki tengdar öðrum gögnum og ekki afhentar þriðja aðila."
-          - heading: "Vafrakökur og staðbundin gögn"
-            body: "Tæknilega nauðsynleg lotukaka man valið sambandsland og framvindu yfirstandandi æfingaprófs svo það virki; hún fellur úr gildi þegar þú lokar vafranum. Ef þú velur tungumál man önnur kaka það val í eitt ár. Hvorug kakan auðkennir þig persónulega. Æfingasvörin þín eru ekki vistuð. Til að skoðaðar síður séu líka tiltækar án nettengingar geymir vafrinn þær í eigin skyndiminni, sem verður eftir á tækinu þínu."
-          - heading: "Engir þriðju aðilar"
-            body: "Vefurinn sækir hvorki leturgerðir, skriftur né myndir frá öðrum netþjónum. Hér eru engir aðgangar, engin innskráning og engin eyðublöð þar sem þú þarft að slá inn persónuupplýsingar."
-          - heading: "Uppruni spurninganna"
-            body: "Spurningarnar og svörin koma úr opinbera spurningalistanum “Leben in Deutschland” frá Sambandsstofnun um fólksflutninga og flóttamenn (BAMF). BAMF rekur ekki þessa þjónustu."
-          - heading: "Réttindi þín"
-            body: "Þú átt rétt á aðgangi að gögnum þínum, leiðréttingu, eyðingu og takmörkun á vinnslu þeirra, og á að kvarta til persónuverndaryfirvalds. Þar sem engin gögn um þig sem einstakling eru vistuð er yfirleitt ekkert að afhenda."
-      contact_heading: "Ábyrgðaraðili"
-      contact_missing: "Ekkert tengiliðanetfang hefur verið stillt fyrir þessa uppsetningu."
   questions:
     home:
       title: "Byrja"

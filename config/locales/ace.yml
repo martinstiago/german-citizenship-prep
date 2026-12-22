@@ -36,7 +36,6 @@
     source_code: "Kode sumber (lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alat latihan nyang meudéka. Hana hubôngan ngon Kantô Federal Migrasi ngon Pengungsi (BAMF), hana jipeujak, jipareksa atawa jidukông lé awaknyan. BAMF nyang po mandum hak soai, jaweueb ngon gamba katalog “Leben in Deutschland”. Hana jaminan; nyang jiitông tes resmi mantong."
   areas:
     democracy: "Udep lam demokrasi"
     history: "Seujarah ngon tanggông jaweueb"
@@ -55,24 +54,6 @@
     gesellschaft: "Keluarga, udep sabé uroe ngon udep meusajan"
     religion: "Agama, uroe raya ngon budaya"
     landeskunde: "Soai nanggroe bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Paneuk haba: aplikasi ngon situs nyoe hana jipeusapat data pribadi, hana jipeuleumah iklan ngon hana jingui layanan analisis atawa lacak."
-      sections:
-        - heading: "Peue nyang teujadi watée neubuka laman"
-          body: "Watée neubuka laman, alat droeneuh meusti jikirém alamat IP, alamat nyang jilakée ngon jeunèh peramban u server. Server jitulih nyan lam log keu mita salah ngon peutulak peunyalahgunaan. Hana jipeugabông ngon data laén ngon hana jibri keu pihak keulhèe."
-        - heading: "Cookie ngon data lokal"
-          body: "Cookie sesi nyang peureulèe secara teknis jiingat nanggroe bagian nyang neupilèh ngon kemajuan tes latihan jinoe, mangat jeuet jijak; abéh watée peramban neutôp. Meunyo neupilèh bahsa, cookie keudua jiingat pilèhan nyan sithôn. Hana cookie nyang jiturih droeneuh sècara pribadi. Jaweueb latihan droeneuh hana jikeubah. Mangat laman nyang ka neukalon na cit luring, peramban jikeubah lam cache droe, nyang tinggai lam alat droeneuh."
-        - heading: "Hana pihak keulhèe"
-          body: "Situs nyoe hana jimuat font, skrip atawa gamba nibak server laén. Hana akun, hana tamöng ngon hana formulir nyang peureulèe neuisi data pribadi."
-        - heading: "Sumber soai"
-          body: "Soai ngon jaweueb asai jih nibak katalog soai resmi “Leben in Deutschland” po Kantô Federal Migrasi ngon Pengungsi (BAMF). Layanan nyoe hana jipeujak lé BAMF."
-        - heading: "Hak droeneuh"
-          body: "Droeneuh na hak neukalon, neupeubeutôi, neusampôh ngon neubatasi peungolahan data droeneuh, ngon neuadu bak otoritas peulindông data. Sabab hana data droeneuh nyang jikeubah, biasa jih hana sapeue nyang jeuet jipeuleumah."
-      contact_heading: "Ureueng nyang tanggông jaweueb"
-      contact_missing: "Hana alamat kontak keu pemasangan nyoe."
   questions:
     home:
       title: "Phôn"

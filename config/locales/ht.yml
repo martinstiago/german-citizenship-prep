@@ -59,7 +59,7 @@
     privacy:
       title: "Vi prive"
       heading: "Politik konfidansyalite"
-      intro: "An rezime: aplikasyon sa a ak sit entènèt sa a pa ranmase okenn done pèsonèl, yo pa montre piblisite epi yo pa sèvi ak okenn sèvis analiz oswa swivi."
+      intro: "An brèf: aplikasyon sa a ak sit sa a pa montre piblisite, yo pa sèvi ak sèvis analiz oswa suivi, epi yo pa mande kont. Sèvè a anrejistre sèlman done teknik ki dekri anba a."
       sections:
         - heading: "Kisa ki pase lè ou louvri yon paj"
           body: "Lè ou louvri yon paj, aparèy ou a oblije voye adrès IP li, adrès ou mande a ak kalite navigatè a bay sèvè a. Sèvè a ekri sa nan yon jounal teknik pou jwenn erè epi anpeche abi. Yo pa konbine l ak lòt done epi yo pa bay lòt moun li."
@@ -70,7 +70,7 @@
         - heading: "Sous kesyon yo"
           body: "Kesyon yo ak repons yo soti nan katalòg kesyon ofisyèl “Leben in Deutschland” Biwo Federal pou Migrasyon ak Refijye (BAMF). Se pa BAMF ki jere sèvis sa a."
         - heading: "Dwa ou yo"
-          body: "Ou gen dwa wè, korije, efase ak limite tretman done ou yo, epi pote plent bay yon otorite pwoteksyon done. Kòm yo pa sere okenn done sou ou kòm moun, anjeneral pa gen anyen pou bay."
+          body: "Ou gen dwa pou jwenn aksè ak done ou yo, korije yo, efase yo ak limite tretman yo, epi pote plent bay yon otorite pwoteksyon done. Apa jounal sèvè ki dekri anwo a, pa gen anyen sou ou ki estoke, kidonk anjeneral pa gen anpil bagay pou divilge."
       contact_heading: "Moun ki responsab la"
       contact_missing: "Pa gen adrès kontak ki mete pou enstalasyon sa a."
   questions:

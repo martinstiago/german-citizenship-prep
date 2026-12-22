@@ -36,7 +36,6 @@
     source_code: "Kodhi yekutanga (rezinesi reMIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Chishandiso chekudzidzira chakazvimirira. Hachina kubatana neHofisi yeFederal yeVatami neVapoteri (BAMF), haichifambisi, haina kuchiongorora kana kuchitsigira. BAMF ndiyo ine kodzero dzose dzemibvunzo, mhinduro nemifananidzo ye “Leben in Deutschland”. Hapana vimbiso; bvunzo yepamutemo chete ndiyo inoverengwa."
   areas:
     democracy: "Kurarama mudemokirasi"
     history: "Nhoroondo nemutoro"
@@ -55,24 +54,6 @@
     gesellschaft: "Mhuri, upenyu hwemazuva ese nekugarisana"
     religion: "Chitendero, mazororo netsika"
     landeskunde: "Mibvunzo yedunhu"
-  pages:
-    privacy:
-      title: "Zvakavanzika"
-      heading: "Mutemo wezvakavanzika"
-      intro: "Muchidimbu: app iyi newebhusaiti hazviunganidzi ruzivo rwako, hazviratidzi zviziviso uye hazvishandisi masevhisi ekuongorora kana ekutevera."
-      sections:
-        - heading: "Zvinoitika paunovhura peji"
-          body: "Paunovhura peji, mudziyo wako unofanira kutumira kuseva kero yeIP, kero yawakumbira nerudzi rwebhurawuza. Seva inozvinyora mubhuku rekushanda kuti iwane zvikanganiso nekudzivirira kushandiswa zvisina kunaka. Hazvibatanidzwi nerumwe ruzivo uye hazvipiwi vamwe."
-        - heading: "Makuki neruzivo rwemumudziyo"
-          body: "Kuki yenguva inodiwa pakushanda kwewebhusaiti inorangarira dunhu rawasarudza nepaunenge wasvika pabvunzo yekuedza; inopera kana wavhara bhurawuza. Ukasarudza mutauro, imwe kuki inorangarira sarudzo iyoyo kwegore rimwe. Hapana kuki inokuziva sewe pachako. Mhinduro dzaunodzidzira hadzichengetwi. Kuti mapeji awakashanyira awanikwe pasina indaneti, bhurawuza rinoachengeta mudura raro, rinosara pamudziyo wako."
-        - heading: "Hapana vamwe"
-          body: "Webhusaiti haitori mafonti, zvirongwa kana mifananidzo kubva kune mamwe maseva. Hapana maakaundi, kupinda kana mafomu aunofanira kuisa ruzivo rwako."
-        - heading: "Kunobva mibvunzo"
-          body: "Mibvunzo nemhinduro zvinobva mubhuku repamutemo “Leben in Deutschland” reHofisi yeFederal yeVatami neVapoteri (BAMF). Sevhisi iyi haifambiswi neBAMF."
-        - heading: "Kodzero dzako"
-          body: "Une kodzero yekuona, kugadzirisa, kudzima nekudzora kushandiswa kweruzivo rwako, uye kunyunyuta kubazi rinodzivirira ruzivo. Sezvo pasina ruzivo pamusoro pako semunhu runochengetwa, kazhinji hapana chekutaura."
-      contact_heading: "Ane basa racho"
-      contact_missing: "Hapana kero yekutaurirana yakaiswa pakurongwa uku."
   questions:
     home:
       title: "Kutanga"

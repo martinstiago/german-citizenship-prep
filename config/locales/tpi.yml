@@ -36,7 +36,6 @@
     source_code: "Sos kod (MIT Laisens)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Dispela em wanpela samting bilong praktis i sanap em yet. Em i no pas wantaim Federal Opis bilong Migresen na Refuji (BAMF), na BAMF i no ranim, sekim o orait long en. BAMF i holim olgeta rait long ol askim, bekim na piksa bilong lista “Leben in Deutschland”. Nogat promis; ofisel test tasol i kaunim."
   areas:
     democracy: "Sindaun long demokrasi"
     history: "Histori na wok mas bilong yumi"
@@ -55,24 +54,6 @@
     gesellschaft: "Famili, sindaun bilong olgeta de na stap wantaim"
     religion: "Lotu, holide na kastam"
     landeskunde: "Ol askim bilong provins"
-  pages:
-    privacy:
-      title: "Praivesi"
-      heading: "Polisi bilong praivesi"
-      intro: "Sotpela tok: dispela ep na websait i no bungim infomesen bilong yu yet, i no soim etvetaismen na i no yusim sevis bilong skelim o bihainim yu."
-      sections:
-        - heading: "Wanem samting i kamap taim yu opim wanpela pes"
-          body: "Taim yu opim wanpela pes, masin bilong yu i mas salim IP adres, adres yu askim long en na kain brausa i go long seva. Seva i raitim long buk bilong wok bilong painim ol asua na stopim pasin nogut. Ol i no bungim wantaim narapela infomesen na i no givim long ol narapela lain."
-        - heading: "Kuki na infomesen i stap long masin"
-          body: "Wanpela sesen kuki i mas stap bilong teknik i holim tingting long provins yu makim na hamap yu mekim long traim test, bai em i ken wok; em i pinis taim yu pasim brausa. Sapos yu makim wanpela tokples, namba tu kuki i holim dispela inap wanpela yia. Nogat kuki i tokaut husat stret yu. Ol bekim bilong praktis bilong yu i no stap seiv. Bai ol pes yu lukim i stap tu taim nogat intanet, brausa i holim long ples bilong en yet, i stap long masin bilong yu."
-        - heading: "Nogat narapela lain"
-          body: "Sait i no kisim ol font, skript o piksa long ol narapela seva. Nogat akaun, nogat login na nogat fom yu mas raitim infomesen bilong yu yet."
-        - heading: "As bilong ol askim"
-          body: "Ol askim na bekim i kam long ofisel lista bilong ol askim “Leben in Deutschland” bilong Federal Opis bilong Migresen na Refuji (BAMF). BAMF i no ranim dispela sevis."
-        - heading: "Ol rait bilong yu"
-          body: "Yu gat rait long lukim, stretim, rausim na pasim wok long infomesen bilong yu, na long komplen long opis i lukautim infomesen. Long wanem nogat infomesen long yu yet i stap, planti taim nogat samting bilong tokaut."
-      contact_heading: "Man o meri i bosim"
-      contact_missing: "Nogat adres bilong toktok i stap long dispela instolesen."
   questions:
     home:
       title: "Stat"

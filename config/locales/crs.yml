@@ -36,7 +36,6 @@
     source_code: "Kod sours (lisans MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Zouti pratik endepandan. I napa okenn lyen avek Biro Federal pour Migrasyon ek Refizye (BAMF), e BAMF pa opere, verifye ouswa aprouv li. BAMF i annan tou drwa lo bann kestyon, repons ek zimaz dan katalog “Leben in Deutschland”. Napa garanti; zis test ofisyel ki konte."
   areas:
     democracy: "Viv dan en demokrasi"
     history: "Listwar ek responsabilite"
@@ -55,24 +54,6 @@
     gesellschaft: "Fanmir, lavi toulezour ek viv ansanm"
     religion: "Relizyon, fet ek kiltir"
     landeskunde: "Kestyon lo leta federal"
-  pages:
-    privacy:
-      title: "Lavi prive"
-      heading: "Politik lavi prive"
-      intro: "An kour: sa app ek sit web pa kolekte okenn donnen personnel, pa montre piblisite e pa servi okenn servis analiz ouswa swivi."
-      sections:
-        - heading: "Ki arive kan ou ouver en paz"
-          body: "Kan ou ouver en paz, ou laparey i neseserman anvoy son ladres IP, ladres ki’n demande ek kalite navigater avek server. Server i ekri sa dan en zournal pour trouv erer ek anpes abi. I pa melanze avek lezot donnen e pa donnen avek en trwazyenm parti."
-        - heading: "Cookie ek donnen lokal"
-          body: "En cookie sesyon ki teknikman neseser i rapel leta federal ki ou’n swazir ek progre test pratik, pour fer li marse; i fini kan ou ferm navigater. Si ou swazir en langaz, en dezyenm cookie i rapel sa swa pour en an. Okenn pa idantifye ou personnelman. Ou repons pratik pa garde. Pour fer bann paz vizite disponib san internet, navigater i gard zot dan son prop memwar, ki reste lo ou laparey."
-        - heading: "Napa trwazyenm parti"
-          body: "Sit pa sarz okenn font, script ouswa zimaz sorti lo lezot server. Napa kont, napa koneksyon e napa form kot ou bezwen met enformasyon personnel."
-        - heading: "Sours bann kestyon"
-          body: "Bann kestyon ek repons i sorti dan katalog ofisyel “Leben in Deutschland” Biro Federal pour Migrasyon ek Refizye (BAMF). BAMF pa opere sa servis."
-        - heading: "Ou bann drwa"
-          body: "Ou annan drwa akse, koriz, efase ek limit tretman ou donnen, e fer konplent avek en lotorite proteksyon donnen. Akoz okenn donnen lo ou konman en dimoun pa garde, abityelman napa nanryen pour devwale."
-      contact_heading: "Dimoun responsab"
-      contact_missing: "Napa ladres kontak ki’n ganny mete pour sa enstalasyon."
   questions:
     home:
       title: "Akey"

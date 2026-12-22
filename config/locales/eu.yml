@@ -36,7 +36,6 @@
     source_code: "Iturburu-kodea (MIT lizentzia)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Praktikatzeko tresna independentea. Ez dago Migrazio eta Errefuxiatuen Bulego Federalarekin (BAMF) lotuta, eta hark ez du kudeatzen, berrikusi edo onartu. BAMFek ditu “Leben in Deutschland” katalogoko galdera, erantzun eta irudien eskubide guztiak. Bermerik gabe; azterketa ofizialak soilik balio du."
   areas:
     democracy: "Demokrazian bizitzea"
     history: "Historia eta erantzukizuna"
@@ -55,24 +54,6 @@
     gesellschaft: "Familia, eguneroko bizitza eta elkarbizitza"
     religion: "Erlijioa, jaiak eta kultura"
     landeskunde: "Estatu federatuari buruzko galderak"
-  pages:
-    privacy:
-      title: "Pribatutasuna"
-      heading: "Pribatutasun-politika"
-      intro: "Laburbilduz: aplikazio eta webgune honek ez du datu pertsonalik biltzen, ez du iragarkirik erakusten eta ez du analisi- edo jarraipen-zerbitzurik erabiltzen."
-      sections:
-        - heading: "Zer gertatzen den orri bat irekitzean"
-          body: "Orri bat irekitzean, zure gailuak nahitaez bidaltzen dizkio zerbitzariari bere IP helbidea, eskatutako helbidea eta nabigatzaile mota. Zerbitzariak erregistro tekniko batean idazten ditu, erroreak aurkitzeko eta gehiegikeriak saihesteko. Ez dira beste datu batzuekin konbinatzen, ezta hirugarrenei ematen ere."
-        - heading: "Cookieak eta datu lokalak"
-          body: "Teknikoki beharrezkoa den saio-cookie batek aukeratutako estatu federatua eta uneko proba-azterketaren aurrerapena gogoratzen ditu, ondo ibil dadin; nabigatzailea ixtean iraungitzen da. Hizkuntza bat aukeratzen baduzu, bigarren cookie batek urtebetez gogoratzen du aukera hori. Cookie batek ere ez zaitu pertsonalki identifikatzen. Zure praktikako erantzunak ez dira gordetzen. Bisitatutako orriak konexiorik gabe ere eskura egon daitezen, nabigatzaileak bere cachean gordetzen ditu, zure gailuan."
-        - heading: "Hirugarrenik ez"
-          body: "Guneak ez du beste zerbitzari batzuetatik letra-tiporik, scriptik edo irudirik kargatzen. Ez dago konturik, saio-hasierarik ez informazio pertsonala sartu beharreko formulariorik."
-        - heading: "Galderen iturria"
-          body: "Galderak eta erantzunak Migrazio eta Errefuxiatuen Bulego Federalaren (BAMF) “Leben in Deutschland” katalogo ofizialetik datoz. BAMFek ez du zerbitzu hau kudeatzen."
-        - heading: "Zure eskubideak"
-          body: "Zure datuak eskuratzeko, zuzentzeko, ezabatzeko eta haien tratamendua mugatzeko eskubidea duzu, baita datuak babesteko agintaritza bati kexa aurkezteko ere. Zuri buruzko daturik gordetzen ez denez, normalean ez dago jakinarazteko ezer."
-      contact_heading: "Arduraduna"
-      contact_missing: "Ez da harremanetarako helbiderik ezarri instalazio honetarako."
   questions:
     home:
       title: "Hasiera"

@@ -36,7 +36,6 @@
     source_code: "Kod iwdi (yamiroore MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kaɓirgal heɓtinorde jeytiingal hoore mum. Jokkondiraani e Biro Fedde Perngal e Moolɓe (BAMF), wonaa kamɓe ngardii ɗum, ƴeewaani ɗum, jaɓaani ɗum. BAMF jogii hakkeeji fof e naamne, jaabawuuji e nate deftere “Leben in Deutschland”. Alaa damaneede; ko jarribo laamu tan limetee."
   areas:
     democracy: "Wuurde e nder demokaraasi"
     history: "Daartol e fawaare"
@@ -55,24 +54,6 @@
     gesellschaft: "Ɓesngu, nguurndam ñalnde kala e wonndude"
     religion: "Diine, juulɗeeji e pinal"
     landeskunde: "Naamne diiwaan fedde"
-  pages:
-    privacy:
-      title: "Suturo"
-      heading: "Doosgal suturo"
-      intro: "E daɓɓol: ngal jaaɓnirgal e ngoo lowre mooɓtataa humpito neɗɗo, kollataa jeeyngal, huutortaako golle ƴeewndorɗe walla rewindorɗe."
-      sections:
-        - heading: "Ko waɗata so uddituɗaa hello"
-          body: "So uddituɗaa hello, kaɓirgal maa ina foti neldude ñiiɓirde IP mum, ñiiɓirde ɗaɓɓaande e sifaa banngorde to sarworde. Sarworde ina winnda ɗum ngam yiytude juumre e haɗde huutoraade no haanirta. Jiilndiretaake e humpito goɗɗo, rokketaake woɗɓe."
-        - heading: "Kukiiji e humpito nokkuyankeewo"
-          body: "Kukii jamaanu katojinɗo ina siftora diiwaan cuɓɗo-ɗaa e yahrude jarribo ñemmbu; gasat so uddu-ɗaa banngorde. So cuɓiima ɗemngal, kukii ɗiɗaɓo ina siftora suɓngo ngoo hitaande wootere. Hay gooto e majji anndintaa ma. Jaabawuuji maa heɓtinorɗi mooftaaka. Ngam kelle njiyaaɗe keɓee hay so enternet alaa, banngorde ina moofta ɗe e nder kaɓirgal maa."
-        - heading: "Alaa tataɓo"
-          body: "Lowre ndee loowataa binndi, skript walla nate iwde e sarwordeeji goɗɗi. Alaa konteeji, alaa seŋagol, alaa mbaadi ɗo poti-ɗaa winndude humpito keeriiɗo."
-        - heading: "Iwdi naamne ɗee"
-          body: "Naamne e jaabawuuji ɗii iwi ko e deftere laamu “Leben in Deutschland” mo Biro Fedde Perngal e Moolɓe (BAMF). Ndee sarwisi wonaa BAMF ardii ɗum."
-        - heading: "Hakkeeji maa"
-          body: "Aɗa jogii hakke yiyde, feewnude, momtude e haaɗtinde golle e humpito maa, e wullitaade to laamu reenowo humpito. Nde tawnoo humpito fawiingo e maa mooftaaka, heewi alaa ko hollete."
-      contact_heading: "Gardinooɗo"
-      contact_missing: "Alaa ñiiɓirde jokkondiral waɗaa e ndee aafannde."
   questions:
     home:
       title: "Fuɗɗorde"

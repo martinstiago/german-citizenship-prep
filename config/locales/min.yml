@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Alaik latihan nan mandiri. Indak ado hubuangan jo Kantua Federal untuak Migrasi jo Pangungsi (BAMF), dan indak dikelola, dipareso, atau disatujui dek BAMF. BAMF mamacik sadoalah hak ateh patanyoan, jawaban, jo gambar dalam katalog “Leben in Deutschland”. Indak ado jaminan; hanyo ujian rasmi nan diitung."
   areas:
     democracy: "Iduik dalam demokrasi"
     history: "Sijarah jo tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kaluarga, kahidupan sahari-hari, jo iduik basamo"
     religion: "Agamo, hari rayo, jo budayo"
     landeskunde: "Patanyoan nagara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kabijakan privasi"
-      intro: "Ringkehnyo: aplikasi jo situs ko indak mangumpuakan data pribadi, indak manampilkan iklan, dan indak mamakai layanan analisis atau palacakan."
-      sections:
-        - heading: "Apo nan tajadi wakatu mambukak laman"
-          body: "Wakatu Sanak mambukak laman, parangkaik Sanak mustilah mangirim alamaik IP, alamaik nan dimintak, jo jinih browser ka server. Server manulihnyo dalam log operasional untuak mancari kasalahan jo mancegah panyalahgunaan. Data ko indak digabuangkan jo data lain dan indak dibarikan ka pihak katigo."
-        - heading: "Cookie jo data lokal"
-          body: "Cookie sesi nan paralu sacaro teknis maingek nagara bagian nan Sanak piliah jo kamajuan ujian latihan kini ko, supayo bisa bajalan; cookie ko habih kalau browser ditutuik. Kalau Sanak mamiliah bahaso, cookie kaduo maingek piliahan tu salamo satahun. Indak ado cookie nan mangenali Sanak sacaro pribadi. Jawaban latihan Sanak indak disimpan. Supayo laman nan alah dibukak tasadio juo offline, browser manyimpannyo dalam cache-nyo surang, nan tetap ado di parangkaik Sanak."
-        - heading: "Indak ado pihak katigo"
-          body: "Situs ko indak mamuek font, skrip, atau gambar dari server lain. Indak ado akun, login, atau formulir nan musti diisi jo informasi pribadi."
-        - heading: "Sumber patanyoan"
-          body: "Patanyoan jo jawaban barasal dari katalog patanyoan rasmi “Leben in Deutschland” milik Kantua Federal untuak Migrasi jo Pangungsi (BAMF). Layanan ko indak dikelola dek BAMF."
-        - heading: "Hak Sanak"
-          body: "Sanak bahak maakses, mampaelok, mahapuih, jo mambateh pangolahan data Sanak, sarato mangadu ka lembaga palinduangan data. Dek indak ado data tantang diri Sanak nan disimpan, biasonyo indak ado nan bisa dibarikan."
-      contact_heading: "Nan batanggung jawab"
-      contact_missing: "Alun ado alamaik kontak nan diatua untuak pamasangan ko."
   questions:
     home:
       title: "Mulai"

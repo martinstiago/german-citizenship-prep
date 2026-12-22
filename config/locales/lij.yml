@@ -36,7 +36,6 @@
     source_code: "Coddiçe sorgente (liçensa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Strumento de allenamento indipendente. O no l'é ligou a l'Uffiçio federâ pe l'imigraçion e i refugiæ (BAMF), e o no l'é gestio, controllou ni approvou da lô. O BAMF o l'à tutti i driti in scê domande, e risposte e e imagine do catalogo “Leben in Deutschland”. Nisciuña garançia; conta solo l'ezamme ofiçiâ."
   areas:
     democracy: "Vive inte unna democraçia"
     history: "Stöia e responsabilitæ"
@@ -55,24 +54,6 @@
     gesellschaft: "Famiggia, vitta de tutti i giorni e convivensa"
     religion: "Religion, feste e coltua"
     landeskunde: "Domande in sciô Stato federâ"
-  pages:
-    privacy:
-      title: "Riservatessa"
-      heading: "Informativa in sciâ riservatessa"
-      intro: "In curto: st'aplicaçion e sto scito no archêuggian dæti personali, no mostran reclamme e no deuvian serviççi de analixi ò de traciamento."
-      sections:
-        - heading: "Cöse succede quande arvî unna pagina"
-          body: "Quande arvî unna pagina, o vòstro dispoxitivo o manda pe fòrsa a-o server o seu indirisso IP, l'indirisso domandou e o tipo de navegatô. O server o î scrive inte un registro pe trovâ i erroî e difendise da-i abuxi. Sti dæti no vëgnan unii con atri e no vëgnan passæ a terçe persoñe."
-        - heading: "Cookie e dæti locali"
-          body: "Un cookie de sescion tecnicamente neçessäio o s'aregòrda o Stato federâ çernuo e l'avansamento de l'ezamme de preuva in corso, pe fâlo fonçionâ; o scazze quande se særa o navegatô. Se çernî unna lengua, un segondo cookie o s'aregòrda quella çerna pe un anno. Nisciun cookie o v'identifica personalmente. E vòstre risposte de allenamento no vëgnan sarvæ. Pe avei e pagine vixitæ disponibili anche fêua linia, o navegatô o î conserva inta seu cache, che a resta in sciô vòstro dispoxitivo."
-        - heading: "Nisciuña terça parte"
-          body: "O scito o no carega caratteri, script ò imagine da atri server. No gh'é account, accesso ni modduli donde dovei scrive informaçioin personali."
-        - heading: "Fonte de domande"
-          body: "E domande e e risposte vëgnan da-o catalogo ofiçiâ “Leben in Deutschland” de l'Uffiçio federâ pe l'imigraçion e i refugiæ (BAMF). Sto serviçio o no l'é gestio da-o BAMF."
-        - heading: "I vòstri driti"
-          body: "Ei o drito de accede, correze, scassâ e limitâ o trattamento di vòstri dæti, e de presentâ un reclammo a unn'autoritæ pe-a proteçion di dæti. Dæto che no vëgnan sarvæ dæti in sce voî comme persoña, de sòlito no gh'é ninte da communicâ."
-      contact_heading: "Responsabile"
-      contact_missing: "Pe st'installaçion no l'é stæto definio un indirisso de contatto."
   questions:
     home:
       title: "Inissio"

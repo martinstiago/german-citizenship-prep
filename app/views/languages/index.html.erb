@@ -6,10 +6,10 @@
     <p class="text-ink-muted"><%= t("language.questions_stay_german") %></p>
   </header>
 
-  <div class="relative">
+  <%# Shown by the Stimulus controller: without JavaScript the list below is complete on its own. %>
+  <div class="relative" hidden data-language-search-target="search">
     <%= icon :search, css: "pointer-events-none absolute start-3 top-1/2 size-5 -translate-y-1/2 text-ink-muted" %>
-    <%# Shown by the Stimulus controller: without JavaScript the list below is complete on its own. %>
-    <input type="search" hidden data-language-search-target="input" data-action="input->language-search#filter keydown.enter->language-search#choose"
+    <input type="search" data-language-search-target="input" data-action="input->language-search#filter keydown.enter->language-search#choose"
            aria-label="<%= t("language.search") %>" placeholder="<%= t("language.search") %>" autocomplete="off" spellcheck="false"
            class="w-full rounded-xl border-line bg-surface py-2.5 ps-10 pe-3 text-base focus:border-accent focus:ring-accent">
   </div>

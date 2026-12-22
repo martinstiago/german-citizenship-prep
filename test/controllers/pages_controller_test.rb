@@ -1,11 +1,11 @@
 require "test_helper"
 
 class PagesControllerTest < ActionDispatch::IntegrationTest
-  test "privacy notice is public and says no data is collected" do
+  test "privacy notice is public and says there is no tracking" do
     get privacy_url
     assert_response :success
     assert_select "h1", "Privacy policy"
-    assert_select "article", /collect no personal data/
+    assert_select "article", /use no analytics or tracking services/
   end
 
   test "privacy notice shows the operator contact only when configured" do

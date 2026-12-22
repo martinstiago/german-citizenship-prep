@@ -59,7 +59,7 @@
     privacy:
       title: "Quyền riêng tư"
       heading: "Chính sách quyền riêng tư"
-      intro: "Tóm lại: ứng dụng và trang web này không thu thập dữ liệu cá nhân, không hiển thị quảng cáo và không dùng dịch vụ phân tích hay theo dõi."
+      intro: "Tóm lại: ứng dụng và trang web này không hiển thị quảng cáo, không dùng dịch vụ phân tích hay theo dõi và không cần tài khoản. Máy chủ chỉ ghi lại dữ liệu kỹ thuật được mô tả bên dưới."
       sections:
         - heading: "Điều gì xảy ra khi bạn mở một trang"
           body: "Khi bạn mở một trang, thiết bị của bạn buộc phải gửi địa chỉ IP, địa chỉ được yêu cầu và loại trình duyệt đến máy chủ. Máy chủ ghi lại vào nhật ký vận hành để tìm lỗi và chống lạm dụng. Dữ liệu này không được kết hợp với dữ liệu khác và không chuyển cho bên thứ ba."
@@ -70,7 +70,7 @@
         - heading: "Nguồn câu hỏi"
           body: "Câu hỏi và câu trả lời lấy từ bộ câu hỏi chính thức “Leben in Deutschland” của Cơ quan Liên bang về Di cư và Tị nạn (BAMF). Dịch vụ này không do BAMF vận hành."
         - heading: "Quyền của bạn"
-          body: "Bạn có quyền truy cập, chỉnh sửa, xóa và hạn chế xử lý dữ liệu của mình, cũng như khiếu nại đến cơ quan bảo vệ dữ liệu. Vì không lưu dữ liệu nào về cá nhân bạn nên thường không có gì để cung cấp."
+          body: "Bạn có quyền truy cập, chỉnh sửa, xóa và hạn chế việc xử lý dữ liệu của mình, cũng như khiếu nại với cơ quan bảo vệ dữ liệu. Ngoài nhật ký máy chủ nêu trên, không có gì về bạn được lưu lại, nên thường không có nhiều thông tin để cung cấp."
       contact_heading: "Người chịu trách nhiệm"
       contact_missing: "Chưa thiết lập địa chỉ liên hệ cho bản cài đặt này."
   questions:

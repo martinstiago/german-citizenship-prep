@@ -36,7 +36,6 @@
     source_code: "Kode sɔrɔyɔrɔ (MIT yamaruya)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Degeli minɛn yɛrɛmahɔrɔn. A ni Federali biro min bɛ bɔnaw ni kalifaw ko ɲɛnabɔ (BAMF) tɛ jɛ, a t'a boli, a t'a sɛgɛsɛgɛ, a t'a dɛmɛ. “Leben in Deutschland” gafe ɲininkaliw, jaabiw ni jaw josira bɛɛ ye BAMF ta ye. Garanti si tɛ; sɛgɛsɛgɛli ofisiyali dɔrɔn de bɛ jate."
   areas:
     democracy: "Ɲɛnamaya demokarasi kɔnɔ"
     history: "Tariki ni kunkorota"
@@ -55,24 +54,6 @@
     gesellschaft: "Denbaya, don o don ɲɛnamaya ni sigiɲɔgɔnya"
     religion: "Diinɛ, seliw ni laada"
     landeskunde: "Federali mara ɲininkaliw"
-  pages:
-    privacy:
-      title: "Gundo"
-      heading: "Gundo sariya"
-      intro: "Surun na: nin porogaramu ni siti in tɛ mɔgɔ yɛrɛ kunnafoni si lajɛ, u tɛ weleweleda jira, u tɛ sɛgɛsɛgɛli walima nɔfɛtali baara si kɛ."
-      sections:
-        - heading: "Mun bɛ kɛ n'i ye ɲɛ dɔ dayɛlɛ"
-          body: "N'i ye ɲɛ dɔ dayɛlɛ, i ka minɛn bɛ a ka IP adɛrɛsi, adɛrɛsi ɲininen ni navigatɛri suguya ci sɛrivɛri ma wajibi la. Sɛrivɛri b'o sɛbɛn baara sɛbɛnni dɔ kɔnɔ walasa ka filiw ye ani ka baara jugu bali. A tɛ fara kunnafoni wɛrɛw kan, a tɛ di mɔgɔ sabanan ma."
-        - heading: "Cookie ni yɔrɔ kunnafoniw"
-          body: "Sesɔn cookie min wajibiyalen don, o bɛ i ye federali mara min sugandi ani sisan sɛgɛsɛgɛli degeli taa yɔrɔ to hakili la walasa a ka baara kɛ; a bɛ ban n'i ye navigatɛri datugu. N'i ye kan dɔ sugandi, cookie filanan b'o to hakili la san kelen. Si t'i dɔn i yɛrɛ la. I ka degeli jaabiw tɛ mara. Walasa ɲɛ lajɛlenw ka sɔrɔ hali ni ɛntɛrinɛti tɛ, navigatɛri b'u mara a yɛrɛ ka marayɔrɔ la, o bɛ to i ka minɛn kɔnɔ."
-        - heading: "Mɔgɔ sabanan tɛ"
-          body: "Siti tɛ sɛbɛnni cogo, scripts walima jaw si ta sɛrivɛri wɛrɛw la. Kɔnti tɛ yen, donni tɛ yen, forimu fana tɛ yen min wajibiyalen don i ka i yɛrɛ kunnafoniw sɛbɛn a kɔnɔ."
-        - heading: "Ɲininkaliw sɔrɔyɔrɔ"
-          body: "Ɲininkaliw ni jaabiw bɔra Federali biro min bɛ bɔnaw ni kalifaw ko ɲɛnabɔ (BAMF) ka gafe ofisiyali “Leben in Deutschland” de la. BAMF tɛ nin baara in boli."
-        - heading: "I josiraw"
-          body: "Josira b'i la ka i ka kunnafoniw ye, k'u latilen, k'u jɔsi ani k'u baarakɛcogo dantigɛ, ani ka i makasi kunnafoni lakanani fanga fɛ. Komi i yɛrɛ kunnafoni si tɛ mara, a ka c'a la fɛn si tɛ yen ka jira."
-      contact_heading: "Mɔgɔ kunkorotalen"
-      contact_missing: "Jɛɲɔgɔnya adɛrɛsi si ma sigi nin siginɛni kama."
   questions:
     home:
       title: "Daminɛ"

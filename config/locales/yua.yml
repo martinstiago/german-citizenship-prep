@@ -36,7 +36,6 @@
     source_code: "U chíimpolil código (MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Junpʼéel nuʼukul kaambal tu juunal. Maʼ nupʼaʼan yéetel u Oficina Federal tiʼal Migración yéetel Refugiados (BAMF), maʼ leti beetik u meyaj, maʼ u xakʼaltmaʼ mix u éejentmaʼi. BAMF yaan tiʼ tuláakal u páajtalil le kʼáatchiʼob, núukajoʼob yéetel oochelil “Leben in Deutschland”. Minaʼan garantía; chéen le jaajil pʼis óoloʼ ku xokaʼal."
   areas:
     democracy: "Kuxtal ich democracia"
     history: "Kʼajlay yéetel kuch"
@@ -55,24 +54,6 @@
     gesellschaft: "Láakʼtsil, sáansamal kuxtal yéetel múul kuxtal"
     religion: "Okjaʼool, kʼiimbesajoʼob yéetel miatsil"
     landeskunde: "Kʼáatchiʼob yóokʼol le péetluʼumoʼ"
-  pages:
-    privacy:
-      title: "Mukbil baʼal"
-      heading: "U aʼalmajtʼaanil mukbil baʼal"
-      intro: "Chéen chan tʼaan: le appaʼ yéetel le sitioaʼ maʼ u molik a datosoʼob, maʼ u yeʼesik koonol mix u chʼaʼik u meyajil xakʼalil."
-      sections:
-        - heading: "Baʼax ku yúuchul ken a jeʼ junpʼéel juʼun"
-          body: "Ken a jeʼ junpʼéel juʼun, a nuʼukuleʼ ku túuxtik a IP, le dirección ta kʼáataj yéetel bix a navegador tiʼ le servidoroʼ. Le servidoroʼ ku tsʼíibtik tiʼal u kaxtik síipʼiloʼob yéetel u kanáantik. Maʼ tu xaʼakʼtaʼal yéetel uláakʼ datosoʼob mix tu tsʼaʼabal tiʼ uláakʼ máak."
-        - heading: "Cookie yéetel datos ich a nuʼukul"
-          body: "Junpʼéel cookie kʼaʼanaʼan ku kʼaʼajsik le péetluʼum ta yéeyaj yéetel tuʼux yaanech ich le túumtaj pʼis óoloʼ; ku xuʼulul ken a kʼal le navegadoroʼ. Wa ka yéeyik tʼaan, uláakʼ cookie ku kʼaʼajsik junpʼéel jaʼab. Mix junpʼéel ku yeʼesik máaxech. A núukajoʼob maʼ tu líiʼsaʼal. Tiʼal u páajtal u yilaʼal minaʼan internet, le navegadoroʼ ku líiʼsik le juʼunoʼob ichil a nuʼukul."
-        - heading: "Minaʼan uláakʼ máak"
-          body: "Le sitioaʼ maʼ u taasik letra, script mix oochel tiʼ uláakʼ servidoroʼob. Minaʼan cuenta, okol mix formulario tuʼux ka tsʼáaik a datos."
-        - heading: "Tuʼux u taal le kʼáatchiʼoboʼ"
-          body: "Le kʼáatchiʼob yéetel núukajoʼob ku taal tiʼ u jaajil catálogo “Leben in Deutschland” tiʼ BAMF. Maʼ BAMF beetik le meyajaʼ."
-        - heading: "A páajtaliloʼob"
-          body: "Yaan a páajtalil a wilik, a utskíintik, a luʼsik yéetel a xuʼulsik u meyajtaʼal a datos, yéetel a takpoolt tiʼ u jaʼalachil kanáan datos. Tumen minaʼan datos yóokʼolal teech líiʼsaʼan, suukileʼ minaʼan baʼal u yeʼesaʼal."
-      contact_heading: "Máax kanáantik"
-      contact_missing: "Minaʼan dirección tiʼal tʼaan tsʼaʼan."
   questions:
     home:
       title: "Káajbal"

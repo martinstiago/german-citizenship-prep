@@ -36,7 +36,6 @@
     source_code: "Koodi y'ensibuko (Layisinsi ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kino kikozesebwa kya kwegezaamu ekyetengeredde. Tekirina kakwate ku Ofiisi ya Gavumenti ey'Awamu ekola ku Bagwiira n'Abanoonyi b'Obubudamo (BAMF), era tegikiddukanya, tegikikebeddeko wadde okukikakasa. BAMF y'erina eddembe lyonna ku bibuuzo, eby'okuddamu n'ebifaananyi eby'omu lukalala “Leben in Deutschland”. Tewali bukakafu; okugezesebwa okutongole kwokka kwe kubalibwa."
   areas:
     democracy: "Obulamu mu demokulasiya"
     history: "Ebyafaayo n'obuvunaanyizibwa"
@@ -55,24 +54,6 @@
     gesellschaft: "Amaka, obulamu obwa bulijjo n'okubeera awamu"
     religion: "Eddiini, ennaku enkulu n'ebyobuwangwa"
     landeskunde: "Ebibuuzo ku ssaza"
-  pages:
-    privacy:
-      title: "Ebyekyama"
-      heading: "Enkola y'ebyekyama"
-      intro: "Mu bufunze: apu eno n'omukutu guno tebikungaanya bikwata ku muntu, tebiraga birango era tebikozesa mpeereza za kwekenneenya oba kulondoola."
-      sections:
-        - heading: "Ebibaawo ng'oggulawo omuko"
-          body: "Bw'oggulawo omuko, ekyuma kyo kiteekwa okuweereza ku sseva endagiriro yaakyo eya IP, endagiriro esabiddwa n'ekika kya bulawuza. Sseva ebiwandiika mu kitabo ky'emirimu okuzuula ensobi n'okuziyiza okukozesebwa obubi. Tebigattibwa na bikwata birala era tebiweebwa bantu balala."
-        - heading: "Kukisi n'ebiterekeddwa ku kyuma"
-          body: "Kukisi ey'ekiseera eyeetaagisa mu by'ekikugu ejjukira essaza ly'olonze n'awo w'otuuse mu kugezesa okw'okwegezaamu okuliwo, kisobozese okukola; eggwaako ng'oggaddewo bulawuza. Bw'olonda olulimi, kukisi ey'okubiri ejjukira okulonda okwo okumala omwaka gumu. Tewali kukisi ekumanya ng'omuntu kinnoomu. Eby'okuddamu byo eby'okwegezaamu tebiterekebwa. Okusobozesa emiko gy'okyaliddeko okubaawo ne bw'oba toli ku mutimbagano, bulawuza egitereka mu kifo kyayo, ekisigala ku kyuma kyo."
-        - heading: "Tewali bantu balala"
-          body: "Omukutu teguggya fonti, sikulipiti wadde ebifaananyi ku sseva endala. Tewali akawunti, kuyingira wadde foomu z'olina okuwandiikamu ebikukwatako."
-        - heading: "Ensibuko y'ebibuuzo"
-          body: "Ebibuuzo n'eby'okuddamu biva mu lukalala olutongole “Leben in Deutschland” olwa Ofiisi ya Gavumenti ey'Awamu ekola ku Bagwiira n'Abanoonyi b'Obubudamo (BAMF). Empeereza eno teddukanyizibwa BAMF."
-        - heading: "Eddembe lyo"
-          body: "Olina eddembe okulaba, okutereeza, okusangula n'okukugira enkozesa y'ebikukwatako, n'okwemulugunya eri ekitongole ekikuuma ebikwata ku bantu. Olw'okuba tewali bikukwatako ng'omuntu biterekebwa, ebiseera ebisinga tewali kya kubuulira."
-      contact_heading: "Avunaanyizibwa"
-      contact_missing: "Tewali ndagiriro ya kutuukirirako eteekeddwawo ku nteekateeka eno."
   questions:
     home:
       title: "Entandikwa"

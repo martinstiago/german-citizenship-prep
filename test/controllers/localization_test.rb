@@ -32,7 +32,7 @@ class LocalizationTest < ActionDispatch::IntegrationTest
   test "the picker lists every language and leads back to the page" do
     get languages_path(return_to: "/questions?tag=berlin")
 
-    assert_select "a[href=?]", "/questions?locale=fr&tag=berlin"
+    assert_select "a[href=?]", "/questions?tag=berlin&locale=fr"
     assert_select "#all-languages + ul li", UiLocale.codes.size
   end
 
@@ -47,6 +47,24 @@ class LocalizationTest < ActionDispatch::IntegrationTest
 
   test "every language has an English name for the search" do
     assert_empty UiLocale.codes - UiLocale::ENGLISH_NAMES.keys
+  end
+
+  test "a crafted return address does not break the picker" do
+    ["/?a=1&a[b]=2", "/?#{"a" + "[b]" * 200}=1", "/?q=%FF"].each do |address|
+      get languages_path(return_to: address)
+
+      assert_response :success, address
+    end
+  end
+
+  test "legal texts are English, marked as such, where the language has none of its own" do
+    get privacy_path(locale: "dz")
+    assert_select "html[lang=dz]"
+    assert_select "article[lang='en-US'][dir=ltr] h1", "Privacy policy"
+    assert_select "p[lang='en-US']", /Independent practice tool/
+
+    get privacy_path(locale: "ar")
+    assert_select "article[lang=ar][dir=rtl]"
   end
 
   test "questions stay German and are marked as such" do

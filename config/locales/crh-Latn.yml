@@ -36,7 +36,6 @@
     source_code: "Menba kodu (MIT litsenziyası)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Mustaqil talim aleti. Köç ve Qaçqınlar boyunca Federal Daire (BAMF) ile bağlı degil, onıñ tarafından idare etilmey, teşkerilmey ve desteklenmey. “Leben in Deutschland” katalogınıñ sual, cevap ve resimlerine olğan bütün aqlar BAMF-qa aittir. Kefillik yoq; yalıñız resmiy imtian esapqa alına."
   areas:
     democracy: "Demokratiyada yaşamaq"
     history: "Tarih ve mesüliyet"
@@ -55,24 +54,6 @@
     gesellschaft: "Aile, kündelik ayat ve birlikte yaşamaq"
     religion: "Din, bayramlar ve medeniyet"
     landeskunde: "Federal ülke boyunca sualler"
-  pages:
-    privacy:
-      title: "Mahremlik"
-      heading: "Mahremlik siyaseti"
-      intro: "Qısqadan: bu ilâve ve sayt şahsiy malümat toplamay, reklama köstermey ve taliliy ya da izlev hızmetlerini qullanmay."
-      sections:
-        - heading: "Saife açqanda ne ola"
-          body: "Saife açqanıñızda, cihazıñız mecburiy olaraq serverge öz IP adresini, soralğan adresni ve brauzer çeşitini yollay. Server hatalarnı tapmaq ve suistimalnıñ ögüni almaq içün bunı iş jurnalına yaza. O, başqa malümatlar ile birleştirilmey ve üçünci şahıslarğa berilmey."
-        - heading: "Cookie ve yerli malümat"
-          body: "Tehnik olaraq kerekli seans cookie-si saylağan federal ülkeñizni ve şimdiki sınav imtianınıñ kidişatını, o çalışsın dep, hatırlay; brauzerni qapatqanıñızda bite. Til saylasañız, ekinci cookie bu saylavnı bir yıl hatırlay. İç biri sizni şahsen tanımay. Talim cevaplarıñız saqlanmay. Baqılğan saifeler oflayn da açılsın dep, brauzer olarnı cihazıñızda qalğan öz keşinde saqlay."
-        - heading: "Üçünci şahıslar yoq"
-          body: "Sayt başqa serverlerden şrift, skript ya da resim yüklemey. Esaplar, kiriş ya da şahsiy malümat yazmaq kerek olğan formalar yoq."
-        - heading: "Suallerniñ menbası"
-          body: "Sualler ve cevaplar Köç ve Qaçqınlar boyunca Federal Dairesiniñ (BAMF) resmiy “Leben in Deutschland” sual katalogından alınğan. Bu hızmetni BAMF idare etmey."
-        - heading: "Aqlarıñız"
-          body: "Malümatlarıñızğa irişmek, olarnı tüzetmek, silmek ve işlenmesini sıñırlamaq, malümat qorçalav organına şikâyet etmek aqqıñız bar. Şahsıñız aqqında malümat saqlanmağanı içün, adeten bildirilecek bir şey yoq."
-      contact_heading: "Mesül şahıs"
-      contact_missing: "Bu quruluş içün bağlanuv adresi belgilenmedi."
   questions:
     home:
       title: "Baş saife"

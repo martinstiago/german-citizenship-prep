@@ -36,7 +36,6 @@
     source_code: "Mfitiase koodu (MIT tumi krataa)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Adesua adwinnade a ɛde ne ho. Ɛne Federal Ɔfese a ɛhwɛ Atubrafo ne Aguankɔbɔfo so (BAMF) nni abusuabɔ biara, BAMF nhwɛ so, nhwehwɛɛ mu, na wɔnpenee so. BAMF na ɔwɔ “Leben in Deutschland” nhoma no mu nsɛmmisa, mmuae ne mfonini so tumi nyinaa. Bɔhyɛ biara nni hɔ; aban sɔhwɛ no nko na wobu."
   areas:
     democracy: "Asetena wɔ demokrase mu"
     history: "Abakɔsɛm ne asɛyɛde"
@@ -55,24 +54,6 @@
     gesellschaft: "Abusua, da biara asetena ne nkabom mu tena"
     religion: "Nyamesom, afahyɛ ne amammerɛ"
     landeskunde: "Ɔman mantam nsɛmmisa"
-  pages:
-    privacy:
-      title: "Kokoamsɛm"
-      heading: "Kokoamsɛm nhyehyɛe"
-      intro: "Tiawa: app ne wɛbsaet yi mmoaboa w'ankasa ho nsɛm ano, ɛnkyerɛ dawurubɔ, na ɛmfa nhwehwɛmu anaa akyidi dwumadi biara nni dwuma."
-      sections:
-        - heading: "Nea esi bere a wubue krataafa"
-          body: "Sɛ wubue krataafa a, wo mfiri de ne IP address, address a wobisae ne browser no su kɔma server no. Server no kyerɛw eyi to adwumayɛ nhoma mu de hwehwɛ mfomso na esiw ɔsɛe ano. Wɔmfa mfra nsɛm foforo mu na wɔmfa mma afoforo."
-        - heading: "Cookie ne mfiri no so nsɛm"
-          body: "Session cookie a ehia na ɛkae ɔman mantam a woapaw ne sɛnea woadu wɔ sɔhwɛ nsɔano no mu, sɛnea ɛbɛyɛ adwuma; etwam bere a woato browser no mu. Sɛ wopaw kasa a, cookie a ɛto so abien kae saa paw no afe biako. Cookie no mu biara nkyerɛ onipa ko a woyɛ. Wɔnkora wo mmuae a wode sua ade. Sɛnea wobɛtumi ahwɛ nkrataafa a woahwɛ bere a intanɛt nni so no, browser no de sie ne cache mu, a ɛtena wo mfiri so."
-        - heading: "Obi foforo nni mu"
-          body: "Wɛbsaet no mfa nkyerɛwde, scripts anaa mfonini mfi server foforo so. Akawnt, sign-in anaa krataa a ɛsɛ sɛ wohyehyɛ wo ho nsɛm wɔ mu biara nni hɔ."
-        - heading: "Nsɛmmisa no fibea"
-          body: "Nsɛmmisa ne mmuae no fi BAMF nsɛmmisa nhoma “Leben in Deutschland” a aban ahyɛ so no mu. Ɛnyɛ BAMF na ɔhwɛ dwumadi yi so."
-        - heading: "Wo hokwan ahorow"
-          body: "Wowɔ hokwan sɛ wuhu wo ho nsɛm, wosiesie, wopepa na wotew so adwumayɛ, na wode nwiinwii kɔma nsɛm ho banbɔ asoɛe. Esiane sɛ wɔnkora wo ho nsɛm biara nti, mpɛn pii no biribiara nni hɔ a wɔbɛda no adi."
-      contact_heading: "Onipa a ɔsodi"
-      contact_missing: "Wɔnhyehyɛɛ nkitahodi address biara mma nhyehyɛe yi."
   questions:
     home:
       title: "Mfiase"

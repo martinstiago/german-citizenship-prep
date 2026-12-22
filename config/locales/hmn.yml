@@ -36,7 +36,6 @@
     source_code: "Qhov source code (MIT daim ntawv tso cai)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Lub cuab yeej xyaum ywj pheej. Nws tsis koom nrog Federal Office for Migration and Refugees (BAMF), thiab BAMF tsis khiav, tsis tshuaj xyuas lossis tsis pom zoo nws. BAMF tuav tag nrho cov cai rau cov lus nug, lus teb thiab duab ntawm phau “Leben in Deutschland”. Tsis muaj kev lees paub; tsuas yog qhov kev xeem raug cai thiaj suav."
   areas:
     democracy: "Kev nyob hauv kev ywj pheej"
     history: "Keeb kwm thiab lub luag haujlwm"
@@ -55,24 +54,6 @@
     gesellschaft: "Tsev neeg, lub neej txhua hnub thiab kev nyob ua ke"
     religion: "Kev ntseeg, hnub so thiab kab lis kev cai"
     landeskunde: "Cov lus nug txog lub xeev"
-  pages:
-    privacy:
-      title: "Kev ceev ntiag tug"
-      heading: "Txoj cai ceev ntiag tug"
-      intro: "Hais luv: lub app thiab lub vev xaib no tsis sau cov ntaub ntawv ntiag tug, tsis qhia kev tshaj tawm thiab tsis siv kev soj ntsuam lossis kev taug qab."
-      sections:
-        - heading: "Yuav muaj dab tsi thaum koj qhib ib nplooj ntawv"
-          body: "Thaum koj qhib nplooj ntawv, koj lub cuab yeej yuav tsum xa nws qhov chaw nyob IP, qhov chaw nyob uas thov thiab hom browser mus rau server. Server sau qhov no rau hauv cov ntawv sau khiav haujlwm kom nrhiav tau qhov yuam kev thiab tiv thaiv kev siv tsis raug. Nws tsis muab sib xyaw nrog lwm cov ntaub ntawv thiab tsis muab rau lwm tus."
-        - heading: "Cookies thiab cov ntaub ntawv hauv cuab yeej"
-          body: "Ib lub session cookie uas tsim nyog nco lub xeev uas koj xaiv thiab koj qhov kev nce qib hauv kev xeem sim, kom nws ua haujlwm tau; nws tas thaum koj kaw browser. Yog koj xaiv hom lus, lub cookie thib ob nco qhov kev xaiv ntawd ib xyoo. Tsis muaj ib lub uas paub tias koj yog leej twg. Koj cov lus teb xyaum tsis raug khaws cia. Kom cov nplooj ntawv uas tau saib lawm siv tau yam tsis muaj internet, browser khaws lawv rau hauv nws lub cache, uas nyob hauv koj lub cuab yeej."
-        - heading: "Tsis muaj lwm tus"
-          body: "Lub vev xaib tsis thauj cov ntawv, script lossis duab los ntawm lwm lub server. Tsis muaj account, tsis muaj kev nkag, thiab tsis muaj daim foos uas koj yuav tsum sau cov ntaub ntawv ntiag tug."
-        - heading: "Qhov chaw los ntawm cov lus nug"
-          body: "Cov lus nug thiab lus teb los ntawm phau ntawv lus nug raug cai “Leben in Deutschland” ntawm Federal Office for Migration and Refugees (BAMF). Qhov kev pab cuam no tsis yog BAMF khiav."
-        - heading: "Koj cov cai"
-          body: "Koj muaj cai saib, kho, rho tawm thiab txwv kev siv koj cov ntaub ntawv, thiab foob rau lub koom haum tiv thaiv ntaub ntawv. Vim tsis muaj ntaub ntawv txog koj tus kheej raug khaws cia, feem ntau tsis muaj dab tsi yuav qhia."
-      contact_heading: "Tus neeg lav ris"
-      contact_missing: "Tsis tau teeb qhov chaw nyob tiv tauj rau qhov kev teeb tsa no."
   questions:
     home:
       title: "Pib"

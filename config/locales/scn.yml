@@ -36,7 +36,6 @@
     source_code: "Còdici surgenti (licenza MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Strumentu d'esercizziu indipinnenti. Nun è liatu a l'Ufficiu Fidirali pi la Migrazzioni e li Rifuggiati (BAMF), né gistutu, cuntrullatu o appruvatu di iddu. Lu BAMF havi tutti li diritti supra li dumanni, li risposti e li mmàggini dû catàlugu “Leben in Deutschland”. Nudda garanzia; cunta sulu l'esami ufficiali."
   areas:
     democracy: "Vìviri nta na dimucrazzia"
     history: "Storia e rispunsabbilità"
@@ -55,24 +54,6 @@
     gesellschaft: "Famigghia, vita di tutti li jorna e cunvivenza"
     religion: "Riliggioni, festi e cultura"
     landeskunde: "Dumanni supra lu statu fidiratu"
-  pages:
-    privacy:
-      title: "Privacy"
-      heading: "Nfurmativa supra la privacy"
-      intro: "Nzumma: st'applicazzioni e stu situ nun arricògghinu dati pirsunali, nun fannu vìdiri pubblicità e nun ùsanu sirvizza d'anàlisi o di tracciamentu."
-      sections:
-        - heading: "Chi succedi quannu rapi na pàggina"
-          body: "Quannu rapi na pàggina, lu tò dispusitivu manna pi forza ô server lu nnirizzu IP, lu nnirizzu addumannatu e lu tipu di browser. Lu server li scrivi nta un riggistru operativu pi truvari erruri e firmari l'abbusi. Nun vennu uniti cu àutri dati né dati a terzi."
-        - heading: "Cookie e dati lucali"
-          body: "Un cookie di sissioni tècnicamenti nicissariu s'arricorda lu statu scigghiutu e l'avanzamentu di l'esami di prova, pi fallu funzionari; finisci quannu chiudi lu browser. Si scegghi na lingua, un secunnu cookie s'arricorda sta scelta pi un annu. Nuddu dî dui t'idintìfica pirsunalmenti. Li tò risposti d'esercizziu nun vennu sarvati. Pi fari li pàggini visitati dispunìbbili senza riti, lu browser li teni nta la sò cache, chi arresta nta lu tò dispusitivu."
-        - heading: "Nudda terza parti"
-          body: "Lu situ nun càrrica caràttiri, script o mmàggini di àutri server. Nun ci sunnu cunti, accessi o mòduli unni hâ méttiri dati pirsunali."
-        - heading: "Fonti dî dumanni"
-          body: "Li dumanni e li risposti vènunu dû catàlugu ufficiali “Leben in Deutschland” di l'Ufficiu Fidirali pi la Migrazzioni e li Rifuggiati (BAMF). Stu sirvizziu nun è gistutu dû BAMF."
-        - heading: "Li tò diritti"
-          body: "Hai lu dirittu d'accèdiri, currèggiri, cancillari e limitari lu trattamentu dî tò dati, e di fari reclamu a n'auturità pi la prutizzioni dî dati. Siccomu nun si sàrvanu dati supra di tìa comu pirsuna, di sòlitu nun c'è nenti di cumunicari."
-      contact_heading: "Pirsuna rispunsàbbili"
-      contact_missing: "Nun fu misu nuddu nnirizzu di cuntattu pi sta installazzioni."
   questions:
     home:
       title: "Principiu"

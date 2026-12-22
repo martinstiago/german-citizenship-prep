@@ -36,7 +36,6 @@
     source_code: "Source code (lisensya ning MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Malayang kasangkapan a pamagsanê. E ya kayabe, e de pepalakad, e de sinuri o inaprubaran ning Federal Office for Migration and Refugees (BAMF). Ing BAMF ing maki karapatan king anggang kutang, pakibat at larawan ning katalogo a “Leben in Deutschland”. Alang garantiya; ing opisyal mung pagsusulit ing mabilang."
   areas:
     democracy: "Pamibie king demokrasya"
     history: "Amlat at pananagutan"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, aldo-aldo a bie at pamagkayabe"
     religion: "Relihiyon, pista at kultura"
     landeskunde: "Deng kutang tungkul king estado"
-  pages:
-    privacy:
-      title: "Pribasidad"
-      heading: "Patakaran king pribasidad"
-      intro: "Keng makuyad: ing app at website a ini e la magtipun personal a datos, e la magpakit anunsyu at e la gagamit serbisyu a analytics o tracking."
-      sections:
-        - heading: "Nanung malyari potang buklatan me ing bulung"
-          body: "Potang buklatan me ing bulung, kailangan nang ipadala ning gamit mu ing IP address na, ing address a pinaniawad at ing klasi ning browser king server. Isulat na ne ning server king log ba lang akit deng mali at masabat ing pamang-abusu. E ya misasama king aliwang datos at e ya mibibie king aliwang tau."
-        - heading: "Cookies at lokal a datos"
-          body: "Ing session cookie a kailangan teknikal tatandanan na ing pinili mung estado at ing progresu ning kasalungsungan a pagsusulit a pamagsanê, ba yang gumana; maupus ya potang isara me ing browser. Nung mamili kang amanu, ing kadua cookie tatandanan na ita king metung a banua. Alang cookie a mangilala keka bilang tau. E la misisinup deng pakibat mu king pamagsanê. Ba lang magamit agyang offline deng bulung a dinalo mu, sisinupan na la ning browser king sarili nang cache, a manatili king gamit mu."
-        - heading: "Alang aliwang partidu"
-          body: "E ya magkarga ing site font, script o larawan ibat king aliwang server. Alang account, alang sign-in at alang pormas nung nu kailangan mung ibili ing personal a impormasyon."
-        - heading: "Ibatan da reng kutang"
-          body: "Deng kutang at pakibat ibat la king opisyal a katalogo da reng kutang a “Leben in Deutschland” ning Federal Office for Migration and Refugees (BAMF). E ne pepalakad ning BAMF ing serbisyung ini."
-        - heading: "Deng karapatan mu"
-          body: "Atin kang karapatan a akit, itama, buran at limitan ing pamaggamit king datos mu, at magreklamo king opisina ning proteksyon ning datos. Uling alang datos tungkul keka bilang tau a misisinup, karaniwan alang agyang nanung dapat ipakit."
-      contact_heading: "Taung maki pananagutan"
-      contact_missing: "Alang address a pakibalitan a mibili para king instalasyon a ini."
   questions:
     home:
       title: "Umpisa"

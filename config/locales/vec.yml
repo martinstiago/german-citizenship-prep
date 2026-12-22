@@ -36,7 +36,6 @@
     source_code: "Còdexe sorjente (łisensa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Strumento de ezèrsisio indipendente. No el xe ligà a l’Ufisio Federałe par ła Migrasion e i Rifujài (BAMF) e no el xe mìa jestìo, controłà o aprovà da eło. El BAMF el ga tuti i diriti su łe domande, łe risposte e łe imàjini del catàlogo “Leben in Deutschland”. Nesuna garansia; conta soło el test ufisiałe."
   areas:
     democracy: "Vìvare inte na democrasia"
     history: "Storia e responsabiłità"
@@ -55,24 +54,6 @@
     gesellschaft: "Fameja, vita de tuti i dì e convivensa"
     religion: "Rełijon, feste e cultura"
     landeskunde: "Domande sul stato federałe"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Informativa su ła privasi"
-      intro: "In poche paroe: sta app e sto sito no i ingruma dati parsonałi, no i mostra publisità e no i dòpara servisi de anàlisi o tracamento."
-      sections:
-        - heading: "Cosa che suçede co te verzi na pàjina"
-          body: "Co te verzi na pàjina, el to aparechio el manda par forsa al server l’indiriso IP, l’indiriso domandà e el tipo de navigadore. El server el scrive sti dati inte un rejistro par catar erori e fermar abuxi. No i vien mìa unìi co altri dati e no i vien dati a tersi."
-        - heading: "Cookie e dati łocałi"
-          body: "Un cookie de sesion tecnicamente nesesàrio el se ricorda el stato federałe che te ghè sernìo e l’avansamento del test de prova; el scade co te sari el navigadore. Se te sernisi na łéngua, un secondo cookie el se ricorda ła sielta par un ano. Nisun dei do no el te identìfica. Łe to risposte de ezèrsisio no łe vien salvàe. Par èsar disponìbiłi fora linea, el navigadore el tien łe pàjine vixitàe inte ła so cache, che ła resta sul to aparechio."
-        - heading: "Nesun terso"
-          body: "El sito no el carga caràtari, script o imàjini da altri server. No ghe xe account, aceso o mòduli indove meter dati parsonałi."
-        - heading: "Fonte de łe domande"
-          body: "Łe domande e łe risposte łe vien dal catàlogo ufisiałe “Leben in Deutschland” de l’Ufisio Federałe par ła Migrasion e i Rifujài (BAMF). Sto servisio no el xe jestìo dal BAMF."
-        - heading: "I to diriti"
-          body: "Te ghè el dirito de acèdar, corèjar, scancełar e łimitar el tratamento dei to dati, e de far reclamo a un’autorità par ła protesion dei dati. Dato che no vien salvà dati su de ti, de sòłito no ghe xe gnente da comunicar."
-      contact_heading: "Responsàbiłe"
-      contact_missing: "Par sta instałasion no xe stà indicà un indiriso de contato."
   questions:
     home:
       title: "Inisio"

@@ -36,7 +36,6 @@
     source_code: "Koda çavkanî (Lîsansa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Amûreke fêrkariyê ya serbixwe. Bi Ofîsa Federal a Koçberî û Penaberan (BAMF) re ne girêdayî ye, ji aliyê wê ve nayê birêvebirin, nehatiye kontrolkirin û nehatiye pejirandin. Hemû mafên pirs, bersiv û wêneyên kataloga “Leben in Deutschland” yên BAMF in. Tu garantî tune; tenê testa fermî derbas dibe."
   areas:
     democracy: "Jiyana di demokrasiyê de"
     history: "Dîrok û berpirsiyarî"
@@ -55,24 +54,6 @@
     gesellschaft: "Malbat, jiyana rojane û bihevrejiyîn"
     religion: "Ol, cejn û çand"
     landeskunde: "Pirsên eyaleta federal"
-  pages:
-    privacy:
-      title: "Nepenî"
-      heading: "Siyaseta nepeniyê"
-      intro: "Bi kurtasî: ev sepan û malper daneyên kesane nacivîne, reklaman nîşan nade û tu xizmeta analîz an şopandinê bi kar nayne."
-      sections:
-          - heading: "Dema hûn rûpelekê vedikin çi dibe"
-            body: "Dema hûn rûpelekê vedikin, cîhaza we neçar navnîşana xwe ya IP, navnîşana xwestî û cureya gerokê dişîne serverê. Server van di tomara xebatê de dinivîse da ku çewtiyan bibîne û li dijî bikaranîna xerab bisekine. Ew bi daneyên din re nayên yekkirin û nadin aliyên sêyem."
-          - heading: "Cookie û daneyên herêmî"
-            body: "Cookieyeke rûniştinê ya ku ji aliyê teknîkî ve pêwîst e, eyaleta federal a ku we hilbijartiye û pêşketina testa ceribandinê ya niha tîne bîra xwe, da ku test bixebite; dema hûn gerokê digirin ew diqede. Ger hûn zimanekî hilbijêrin, cookieyeke duyem vê hilbijartinê salekê tîne bîra xwe. Tu cookie we bi kesane nas nake. Bersivên we yên fêrkariyê nayên tomarkirin. Ji bo ku rûpelên hatine dîtin bêyî înternetê jî hebin, gerok wan di kaşa xwe de diparêze, ku li cîhaza we dimîne."
-          - heading: "Aliyên sêyem tune"
-            body: "Malper ji serverên din font, skrîpt an wêne bar nake. Hesab, têketin û formên ku divê hûn tê de agahiyên kesane binivîsin tune ne."
-          - heading: "Çavkaniya pirsan"
-            body: "Pirs û bersiv ji kataloga fermî “Leben in Deutschland” a Ofîsa Federal a Koçberî û Penaberan (BAMF) tên. Ev xizmet ji aliyê BAMF ve nayê birêvebirin."
-          - heading: "Mafên we"
-            body: "Mafê we heye ku hûn bigihîjin daneyên xwe, wan rast bikin, jê bibin û pêvajoya wan sînordar bikin, û gilî li ber rayedarên parastina daneyan bikin. Ji ber ku tu dane li ser we wek kes nayên tomarkirin, bi gelemperî tiştek tune ku were dayîn."
-      contact_heading: "Kesê berpirsiyar"
-      contact_missing: "Ji bo vê sazkirinê tu navnîşana têkiliyê nehatiye danîn."
   questions:
     home:
       title: "Destpêk"

@@ -36,7 +36,6 @@
     source_code: "Código (licencia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Tobi si herramienta para guisiidiluʼ. Qué nápani ni ñuu né Oficina Federal de Migración y Refugiados (BAMF), cadi laacabe runi ni dxiiñaʼ, biiyacabe ni ni udiicabe conseju ni. BAMF napa irá derechu guirá ca guendarinabadiidxaʼ, guendaricabi né ca bandaʼ stiʼ “Leben in Deutschland”. Gastiʼ garantía; prueba oficial si risaca."
   areas:
     democracy: "Guendanabani lu democracia"
     history: "Historia né dxiiñaʼ naquiiñeʼ guni"
@@ -55,24 +54,6 @@
     gesellschaft: "Familia, guendanabani guiráʼ dxi né guibáni tobi si"
     religion: "Religión, saa né costumbre"
     landeskunde: "Guendarinabadiidxaʼ de estado"
-  pages:
-    privacy:
-      title: "Ni nagaʼchiʼ"
-      heading: "Ley stiʼ ni nagaʼchiʼ"
-      intro: "Huaxiéʼ si: aplicación né sitio riʼ qué ritopacaʼ datu stiluʼ, qué rusihuinnicaʼ anuncio ne qué riquiiñecaʼ servicio para guinándacaʼ lii."
-      sections:
-        - heading: "Xi rizaaca ora guxeleluʼ ti página"
-          body: "Ora guxeleluʼ ti página, aparatu stiluʼ rusendaʼ dirección IP, dirección ni binabaluʼ né clase navegador lu servidor. Servidor rucaa ni para guidxela errores né gapa. Qué riuu né xcaadxi datu ne qué ridii ni xcaadxi binni."
-        - heading: "Cookie né datu lu aparatu"
-          body: "Ti cookie naquiiñeʼ rietenalaʼdxiʼ estado gulíluʼ né paraa nuuluʼ lu prueba; riluxe ora guseguluʼ navegador. Pa guiliʼluʼ ti diidxaʼ, xcaadxi cookie rietenalaʼdxiʼ ni ti iza. Ni tobi qué runibiáʼ lii. Ca guendaricabi stiluʼ qué rapa ca ni. Para gúʼyaluʼ ca página sin internet, navegador rapa laacaʼ lu aparatu stiluʼ."
-        - heading: "Gastiʼ xcaadxi binni"
-          body: "Sitio riʼ qué riquiiñeʼ letra, script ni bandaʼ de xcaadxi servidor. Gastiʼ cuenta, ni formulario para gucaaluʼ datu stiluʼ."
-        - heading: "De paraa zeeda ca guendarinabadiidxaʼ"
-          body: "Ca guendarinabadiidxaʼ né guendaricabi zeedacaʼ de catálogo oficial “Leben in Deutschland” stiʼ BAMF. Cadi BAMF runi dxiiñaʼ riʼ."
-        - heading: "Ca derechu stiluʼ"
-          body: "Napuʼ derechu gúʼyaluʼ, gucheluʼ chaahui, gusuhuiluʼ né gucueezaluʼ uso stiʼ ca datu stiluʼ, ne gusaba queja lu autoridad. Como qué rapacabe datu de lii, casi gastiʼ nuu para gúʼyaluʼ."
-      contact_heading: "Binni napa dxiiñaʼ riʼ"
-      contact_missing: "Qué gudiʼcabe dirección para guiníʼnecabe."
   questions:
     home:
       title: "Guizulú"

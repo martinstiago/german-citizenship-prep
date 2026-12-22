@@ -59,7 +59,7 @@
     privacy:
       title: "Confidențialitate"
       heading: "Politica de confidențialitate"
-      intro: "Pe scurt: această aplicație și acest site nu colectează date personale, nu afișează reclame și nu folosesc servicii de analiză sau urmărire."
+      intro: "Pe scurt: această aplicație și acest site nu afișează reclame, nu folosesc servicii de analiză sau urmărire și nu necesită un cont. Serverul înregistrează doar date tehnice, descrise mai jos."
       sections:
         - heading: "Ce se întâmplă când deschideți o pagină"
           body: "Când deschideți o pagină, dispozitivul trimite în mod necesar serverului adresa IP, adresa solicitată și tipul de browser. Serverul le scrie într-un jurnal de funcționare pentru a găsi erori și a preveni abuzurile. Ele nu sunt combinate cu alte date și nu sunt transmise terților."
@@ -70,7 +70,7 @@
         - heading: "Sursa întrebărilor"
           body: "Întrebările și răspunsurile provin din catalogul oficial “Leben in Deutschland” al Oficiului Federal pentru Migrație și Refugiați (BAMF). Acest serviciu nu este operat de BAMF."
         - heading: "Drepturile dvs."
-          body: "Aveți dreptul de acces, rectificare, ștergere și restricționare a prelucrării datelor dvs. și dreptul de a depune o plângere la o autoritate pentru protecția datelor. Deoarece nu se stochează date despre dvs. ca persoană, de obicei nu există nimic de comunicat."
+          body: "Aveți dreptul de a accesa, corecta, șterge și restricționa prelucrarea datelor dumneavoastră și de a depune o plângere la o autoritate pentru protecția datelor. În afară de jurnalul serverului descris mai sus, nu se stochează nimic despre dumneavoastră, deci de obicei sunt puține de comunicat."
       contact_heading: "Persoana responsabilă"
       contact_missing: "Nu a fost setată nicio adresă de contact pentru această instalare."
   questions:

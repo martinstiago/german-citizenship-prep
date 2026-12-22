@@ -36,7 +36,6 @@
     source_code: "Cód foinseach (Ceadúnas MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Uirlis chleachtaidh neamhspleách. Níl baint aici leis an Oifig Fheidearálach um Imirce agus Dídeanaithe (BAMF), agus ní hé BAMF a fheidhmíonn, a athbhreithníonn ná a fhormhuiníonn í. Is le BAMF na cearta uile ar cheisteanna, freagraí agus íomhánna na catalóige “Leben in Deutschland”. Gan bharántas; ní chomhairtear ach an triail oifigiúil."
   areas:
     democracy: "Maireachtáil i ndaonlathas"
     history: "Stair agus freagracht"
@@ -55,24 +54,6 @@
     gesellschaft: "Teaghlach, an saol laethúil agus comhchónaí"
     religion: "Reiligiún, laethanta saoire agus cultúr"
     landeskunde: "Ceisteanna faoin stát feidearálach"
-  pages:
-    privacy:
-      title: "Príobháideachas"
-      heading: "Beartas príobháideachais"
-      intro: "Go hachomair: ní bhailíonn an aip agus an suíomh seo aon sonraí pearsanta, ní thaispeánann siad fógraí agus ní úsáideann siad seirbhísí anailíse ná rianaithe."
-      sections:
-        - heading: "Cad a tharlaíonn nuair a osclaíonn tú leathanach"
-          body: "Nuair a osclaíonn tú leathanach, ní mór do do ghléas a sheoladh IP, an seoladh a iarradh agus cineál an bhrabhsálaí a sheoladh chuig an bhfreastalaí. Scríobhann an freastalaí é sin i logchomhad oibríochtúil chun earráidí a aimsiú agus mí-úsáid a chosc. Ní chomhcheanglaítear é le sonraí eile agus ní thugtar do thríú páirtithe é."
-        - heading: "Fianáin agus sonraí áitiúla"
-          body: "Cuimhníonn fianán seisiúin atá riachtanach go teicniúil ar an stát feidearálach a roghnaigh tú agus ar do dhul chun cinn sa triail chleachtaidh reatha, ionas go n-oibreoidh sí; éagann sé nuair a dhúnann tú an brabhsálaí. Má roghnaíonn tú teanga, cuimhníonn an dara fianán ar an rogha sin ar feadh bliana. Ní aithníonn ceachtar fianán tú go pearsanta. Ní stóráiltear do fhreagraí cleachtaidh. Ionas go mbeidh leathanaigh ar thug tú cuairt orthu ar fáil as líne freisin, coinníonn an brabhsálaí iad ina thaisce féin, a fhanann ar do ghléas."
-        - heading: "Gan tríú páirtithe"
-          body: "Ní lódálann an suíomh clónna, scripteanna ná íomhánna ó fhreastalaithe eile. Níl aon chuntais, aon logáil isteach ná aon fhoirmeacha ina gcaithfidh tú faisnéis phearsanta a iontráil."
-        - heading: "Foinse na gceisteanna"
-          body: "Tagann na ceisteanna agus na freagraí ó chatalóg oifigiúil ceisteanna “Leben in Deutschland” na hOifige Feidearálaí um Imirce agus Dídeanaithe (BAMF). Ní hé BAMF a fheidhmíonn an tseirbhís seo."
-        - heading: "Do chearta"
-          body: "Tá sé de cheart agat rochtain a fháil ar do shonraí, iad a cheartú, a scriosadh agus a bpróiseáil a shrianadh, agus gearán a dhéanamh le húdarás cosanta sonraí. Ós rud é nach stóráiltear aon sonraí fútsa mar dhuine, de ghnáth níl aon rud le nochtadh."
-      contact_heading: "An duine atá freagrach"
-      contact_missing: "Níor socraíodh seoladh teagmhála don suiteáil seo."
   questions:
     home:
       title: "Tús"

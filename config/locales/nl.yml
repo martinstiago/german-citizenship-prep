@@ -59,7 +59,7 @@
     privacy:
       title: "Privacy"
       heading: "Privacyverklaring"
-      intro: "Kort gezegd: deze app en website verzamelen geen persoonsgegevens, tonen geen advertenties en gebruiken geen analyse- of trackingdiensten."
+      intro: "Kort gezegd: deze app en website tonen geen advertenties, gebruiken geen analyse- of trackingdiensten en vereisen geen account. De server legt alleen technische gegevens vast, die hieronder worden beschreven."
       sections:
         - heading: "Wat er gebeurt als je een pagina opent"
           body: "Als je een pagina opent, stuurt je apparaat noodzakelijkerwijs het IP-adres, het opgevraagde adres en het browsertype naar de server. De server schrijft dit in een operationeel logboek om fouten te vinden en misbruik af te weren. Het wordt niet met andere gegevens gecombineerd en niet aan derden doorgegeven."
@@ -70,7 +70,7 @@
         - heading: "Bron van de vragen"
           body: "De vragen en antwoorden komen uit de officiële vragencatalogus “Leben in Deutschland” van het Duitse Federale Bureau voor Migratie en Vluchtelingen (BAMF). Deze dienst wordt niet door het BAMF beheerd."
         - heading: "Je rechten"
-          body: "Je hebt recht op inzage, correctie, verwijdering en beperking van de verwerking van je gegevens, en je kunt een klacht indienen bij een toezichthouder voor gegevensbescherming. Omdat er geen gegevens over jou als persoon worden opgeslagen, valt er meestal niets te verstrekken."
+          body: "Je hebt het recht op inzage, correctie, verwijdering en beperking van de verwerking van je gegevens, en om een klacht in te dienen bij een toezichthouder voor gegevensbescherming. Afgezien van het hierboven beschreven serverlogboek wordt er niets over je opgeslagen, dus is er meestal weinig mee te delen."
       contact_heading: "Verantwoordelijke"
       contact_missing: "Voor deze installatie is geen contactadres ingesteld."
   questions:

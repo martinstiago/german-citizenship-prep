@@ -36,7 +36,6 @@
     source_code: "Programos kodas (MIT licencija)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nepriklausoma mokymosi priemonė. Ji nėra susijusi su Federaline migracijos ir pabėgėlių tarnyba (BAMF), BAMF jos nevaldo, netikrino ir nepatvirtino. Visos teisės į katalogo “Leben in Deutschland” klausimus, atsakymus ir paveikslėlius priklauso BAMF. Jokios garantijos; galioja tik oficialus testas."
   areas:
     democracy: "Gyvenimas demokratijoje"
     history: "Istorija ir atsakomybė"
@@ -55,24 +54,6 @@
     gesellschaft: "Šeima, kasdienybė ir bendras gyvenimas"
     religion: "Religija, šventės ir kultūra"
     landeskunde: "Federalinės žemės klausimai"
-  pages:
-    privacy:
-      title: "Privatumas"
-      heading: "Privatumo politika"
-      intro: "Trumpai: ši programėlė ir svetainė nerenka asmens duomenų, nerodo reklamos ir nenaudoja analizės ar sekimo paslaugų."
-      sections:
-        - heading: "Kas vyksta atveriant puslapį"
-          body: "Atveriant puslapį jūsų įrenginys neišvengiamai nusiunčia serveriui savo IP adresą, prašomą adresą ir naršyklės tipą. Serveris tai įrašo į darbinį žurnalą, kad būtų galima rasti klaidas ir apsisaugoti nuo piktnaudžiavimo. Šie duomenys nėra siejami su kitais duomenimis ir neperduodami trečiosioms šalims."
-        - heading: "Slapukai ir vietiniai duomenys"
-          body: "Techniškai būtinas seanso slapukas įsimena pasirinktą federalinę žemę ir vykdomo bandomojo testo eigą, kad testas veiktų; jis nustoja galioti uždarius naršyklę. Jei pasirenkate kalbą, antras slapukas vienus metus įsimena šį pasirinkimą. Nė vienas slapukas neidentifikuoja jūsų asmeniškai. Jūsų mokymosi atsakymai nesaugomi. Kad aplankyti puslapiai būtų pasiekiami ir neprisijungus, naršyklė juos laiko savo podėlyje, kuris lieka jūsų įrenginyje."
-        - heading: "Jokių trečiųjų šalių"
-          body: "Svetainė neįkelia šriftų, scenarijų ar paveikslėlių iš kitų serverių. Nėra paskyrų, prisijungimo ar formų, kuriose reikėtų nurodyti asmens duomenis."
-        - heading: "Klausimų šaltinis"
-          body: "Klausimai ir atsakymai paimti iš oficialaus Federalinės migracijos ir pabėgėlių tarnybos (BAMF) klausimų katalogo “Leben in Deutschland”. Šios paslaugos BAMF nevaldo."
-        - heading: "Jūsų teisės"
-          body: "Turite teisę susipažinti su savo duomenimis, juos ištaisyti, ištrinti ir apriboti jų tvarkymą, taip pat pateikti skundą duomenų apsaugos priežiūros institucijai. Kadangi duomenys apie jus kaip asmenį nesaugomi, paprastai nėra ką pateikti."
-      contact_heading: "Atsakingas asmuo"
-      contact_missing: "Šiam diegimui kontaktinis adresas nenurodytas."
   questions:
     home:
       title: "Pradžia"

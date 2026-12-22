@@ -36,7 +36,6 @@
     source_code: "Koodii maddaa (Hayyama MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Meeshaa shaakalaa walabaa. Waajjira Federaalaa Godaansaa fi Baqattootaa (BAMF) wajjin hidhata hin qabu, isaanis hin bulchan, hin sakatta'an, hin raggaasisan. Mirgi gaaffilee, deebiiwwanii fi suuraawwan kataaloogii “Leben in Deutschland” hundi kan BAMF ti. Wabiin hin jiru; qormaata seera qabeessa qofatu lakkaa'ama."
   areas:
     democracy: "Dimookiraasii keessa jiraachuu"
     history: "Seenaa fi itti gaafatamummaa"
@@ -55,24 +54,6 @@
     gesellschaft: "Maatii, jireenya guyyaa guyyaa fi waliin jiraachuu"
     religion: "Amantii, ayyaanota fi aadaa"
     landeskunde: "Gaaffilee kutaa federaalaa"
-  pages:
-    privacy:
-      title: "Iccitii"
-      heading: "Imaammata iccitii"
-      intro: "Gabaabumatti: appiin fi marsariitiin kun daataa dhuunfaa hin sassaaban, beeksisa hin agarsiisan, tajaajila xiinxalaa yookiin hordoffiis hin fayyadaman."
-      sections:
-        - heading: "Yeroo fuula bantan maaltu ta'a"
-          body: "Yeroo fuula bantan meeshaan keessan teessoo IP, teessoo gaafatamee fi gosa biraawzarii dirqamaan sarvaritti erga. Sarvariin dogoggora barbaaduu fi miidhaa ittisuuf galmee hojiitti barreessa. Daataa biraa wajjin hin makamu, qaama sadaffaafis hin kennamu."
-        - heading: "Kuukii fi daataa naannoo"
-          body: "Kuukiin yeroo turtii teeknikaan barbaachisu kutaa federaalaa filattanii fi adeemsa qormaata yaalii ammaa akka hojjetuuf yaadata; yeroo biraawzarii cuftan ni dhumata. Afaan yoo filattan, kuukiin lammaffaan filannoo sana waggaa tokkoof yaadata. Kuukiin lamaan keessaa tokkollee dhuunfaatti isin hin adda baasu. Deebiiwwan shaakalaa keessan hin kuufaman. Fuulonni ilaalaman toora alattis akka argaman biraawzariin kuusaa mataa isaa keessa kaa'a, kuni meeshaa keessan irra tura."
-        - heading: "Qaamni sadaffaan hin jiru"
-          body: "Marsariitiin kun sarvaroota biraa irraa fontii, iskiriptii yookiin suuraa hin fe'u. Herregni, seensi yookiin unkaan odeeffannoo dhuunfaa itti galchitan hin jiru."
-        - heading: "Madda gaaffilee"
-          body: "Gaaffilee fi deebiiwwan kataaloogii gaaffilee seera qabeessa “Leben in Deutschland” kan Waajjira Federaalaa Godaansaa fi Baqattootaa (BAMF) irraa dhufan. Tajaajilli kun BAMF'n hin bulfamu."
-        - heading: "Mirgoota keessan"
-          body: "Daataa keessan ilaaluu, sirreessuu, haquu fi adeemsa isaa daangessuu, akkasumas abbaa taayitaa eegumsa daataatti iyyachuuf mirga qabdu. Waa'een keessan akka namaatti waan hin kuufamneef, yeroo baay'ee wanti ibsamu hin jiru."
-      contact_heading: "Nama itti gaafatamaa"
-      contact_missing: "Fe'iinsa kanaaf teessoon quunnamtii hin kaa'amne."
   questions:
     home:
       title: "Jalqaba"

@@ -36,7 +36,6 @@
     source_code: "Gáldokoda (MIT-liseansa)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Sorjjasmeahttun hárjehallanreaidu. Dat ii gula Sisafárrema ja báhtareddjiid lihttodoaimmahahkii (BAMF), ii ge doaimmahahkii jođit, dárkkis dahje dohkkehuvvo dan bokte. BAMF oamasta buot rivttiid katalogga “Leben in Deutschland” gažaldagaide, vástádusaide ja govaide. Ii makkárge dáhkádus; dušše virggálaš geahččaleapmi gusto."
   areas:
     democracy: "Eallin demokratias"
     history: "Historjá ja ovddasvástádus"
@@ -55,24 +54,6 @@
     gesellschaft: "Bearaš, árgabeaivi ja ovttaseallin"
     religion: "Oskkoldat, ávvudeamit ja kultuvra"
     landeskunde: "Gažaldagat oassestáhta birra"
-  pages:
-    privacy:
-      title: "Persovdnasuodjalus"
-      heading: "Persovdnasuodjalanjulggaštus"
-      intro: "Oanehaččat: dát prográmma ja neahttasiidu eaba čohkke persovdnadieđuid, eaba čájet máinnusin ja eaba geavat analyse- dahje čuovvunbálvalusaid."
-      sections:
-        - heading: "Mii dáhpáhuvvá go rabat siiddu"
-          body: "Go rabat siiddu, de du ovttadat sádde fertet serverii IP-čujuhusa, bivdojuvvon čujuhusa ja fierpmádatlogana šlájaid. Server čállá daid doaibmalogii gávnnahit meattáhusaid ja hehttet boasttuatnuma. Dat ii ovttastahttojuvvo eará dieđuiguin ii ge addojuvvo earáide."
-        - heading: "Diehtočoahkkagat ja báikkálaš dieđut"
-          body: "Teknihkalaččat dárbbašlaš sešuvdna-diehtočoahkki muitá du válljen oassestáhta ja dálá geahččaleami ovdáneami, vai dat doaibmá; dat nohká go giddet fierpmádatlogana. Jus válljet giela, de nubbi diehtočoahkki muitá dan jagi. Goabbáge ii dovdda du persovnnalaččat. Du hárjehallanvástádusat eai vurkejuvvo. Vai geahčaduvvon siiddut gávdnojit maiddái fierpmi haga, de fierpmádatlohkan vurke daid iežas gaskarádjui, mii bissu du ovttadagas."
-        - heading: "Ii goalmmát oassebealli"
-          body: "Neahttasiidu ii viečča fonttaid, skriptaid dahje govaid eará serveriin. Eai leat kontot, sisačáliheapmi eai ge skovit gosa ferte čállit persovdnadieđuid."
-        - heading: "Gažaldagaid gáldu"
-          body: "Gažaldagat ja vástádusat bohtet Sisafárrema ja báhtareddjiid lihttodoaimmahaga (BAMF) virggálaš kataloggas “Leben in Deutschland”. BAMF ii jođit dán bálvalusa."
-        - heading: "Du vuoigatvuođat"
-          body: "Dus lea vuoigatvuohta oaidnit, divvut, sihkkut ja ráddjet iežat dieđuid gieđahallama, ja váidalit diehtosuodjalaneiseváldái. Go eai vurkejuvvo dieđut du birra olmmožin, de dábálaččat ii leat mihkkege almmuhit."
-      contact_heading: "Ovddasvástideaddji olmmoš"
-      contact_missing: "Dán sajáiduhttimii ii leat biddjon oktavuohtačujuhus."
   questions:
     home:
       title: "Álgu"

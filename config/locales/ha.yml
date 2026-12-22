@@ -36,7 +36,6 @@
     source_code: "Lambar tushe (lasisin MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kayan atisaye mai zaman kansa. Ba shi da alaƙa da Ofishin Tarayya na Hijira da 'Yan Gudun Hijira (BAMF), kuma ba su ne suke gudanar da shi, dubawa ko amincewa da shi ba. BAMF ne ke da duk haƙƙin tambayoyi, amsoshi da hotunan kundin “Leben in Deutschland”. Babu garanti; jarrabawar hukuma kaɗai ce ke da muhimmanci."
   areas:
     democracy: "Rayuwa a dimokuraɗiyya"
     history: "Tarihi da alhaki"
@@ -55,24 +54,6 @@
     gesellschaft: "Iyali, rayuwar yau da kullum da zaman tare"
     religion: "Addini, bukukuwa da al'adu"
     landeskunde: "Tambayoyi game da jihar tarayya"
-  pages:
-    privacy:
-      title: "Sirri"
-      heading: "Manufar sirri"
-      intro: "A takaice: wannan manhaja da shafin yanar gizo ba sa tattara bayanan sirri, ba sa nuna tallace-tallace kuma ba sa amfani da sabis na nazari ko bin diddigi."
-      sections:
-        - heading: "Abin da ke faruwa idan ka buɗe shafi"
-          body: "Idan ka buɗe shafi, dole ne na'urarka ta aika adireshinta na IP, adireshin da aka nema da nau'in burauza zuwa sabar. Sabar tana rubuta wannan a cikin rajistar aiki don gano kurakurai da hana cin zarafi. Ba a haɗa shi da wasu bayanai kuma ba a ba wa wani ɓangare na uku."
-        - heading: "Kukis da bayanan gida"
-          body: "Kuki na zaman aiki da ake buƙata a fasaha yana tuna jihar da ka zaɓa da ci gaban jarrabawar gwaji ta yanzu, don ta yi aiki; yana ƙarewa idan ka rufe burauza. Idan ka zaɓi harshe, kuki na biyu yana tuna zaɓin na shekara ɗaya. Babu ɗayansu da ke gane ka da kanka. Ba a adana amsoshin atisayenka. Don shafukan da ka ziyarta su samu ko ba intanet, burauza tana ajiye su a ma'ajiyarta, wadda take kan na'urarka."
-        - heading: "Babu ɓangare na uku"
-          body: "Shafin ba ya loda rubutu, rubutun shirye-shirye ko hotuna daga wasu sabobi. Babu asusu, babu shiga, kuma babu fom da za ka cika bayanan sirri."
-        - heading: "Tushen tambayoyin"
-          body: "Tambayoyi da amsoshi sun fito ne daga kundin tambayoyin hukuma “Leben in Deutschland” na Ofishin Tarayya na Hijira da 'Yan Gudun Hijira (BAMF). Ba BAMF ne ke gudanar da wannan sabis ba."
-        - heading: "Haƙƙoƙinka"
-          body: "Kana da haƙƙin ganin bayananka, gyara su, share su da taƙaita sarrafa su, da kai ƙara ga hukumar kare bayanai. Tunda ba a adana wani bayani game da kai a matsayin mutum ba, yawanci babu abin da za a bayyana."
-      contact_heading: "Mai alhaki"
-      contact_missing: "Ba a saita adireshin tuntuɓa ga wannan shigarwa ba."
   questions:
     home:
       title: "Farko"

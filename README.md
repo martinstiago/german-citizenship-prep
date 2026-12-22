@@ -37,8 +37,9 @@ Use it in any browser, or install an app (all free; none of them is on an offici
 - **Probetest**: a mock test of 33 questions (30 general + 3 for your Bundesland), result shown at the end.
 - **Keyboard**: `1`-`4` choose an answer, `Enter` checks it, arrow keys move between questions.
 - **Dark mode** that follows your system and can be toggled.
-- **Languages**: the interface follows your browser or device language, and can be changed at the bottom of each page.
+- **Languages**: the interface follows your browser or device language, and can be changed with the globe button at the top of each page.
   Translations are machine-made and unreviewed apart from English and German; corrections are welcome.
+  The privacy notice and disclaimer are shown in English where a translation has not been read through.
 - **Installable and offline-capable (PWA)**: pages you have visited keep working without a connection. Browsers only
   offer installation over HTTPS (or on localhost).
 - **Works without JavaScript**: Turbo and Stimulus are progressive enhancement only.

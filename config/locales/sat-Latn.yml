@@ -36,7 +36,6 @@
     source_code: "mul koḍ (MIT laysens)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "apnar ɔbhyas saman. nɔwa dɔ pɔrbas ar sɔrɔnarthi sɔṅghiyɔ ɔphis (BAMF) saw̃ baṅ jɔṛaw menag-a, uni daray baṅ calawɔg-a, baṅ ñel ar baṅ manaw akana. “Leben in Deutschland” tạlkạ renag' kukli, tela ar citạr renag' jɔtɔ ạydạri BAMF renag' kana. jahan garenṭi bạnug-a; khạli sɔrkari biniḍ ge lekhag-a."
   areas:
     democracy: "loktantrɔ re jiyɔn"
     history: "nagam ar dayitɔ"
@@ -55,24 +54,6 @@
     gesellschaft: "gharɔ̃j, dinạm jiyɔn ar mid' te tahen"
     religion: "dhɔrɔm, pɔrɔb ar lakcar"
     landeskunde: "pɔnɔt babɔt kukli"
-  pages:
-    privacy:
-      title: "nijerag' gɔpɔn"
-      heading: "gɔpɔn niti"
-      intro: "khaṭɔ te: nɔwa ep ar websayiṭ nijerag' tathyɔ baṅ jawraya, biggapɔn baṅ udug-a ar bislesɔn se panja seba baṅ bebhara."
-      sections:
-        - heading: "sahṭa jhij' ɔktɔ ced' huyug-a"
-          body: "am sahṭa em jhij' khan, amag' sadhɔn IP ṭhikạna, kɔy akan ṭhikạna ar braujɔr prɔkar sɔrbhɔr re kul-a. sɔrbhɔr bhul pante ar bạṛij' bebhar akɔṭ lạgid' nɔwa lɔg' re ɔla. nɔwa eṭag' tathyɔ saw̃ baṅ mesag-a ar eṭag' hɔṛ baṅ emɔg-a."
-        - heading: "kuki ar lɔkal tathyɔ"
-          body: "ṭeknikal lạktiyan sesɔn kuki amag' bachaw pɔnɔt ar nitɔgag' ɔbhyas biniḍ renag' lahanti disạ dɔhɔya; braujɔr bɔndɔ lekhan mucạdɔg-a. pạrsi em bachaw khan, dɔsar kuki mid' serma disạ dɔhɔya. jahan kuki am baṅ cinhạw meya. ɔbhyas tela baṅ sãcawɔg-a. ñel akan sahṭa ɔphlayin hɔ̃ ñamɔg' lạgid' braujɔr ajag' kes re dɔhɔya, ɔna amag' sadhɔn rege tahena."
-        - heading: "eṭag' hɔṛ bạnug' kɔwa"
-          body: "sayiṭ eṭag' sɔrbhɔr khɔn phɔnṭ, skripṭ se citạr baṅ ladeya. ekawunṭ, bɔlɔn se nijerag' tathyɔ ɔl phɔrm bạnug-a."
-        - heading: "kukli renag' jhɔrna"
-          body: "kukli ar tela pɔrbas ar sɔrɔnarthi sɔṅghiyɔ ɔphis (BAMF) renag' sɔrkari tạlkạ “Leben in Deutschland” khɔn hijug' kana. nɔwa seba BAMF baṅ calaw-a."
-        - heading: "amag' ạydạri"
-          body: "amag' tathyɔ ñel, sɔ̃dhrɔ, meṭaw ar bebhar simạ, ar tathyɔ rukhiyạ gaw̃ta ṭhen nalis renag' ạydạri menag' tama. am babɔt jahan tathyɔ baṅ dɔhɔg' khạtir, sadharɔn te lạy lạgid' ced' hɔ̃ bạnug-a."
-      contact_heading: "dayitɔ hɔṛ"
-      contact_missing: "nɔwa bɔhal lạgid' jɔgajɔg ṭhikạna baṅ seṭ akana."
   questions:
     home:
       title: "etɔhɔb'"

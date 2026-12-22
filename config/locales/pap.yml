@@ -36,7 +36,6 @@
     source_code: "Kódigo fuente (lisensia MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Hèrmènt di práktika independiente. E no ta afiliá ku, manehá, kontrolá òf aprobá dor di e Ofisina Federal pa Migrashon i Refugiadonan (BAMF). BAMF tin tur derecho riba e preguntanan, kontestanan i imágennan di e katálogo “Leben in Deutschland”. Sin garantia; solamente e èksamen ofisial ta konta."
   areas:
     democracy: "Biba den un demokrasia"
     history: "Historia i responsabilidat"
@@ -55,24 +54,6 @@
     gesellschaft: "Famia, bida diario i biba huntu"
     religion: "Religion, dia di fiesta i kultura"
     landeskunde: "Preguntanan di estado federal"
-  pages:
-    privacy:
-      title: "Privasidat"
-      heading: "Maneho di privasidat"
-      intro: "Na kòrtiku: e app i website aki no ta kolektá datonan personal, no ta mustra propaganda i no ta usa servisio di análisis òf di siguimentu."
-      sections:
-        - heading: "Kiko ta sosodé ora bo habri un página"
-          body: "Ora bo habri un página, bo aparato ta manda nesesariamente su adrès IP, e adrès pidí i e tipo di browser na e server. E server ta skirbi esaki den un log operashonal pa haña fout i stroba abuso. E no ta wòrdu kombiná ku otro dato ni pasá pa tersera partidonan."
-        - heading: "Cookies i datonan lokal"
-          body: "Un cookie di seshon téknikamente nesesario ta kòrda e estado federal ku bo a skohe i e progreso di e èksamen di prueba aktual, pa e funshoná; e ta kaduká ora bo sera e browser. Si bo skohe un idioma, un di dos cookie ta kòrda e skohe ei pa un aña. Niun di e dos cookienan no ta identifiká bo personalmente. Bo kontestanan di práktika no ta wòrdu wardá. Pa página bishitá ta disponibel offline tambe, e browser ta warda nan den su mes cache, ku ta keda riba bo aparato."
-        - heading: "No tin tersera partido"
-          body: "E site no ta karga niun font, script òf imágen di otro server. No tin kuenta, no tin login i no tin formulario kaminda bo mester yena informashon personal."
-        - heading: "Fuente di e preguntanan"
-          body: "E preguntanan i kontestanan ta bin for di e katálogo ofisial di pregunta “Leben in Deutschland” di e Ofisina Federal pa Migrashon i Refugiadonan (BAMF). E servisio aki no ta wòrdu manehá dor di BAMF."
-        - heading: "Bo derechonan"
-          body: "Bo tin derecho di mira, korigí, kita i limitá e prosesamentu di bo datonan, i di keha serka un outoridat di protekshon di dato. Komo ku no ta warda niun dato tokante bo komo persona, normalmente no tin nada di revelá."
-      contact_heading: "Persona responsabel"
-      contact_missing: "No a pone niun adrès di kontakto pa e instalashon aki."
   questions:
     home:
       title: "Inisio"

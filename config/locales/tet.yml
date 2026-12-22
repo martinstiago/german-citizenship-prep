@@ -36,7 +36,6 @@
     source_code: "Kódigu fonte (Lisensa MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ferramenta treinu independente. La iha ligasaun ho Gabinete Federál ba Migrasaun no Refujiadu (BAMF), la'ós sira mak jere, revee ka aprova. BAMF mak iha direitu hotu ba pergunta, resposta no imajen sira husi katálogu “Leben in Deutschland”. La iha garantia; teste ofisiál de'it mak vale."
   areas:
     democracy: "Moris iha demokrasia"
     history: "Istória no responsabilidade"
@@ -55,24 +54,6 @@
     gesellschaft: "Família, moris loroloron no moris hamutuk"
     religion: "Relijiaun, loron-boot no kultura"
     landeskunde: "Pergunta kona-ba estadu federál"
-  pages:
-    privacy:
-      title: "Privasidade"
-      heading: "Polítika privasidade"
-      intro: "Badak de'it: aplikasaun no website ida-ne'e la rekolla dadus pesoál, la hatudu publisidade no la uza servisu análize ka rastreiu."
-      sections:
-        - heading: "Saida mak akontese bainhira Ita loke pájina"
-          body: "Bainhira Ita loke pájina, Ita-nia aparellu tenke haruka ninia enderesu IP, enderesu ne'ebé husu no tipu navegadór ba servidór. Servidór hakerek ida-ne'e iha rejistu operasionál atu buka erru no prevene abuzu. La kahur ho dadus seluk no la fó ba ema seluk."
-        - heading: "Cookie no dadus lokál"
-          body: "Cookie sesaun ida ne'ebé presiza tékniku-mente rai estadu federál ne'ebé Ita hili no progresu teste koko agora, atu nune'e bele funsiona; nia lakon bainhira Ita taka navegadór. Se Ita hili lian ida, cookie daruak rai eskolla ne'e ba tinan ida. Cookie ida la identifika Ita pesoálmente. Ita-nia resposta treinu la rai. Atu pájina sira ne'ebé vizita ona disponivel mós offline, navegadór rai sira iha ninia cache rasik, ne'ebé hela iha Ita-nia aparellu."
-        - heading: "La iha parte datoluk"
-          body: "Website la karrega letra, script ka imajen husi servidór seluk. La iha konta, la iha login no la iha formuláriu ne'ebé Ita tenke hatama informasaun pesoál."
-        - heading: "Fonte pergunta sira-nian"
-          body: "Pergunta no resposta sira mai husi katálogu pergunta ofisiál “Leben in Deutschland” husi Gabinete Federál ba Migrasaun no Refujiadu (BAMF). Servisu ida-ne'e la'ós BAMF mak jere."
-        - heading: "Ita-nia direitu"
-          body: "Ita iha direitu atu asesu, korrije, apaga no limita prosesamentu Ita-nia dadus, no atu kesar ba autoridade protesaun dadus. Tanba la rai dadus kona-ba Ita nu'udar ema, baibain la iha buat ida atu fó sai."
-      contact_heading: "Ema responsavel"
-      contact_missing: "Seidauk define enderesu kontaktu ba instalasaun ida-ne'e."
   questions:
     home:
       title: "Hahú"

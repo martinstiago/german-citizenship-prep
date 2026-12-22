@@ -36,7 +36,6 @@
     source_code: "Code source (dilayisense MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Tshiamua tshia dilongolola tshidi tshidikadile. Katshiena ne diakuatshisha ne Biro wa federale bua benyi ne banyemi ba mvita (BAMF), ne BAMF kena utshiendesha, kena mutshikonkonone anyi mutshianyishe. BAMF ke udi ne makokeshi onso a nkonko, mandamuna ne bimfuanyi bia mukanda “Leben in Deutschland”. Kakuyi bujadiki; anu teste mulelela ke udi ubadibua."
   areas:
     democracy: "Kushikama mu demokrasi"
     history: "Malu a kale ne bujitu"
@@ -55,24 +54,6 @@
     gesellschaft: "Dîku, muoyo wa dituku ne dituku ne dishikama pamue"
     religion: "Ntendelelu, mafesto ne bilele"
     landeskunde: "Nkonko ya tshitupa"
-  pages:
-    privacy:
-      title: "Bualu bua muntu nkayende"
-      heading: "Mikenji ya bualu bua muntu"
-      intro: "Mu mêyi makese: apli ne site eu kabiena bisangisha ngumu ya muntu, kabiena bileja mapubilisite ne kabiena bienza mudimu ne midimu ya dikonkonona anyi ya dilonda."
-      sections:
-        - heading: "Tshidi tshienzeka paunzulula dibeji"
-          body: "Paunzulula dibeji, tshiamua tshiebe tshidi ne bua kutumina serveur adrese IP wayi, adrese udibu balombe ne mushindu wa navigateur. Serveur udi ufunda bionso mu mukanda wa mudimu bua kumona bilema ne kukanda dienza bibi. Kabiena bibisangisha ne ngumu mikuabu ne kabiena bibipesha bantu bakuabu."
-        - heading: "Cookies ne ngumu ya mu tshiamua"
-          body: "Cookie wa session udi ukengedibua udi ulama tshitupa tshiwasungula ne muwakumina mu teste wa diteta, bua wenze mudimu; udi ujika paunjika navigateur. Wewe musungule muakulu, cookie muibidi udi ulama disungula adi tshidimu tshijima. Kakuena cookie udi umanya wewe. Mandamuna ebe a dilongolola kabena baalama. Bua mabeji awakumona amuenekele kabidi pakadi kakuyi Internet, navigateur udi ualama mu cache wende, udi ushala mu tshiamua tshiebe."
-        - heading: "Kakuyi bantu bakuabu"
-          body: "Site kena wangata polisi, scripts anyi bimfuanyi ku serveurs mikuabu. Kakuena makonte, dibuela anyi mabeji awudi ne bua kufunda ngumu yebe."
-        - heading: "Tshimfuminu tshia nkonko"
-          body: "Nkonko ne mandamuna bidi bifumina ku mukanda mulelela “Leben in Deutschland” wa Biro wa federale bua benyi ne banyemi ba mvita (BAMF). BAMF ki ngudi uendesha mudimu eu."
-        - heading: "Makokeshi ebe"
-          body: "Udi ne makokeshi a kutangila, kulongolola, kumbusha ne kukanda mudimu ne ngumu yebe, ne kuya kufunda kudi bamfumu ba dilama dia ngumu. Bualu kakuena ngumu ya wewe idibu balama, misangu ya bungi kakuena tshintu tshia kuambila."
-      contact_heading: "Muntu udi ne bujitu"
-      contact_missing: "Kakuena adrese wa diakuidilangana mupesha bua dishindika edi."
   questions:
     home:
       title: "Ntuadijilu"

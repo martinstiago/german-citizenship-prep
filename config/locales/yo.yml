@@ -36,7 +36,6 @@
     source_code: "Kóòdù orísun (Ìwé-àṣẹ MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Irinṣẹ́ ìdánrawò tó dá dúró. Kò ní àjọṣepọ̀ pẹ̀lú Ọ́fíìsì Àpapọ̀ fún Ìṣíkiri àti Àwọn Asásàálà (BAMF), wọn kò ṣàkóso rẹ̀, ṣàyẹ̀wò rẹ̀ tàbí fọwọ́ sí i. BAMF ló ni gbogbo ẹ̀tọ́ lórí àwọn ìbéèrè, ìdáhùn àti àwòrán àkójọ “Leben in Deutschland”. Kò sí ìdánilójú; ìdánwò òṣìṣẹ́ nìkan ló ṣe pàtàkì."
   areas:
     democracy: "Gbígbé nínú ìjọba tiwa-n-tiwa"
     history: "Ìtàn àti ojúṣe"
@@ -55,24 +54,6 @@
     gesellschaft: "Ẹbí, ìgbé ayé ojoojúmọ́ àti gbígbé papọ̀"
     religion: "Ẹ̀sìn, ọjọ́ ìsinmi àti àṣà"
     landeskunde: "Àwọn ìbéèrè ìpínlẹ̀"
-  pages:
-    privacy:
-      title: "Àṣírí"
-      heading: "Ìlànà àṣírí"
-      intro: "Ní kúkúrú: ohun èlò àti ojúlé yìí kì í gba ìwífún ara ẹni, kì í ṣàfihàn ìpolówó, kì í sì lo iṣẹ́ ìtúpalẹ̀ tàbí ìtọpinpin."
-      sections:
-        - heading: "Ohun tó ń ṣẹlẹ̀ nígbà tí o bá ṣí ojú ewé kan"
-          body: "Nígbà tí o bá ṣí ojú ewé kan, ẹ̀rọ rẹ gbọ́dọ̀ fi àdírẹ́sì IP, àdírẹ́sì tí a béèrè àti irú aṣàwákiri ránṣẹ́ sí sáfà. Sáfà máa ń kọ èyí sínú àkọsílẹ̀ iṣẹ́ láti wá àṣìṣe àti láti dènà ìlòkulò. A kì í dà á pọ̀ mọ́ ìwífún mìíràn, a kì í sì fi fún ẹlòmíràn."
-        - heading: "Kúkì àti ìwífún inú ẹ̀rọ"
-          body: "Kúkì ìgbà kan tí ó pọndandan máa ń rántí ìpínlẹ̀ tí o yàn àti ìtẹ̀síwájú ìdánwò ìgbáradì; yóò parí nígbà tí o bá ti aṣàwákiri. Bí o bá yan èdè, kúkì kejì máa rántí àṣàyàn náà fún ọdún kan. Kò sí kúkì tó ń dá ọ mọ̀ fúnra rẹ. A kì í tọ́jú àwọn ìdáhùn ìdánrawò rẹ. Kí àwọn ojú ewé tí o ti wò lè wà láìsí íńtánẹ́ẹ̀tì, aṣàwákiri máa ń tọ́jú wọn sínú àpamọ́ tirẹ̀, tí ó wà lórí ẹ̀rọ rẹ."
-        - heading: "Kò sí ẹnìkẹta"
-          body: "Ojúlé náà kì í gbé fọ́ǹtì, síkíríìpù tàbí àwòrán láti sáfà mìíràn. Kò sí àkántì, ìwọlé tàbí fọ́ọ̀mù tí o ní láti kọ ìwífún ara ẹni sí."
-        - heading: "Orísun àwọn ìbéèrè"
-          body: "Àwọn ìbéèrè àti ìdáhùn wá láti àkójọ òṣìṣẹ́ “Leben in Deutschland” ti Ọ́fíìsì Àpapọ̀ fún Ìṣíkiri àti Àwọn Asásàálà (BAMF). BAMF kọ́ ló ń ṣàkóso iṣẹ́ yìí."
-        - heading: "Àwọn ẹ̀tọ́ rẹ"
-          body: "O ní ẹ̀tọ́ láti rí, ṣàtúnṣe, pa rẹ́ àti dín ìṣiṣẹ́ lórí ìwífún rẹ kù, àti láti fẹ̀sùn kan aláṣẹ ààbò ìwífún. Nítorí a kò tọ́jú ìwífún kankan nípa rẹ, kì í sábà sí ohun tí a lè fihàn."
-      contact_heading: "Ẹni tó ń bójú tó o"
-      contact_missing: "A kò ṣètò àdírẹ́sì ìkànsí fún ìfisórí yìí."
   questions:
     home:
       title: "Bẹ̀rẹ̀"

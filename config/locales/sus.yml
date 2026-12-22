@@ -36,7 +36,6 @@
     source_code: "Code kelide (MIT saria)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Xaranyi se nan a ra a yɛtɛ ra. A tan nun BAMF (xɔɲɛe nun yigiyae fe mangasanyi) mu xirixi, BAMF xa mu a rawalima, a mu a matoxi, a mu tinxi a ra. Maxɔrinyie, yaabie nun misaalie birin na “Leben in Deutschland” kɛdi kui, BAMF nan gbe a ra. Laayidi yo mu na; fɛsɛfɛsɛ yati nan tun kɔntɛma."
   areas:
     democracy: "Simɛ demokarasi kui"
     history: "Taruxui nun wɛkilɛfe"
@@ -55,24 +54,6 @@
     gesellschaft: "Denbaya, lɔxɔ yo lɔxɔ simɛ nun dɛxɔrɛya"
     religion: "Diinɛ, sali lɔxɔee nun namunyi"
     landeskunde: "Bɔxi yire maxɔrinyie"
-  pages:
-    privacy:
-      title: "Gundo"
-      heading: "Gundo saria"
-      intro: "A dɔxɔ xungbe: app ito nun website ito mu mixi kobie yo matongoma, e mu matoxi yo masenma, e mu ɲɛngi tife se yo rawalima."
-      sections:
-        - heading: "Munse niyama i na ɲɛri rabi"
-          body: "I na ɲɛri rabi, i ya masina a IP adirɛsi, adirɛsi maxɔrinxi nun navigateur mɔɔli xɛɛma serveur nan ma. Serveur na sɛbɛma wali kɛdi kui alako a xa tantanyie kolon, a xa fe kobie matanga. E mu a malanma kobi gbɛtɛe xun, e mu a fima mixi gbɛtɛ ma."
-        - heading: "Cookies nun kobie i ya masina kui"
-          body: "Cookie ndedi naxan lanma a xa lu na, a i ya bɔxi yire sugandixi nun i ya fɛsɛfɛsɛ misaali sigafe ki ratuma a ma; a lɔɛma i na navigateur raba. Xa i xui nde sugandi, cookie firinde na ratuma a ma ɲɛ keren. Cookie yo mu i tan yati kolonxi. I ya yaabie mu ragataxi. Alako ɲɛri matoxie xa sɔtɔ hali internet mu na, navigateur e ragatama a yɛtɛ yire nan na, i ya masina kui."
-        - heading: "Mixi gbɛtɛ yo mu na"
-          body: "Site mu police, script xa na mu misaali yo tongoxi serveur gbɛtɛe ra. Compte yo mu na, sofe yo mu na, formulaire yo mu na i kobie sɛbɛde."
-        - heading: "Maxɔrinyie kelide"
-          body: "Maxɔrinyie nun yaabie kelixi BAMF (xɔɲɛe nun yigiyae fe mangasanyi) maxɔrinyi kɛdi yati “Leben in Deutschland” nan kui. BAMF xa mu wali ito rawalima."
-        - heading: "I ya hakɛe"
-          body: "Hakɛ na i yi i ya kobie tode, i e yailan, i e ba, i e rawali ki xurun, i man i mawa kobie makantama. Barima kobi yo mu ragataxi i tan ma, a gbe ki, se yo mu na falaxi."
-      contact_heading: "Mixi naxan na a xun"
-      contact_missing: "Lide adirɛsi yo mu sɛxi installation ito bɛ."
   questions:
     home:
       title: "Fɔlɛ"

@@ -36,7 +36,6 @@
     source_code: "Cod ffynhonnell (Trwydded MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Offeryn ymarfer annibynnol. Nid yw'n gysylltiedig â'r Swyddfa Ffederal dros Fudo a Ffoaduriaid (BAMF), ac nid yw'n cael ei weithredu, ei adolygu na'i gymeradwyo ganddi. BAMF sy'n dal pob hawl ar gwestiynau, atebion a delweddau'r catalog “Leben in Deutschland”. Dim gwarant; dim ond y prawf swyddogol sy'n cyfrif."
   areas:
     democracy: "Byw mewn democratiaeth"
     history: "Hanes a chyfrifoldeb"
@@ -55,24 +54,6 @@
     gesellschaft: "Teulu, bywyd bob dydd a chyd-fyw"
     religion: "Crefydd, gwyliau a diwylliant"
     landeskunde: "Cwestiynau'r dalaith ffederal"
-  pages:
-    privacy:
-      title: "Preifatrwydd"
-      heading: "Polisi preifatrwydd"
-      intro: "Yn fyr: nid yw'r ap a'r wefan hon yn casglu unrhyw ddata personol, nid ydynt yn dangos hysbysebion ac nid ydynt yn defnyddio gwasanaethau dadansoddi nac olrhain."
-      sections:
-        - heading: "Beth sy'n digwydd pan fyddwch yn agor tudalen"
-          body: "Pan fyddwch yn agor tudalen, mae'ch dyfais o reidrwydd yn anfon ei chyfeiriad IP, y cyfeiriad y gofynnwyd amdano a'r math o borwr at y gweinydd. Mae'r gweinydd yn cofnodi hyn mewn log gweithredol i ganfod gwallau ac atal camddefnydd. Nid yw'n cael ei gyfuno â data arall na'i drosglwyddo i drydydd partïon."
-        - heading: "Cwcis a data lleol"
-          body: "Mae cwci sesiwn sy'n dechnegol angenrheidiol yn cofio'r dalaith ffederal a ddewisoch a chynnydd y ffug brawf presennol, er mwyn iddo weithio; mae'n dod i ben pan fyddwch yn cau'r porwr. Os dewiswch iaith, mae ail gwci yn cofio'r dewis hwnnw am flwyddyn. Nid yw'r naill gwci na'r llall yn eich adnabod yn bersonol. Nid yw'ch atebion ymarfer yn cael eu storio. Fel bod tudalennau yr ymwelwyd â nhw ar gael all-lein hefyd, mae'r porwr yn eu cadw yn ei storfa dros dro ei hun, sy'n aros ar eich dyfais."
-        - heading: "Dim trydydd partïon"
-          body: "Nid yw'r wefan yn llwytho ffontiau, sgriptiau na delweddau o weinyddion eraill. Nid oes cyfrifon, dim mewngofnodi a dim ffurflenni lle mae'n rhaid i chi roi gwybodaeth bersonol."
-        - heading: "Ffynhonnell y cwestiynau"
-          body: "Daw'r cwestiynau a'r atebion o gatalog cwestiynau swyddogol “Leben in Deutschland” y Swyddfa Ffederal dros Fudo a Ffoaduriaid (BAMF). Nid BAMF sy'n gweithredu'r gwasanaeth hwn."
-        - heading: "Eich hawliau"
-          body: "Mae gennych hawl i weld, cywiro, dileu a chyfyngu ar brosesu'ch data, ac i gwyno i awdurdod diogelu data. Gan nad oes data amdanoch fel person yn cael ei storio, fel arfer nid oes dim i'w ddatgelu."
-      contact_heading: "Person cyfrifol"
-      contact_missing: "Nid oes cyfeiriad cyswllt wedi'i osod ar gyfer y gosodiad hwn."
   questions:
     home:
       title: "Cychwyn"

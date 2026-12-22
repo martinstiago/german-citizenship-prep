@@ -36,7 +36,6 @@
     source_code: "Source code (MIT License)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kein jerbal in kōmmālmel eo ejenolok. Ejjeļok an kobatok ippān Opiij eo an Kien eo ñan Em̧m̧akūt im Ri-ko (BAMF), im BAMF ejjab lōloorjake, ejjab etale, im ejjab errā ie. BAMF ej bōk aolep maroñ ko ñan kajjitōk, uwaak im pija ko ilo bok in “Leben in Deutschland”. Ejjeļok kallim̧ur; test eo mool wōt ej jerbal."
   areas:
     democracy: "Mour ilo demokrasi"
     history: "Bwebwenato in etto im eddo"
@@ -55,24 +54,6 @@
     gesellschaft: "Baam̧le, mour aolep raan im jokwe ippān doon"
     religion: "Kabuñ, raan in kwōjkwōj im m̧anit"
     landeskunde: "Kajjitōk kōn state eo"
-  pages:
-    privacy:
-      title: "Ttino"
-      heading: "Kakien in ttino"
-      intro: "Ilo naan ko rōkadu: app in im website in rejjab aini melele ko an armej, rejjab kwaļok kōjjeļā in wia, im rejjab kōjerbal jerbal in etale ak ļoor."
-      sections:
-        - heading: "Ta eo ej wālok ñe kwōj kōpeļļọk juon peij"
-          body: "Ñe kwōj kōpeļļọk juon peij, kein jerbal eo am̧ ej aikuj jilkinļọk IP address eo, address eo kwōj kajjitōk, im kain browser eo ñan server eo. Server eo ej jeje men in ilo log ñan lo bōd im bōbrae kōjerbal nana. Rejjab koba ippān melele ko jet im rejjab leļọk ñan ro jet."
-        - heading: "Cookie im melele ko ilo kein jerbal eo"
-          body: "Juon cookie in session eo ej aikuj ñan jerbal ej kememej state eo kwaar kāālōt e im ko̧maroñ eo an test in kōmmālmel eo kiiō, bwe en jerbal; ej jem̧ļọk ñe kwōj kili browser eo. Ñe kwōj kāālōt juon kajin, juon cookie kein karuo ej kememej kālet eo iumin juon iiō. Ejjeļok cookie ej kile eok make. Uwaak ko am̧ ilo kōmmālmel rejjab kōjparok. Bwe peij ko kwaar lali en bareinwōt pād offline, browser eo ej kōjparok i ilo cache eo an, im ej pād wōt ilo kein jerbal eo am̧."
-        - heading: "Ejjeļok ro jet"
-          body: "Website in ejjab bōk font, script ak pija jān server ko jet. Ejjeļok account, ejjeļok sign-in, im ejjeļok form ko kwōj aikuj jeje melele ko am̧ ie."
-        - heading: "Jikin kajjitōk ko rej itok jān e"
-          body: "Kajjitōk im uwaak ko rej itok jān bok in kajjitōk eo mool “Leben in Deutschland” an Opiij eo an Kien eo ñan Em̧m̧akūt im Ri-ko (BAMF). BAMF ejjab lōloorjake jerbal in."
-        - heading: "Maroñ ko am̧"
-          body: "Ewōr am̧ maroñ in lale, kajim̧we, joḷọk im kadiklọk an jerbal melele ko am̧, im in abñōñō ñan ro rej kōjparok melele. Kōnke ejjeļok melele kōn kwe rej kōjparok, ekkā an ejjeļok men in kwaļok."
-      contact_heading: "Armej eo ej bōk eddo"
-      contact_missing: "Ejjeļok address in kepaake eo kar kōm̧m̧ane ñan installation in."
   questions:
     home:
       title: "Jinoin"

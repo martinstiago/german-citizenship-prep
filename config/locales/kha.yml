@@ -36,7 +36,6 @@
     source_code: "Source code (MIT License)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ka tiar pynshongnia kaba laitluid. Kam don jingiadei bad ka Federal Office for Migration and Refugees (BAMF), bad kim shym la pynïaid, peit bniah ne mynjur ia ka. Ka BAMF ka bat ia baroh ki hok halor ki jingkylli, ki jubab bad ki dur jong ka kot “Leben in Deutschland”. Ym don jingkular; tang ka eksamin official ka long kaba donkam."
   areas:
     democracy: "Ka jingim ha ka democracy"
     history: "Ka histori bad ka jingkitkhlieh"
@@ -55,24 +54,6 @@
     gesellschaft: "Ka longïing, ka jingim man ka sngi bad ka jingim lang"
     religion: "Ka niam, ki sngi shuti bad ka kolshor"
     landeskunde: "Ki jingkylli shaphang ka state federal"
-  pages:
-    privacy:
-      title: "Jingsngewrieh"
-      heading: "Ka rukom ban ri ia ki jingtip shimet"
-      intro: "Kyllum: kane ka app bad website kim lum ia ki jingtip shimet, kim pyni jingpynbna bad kim pyndonkam ia ki jingtrei peit ne bud dien."
-      sections:
-          - heading: "Kaei kaba jia haba phi plie ia ka sla"
-            body: "Haba phi plie ia ka sla, ka tiar jong phi ka hap ban phah ia ka IP address, ka address ba la kyrpad bad ka jait browser sha ka server. Ka server ka thoh ia kane ha ka log ban shem ia ki jingbakla bad iada na ka jingpyndonkam bakla. Ym iasoh bad kiwei ki data bad ym ai sha kiwei."
-          - heading: "Cookie bad ki data ha tiar"
-            body: "Ka session cookie kaba donkam ka kynmaw ia ka state federal ba phi la jied bad ka jingiaid jong ka eksamin tyngshain, khnang ba kan trei; ka kut haba phi khang ia ka browser. Lada phi jied ktien, ka cookie ba ar ka kynmaw ia kata shi snem. Kan ym ithuh shimet ia phi. Ki jubab pynshongnia jong phi ym buh. Khnang ba ki sla ba la peit kin don ruh khlem internet, ka browser ka buh ia ki ha ka cache jong ka, kaba sah ha ka tiar jong phi."
-          - heading: "Ym don kiwei pat"
-            body: "Kane ka site kam shim font, script ne dur na kiwei ki server. Ym don account, ym don sign-in bad ym don form ban thoh jingtip shimet."
-          - heading: "Nongwei jong ki jingkylli"
-            body: "Ki jingkylli bad jubab ki wan na ka kot official “Leben in Deutschland” jong ka Federal Office for Migration and Refugees (BAMF). Kane ka jingshakri kam dei ba pynïaid da ka BAMF."
-          - heading: "Ki hok jong phi"
-            body: "Phi don hok ban peit, pynbeit, pyndam bad khanglad ia ka jingpyndonkam ia ki data jong phi, bad ban ujor sha ka bor iada data. Namar ym buh data shaphang jong phi, barabor ym don ei ei ban pyni."
-      contact_heading: "U briew ba kitkhlieh"
-      contact_missing: "Ym pat buh address jingiatylli na bynta kane ka install."
   questions:
     home:
       title: "Sdang"

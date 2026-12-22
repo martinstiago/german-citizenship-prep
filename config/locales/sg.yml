@@ -36,7 +36,6 @@
     source_code: "Code ti kozoni (ngangu ti MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Ye ti mandango ye so ayeke gï lo oko. A bungbi pëpe na Da ti kusala ti aturungu na ambako so akpe (BAMF), lo yeke komande ni pëpe, lo bâ ni pëpe, lo yeda na ni pëpe. BAMF la ayeke na ngangu kue ti ahundango tene, akiringo tene na afoto ti mbeti “Leben in Deutschland”. Mbela ayeke pëpe; gï tara ti mbirimbiri la a diko."
   areas:
     democracy: "Duti na yâ ti démocratie"
     history: "Histoire na kusala ti mo"
@@ -55,24 +54,6 @@
     gesellschaft: "Sewa, fini ti lâkue na dutingo legeoko"
     religion: "Vorongo Nzapa, amatanga na culture"
     landeskunde: "Ahundango tene na ndo sese ti fédéral"
-  pages:
-    privacy:
-      title: "Ye ti hondengo"
-      heading: "Ndia ti bata ye ti zo"
-      intro: "Na ndulu: application so na site so a bungbi pëpe asango ti mo, a fa pëpe apublicité, a sara pëpe kusala na aservice ti bâango peko ti zo."
-      sections:
-        - heading: "Nyen la asi tongana mo zi mbeti"
-          body: "Tongana mo zi mbeti, matrike ti mo ato adresse IP, adresse so mo hunda na marque ti navigateur na serveur. Serveur asû ni na mbeti ti kusala ti wara afaute na ti kanga kusala sioni. A bungbi ni pëpe na ambeni asango na a mu ni pëpe na ambeni zo."
-        - heading: "Cookies na asango ti ndo ni"
-          body: "Mbeni cookie ti session so a lingbi ti duti dä abata sese so mo soro na ndo so mo si dä na tara ti mandango, si a sara kusala; a ûnzi tongana mo kanga navigateur. Tongana mo soro yanga, ûse cookie abata ni teti ngu oko. Mbeni cookie oko ahinga mo pëpe. A bata pëpe akiringo tene ti mandango ti mo. Ti tene ambeti so mo bâ aduti dä même internet ayeke pëpe, navigateur abata ni na yâ ti cache ti lo, so angbâ na matrike ti mo."
-        - heading: "Ambeni zo ayeke pëpe"
-          body: "Site ni azi pëpe apolice, ascript wala afoto ti ambeni serveur. Compte ayeke pëpe, lïngo ayeke pëpe, mbeti so a lingbi mo sû asango ti mo ayeke pëpe."
-        - heading: "Sêse ti ahundango tene"
-          body: "Ahundango tene na akiringo tene alondo na mbeti “Leben in Deutschland” ti Da ti kusala ti aturungu na ambako so akpe (BAMF). BAMF ayeke komande kusala so pëpe."
-        - heading: "Angangu ti mo"
-          body: "Mo yeke na lege ti bâ, ti leke, ti lungula na ti kanga kusala na asango ti mo, na ti gbanzi na da so abata asango. Ndali ti so a bata asango ti mo tongana zo pëpe, mingi ni mbeni ye ti fa ayeke pëpe."
-      contact_heading: "Zo so ayeke na kusala ni"
-      contact_missing: "A zia pëpe adresse ti tisa teti installation so."
   questions:
     home:
       title: "Komanse"

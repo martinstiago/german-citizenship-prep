@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisénsi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Pakakas latihan mandiri. Henteu aya hubunganana, henteu dijalankeun, ditinjau atawa disatujuan ku Kantor Féderal pikeun Migrasi jeung Pangungsi (BAMF). BAMF nyepeng sadaya hak kana patarosan, jawaban jeung gambar dina katalog “Leben in Deutschland”. Tanpa jaminan; ngan tés resmi anu diitung."
   areas:
     democracy: "Hirup dina démokrasi"
     history: "Sajarah jeung tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kulawarga, kahirupan sapopoé jeung hirup babarengan"
     religion: "Agama, poé raya jeung budaya"
     landeskunde: "Patarosan nagara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kawijakan privasi"
-      intro: "Singkatna: aplikasi jeung situs ieu henteu ngumpulkeun data pribadi, henteu nampilkeun iklan sarta henteu maké layanan analisis atawa palacakan."
-      sections:
-        - heading: "Naon anu kajantenan nalika anjeun muka kaca"
-          body: "Nalika anjeun muka kaca, alat anjeun kedah ngirim alamat IP, alamat anu dipénta jeung jinis panyungsi ka server. Server nyeratna dina log operasional pikeun milarian kasalahan jeung nyegah panyalahgunaan. Data éta henteu digabungkeun sareng data sanés sarta henteu dipasihkeun ka pihak katilu."
-        - heading: "Cookie jeung data lokal"
-          body: "Cookie sési anu sacara téknis diperyogikeun nginget nagara bagian anu dipilih sareng kamajuan tés latihan ayeuna, supados tiasa jalan; cookie éta leungit nalika panyungsi ditutup. Upami anjeun milih basa, cookie kadua nginget pilihan éta salami sataun. Teu aya cookie anu ngaidéntifikasi anjeun sacara pribadi. Jawaban latihan anjeun henteu disimpen. Supados kaca anu parantos dilongok sayaga ogé sacara luring, panyungsi nyimpenna dina cache-na sorangan, anu tetep aya dina alat anjeun."
-        - heading: "Tanpa pihak katilu"
-          body: "Situs ieu henteu ngamuat fon, skrip atawa gambar ti server sanés. Teu aya akun, teu aya login sarta teu aya formulir anu ngawajibkeun anjeun ngeusian data pribadi."
-        - heading: "Sumber patarosan"
-          body: "Patarosan jeung jawaban asalna tina katalog patarosan resmi “Leben in Deutschland” ti Kantor Féderal pikeun Migrasi jeung Pangungsi (BAMF). Layanan ieu henteu dijalankeun ku BAMF."
-        - heading: "Hak anjeun"
-          body: "Anjeun gaduh hak pikeun ningali, ngoméan, mupus jeung ngawatesan pangolahan data anjeun, sarta ngadu ka otoritas panyalindungan data. Kusabab teu aya data ngeunaan diri anjeun anu disimpen, biasana teu aya anu tiasa diungkabkeun."
-      contact_heading: "Jalma anu tanggung jawab"
-      contact_missing: "Teu aya alamat kontak anu diatur pikeun pamasangan ieu."
   questions:
     home:
       title: "Mimiti"

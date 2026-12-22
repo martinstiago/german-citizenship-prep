@@ -61,7 +61,7 @@ en-US:
     privacy:
       title: Privacy
       heading: Privacy policy
-      intro: "In short: this app and website collect no personal data, show no ads and use no analytics or tracking services."
+      intro: "In short: this app and website show no ads, use no analytics or tracking services and need no account. The server only logs technical data, described below."
       sections:
         - heading: What happens when you open a page
           body: "When you open a page, your device necessarily sends its IP address, the address requested and the browser type to the server. The server writes this to an operational log to find errors and fend off abuse. It is not combined with other data and not passed on to third parties."
@@ -72,7 +72,7 @@ en-US:
         - heading: Source of the questions
           body: "The questions and answers come from the official question catalog “Leben in Deutschland” of the Federal Office for Migration and Refugees (BAMF). This service is not operated by the BAMF."
         - heading: Your rights
-          body: "You have the right to access, correct, delete and restrict the processing of your data, and to complain to a data protection authority. Since no data about you as a person is stored, there is usually nothing to disclose."
+          body: "You have the right to access, correct, delete and restrict the processing of your data, and to complain to a data protection authority. Apart from the server log described above, nothing about you is stored, so there is usually little to disclose."
       contact_heading: Person responsible
       contact_missing: No contact address has been set for this installation.
   questions:

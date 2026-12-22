@@ -36,7 +36,6 @@
     source_code: "Codice surghjente (licenza MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Strumentu d'eserciziu indipendente. Ùn hè micca ligatu, gestitu, verificatu nè appruvatu da l'Uffiziu Federale per a Migrazione è i Rifugiati (BAMF). U BAMF detene tutti i diritti nantu à e dumande, e risposte è e fiure di u catalogu “Leben in Deutschland”. Nisuna garanzia; conta solu l'esame ufficiale."
   areas:
     democracy: "Campà in una demucrazia"
     history: "Storia è rispunsabilità"
@@ -55,24 +54,6 @@
     gesellschaft: "Famiglia, vita di tutti i ghjorni è campà inseme"
     religion: "Religione, feste è cultura"
     landeskunde: "Dumande nantu à u statu federale"
-  pages:
-    privacy:
-      title: "Vita privata"
-      heading: "Pulitica di cunfidenzialità"
-      intro: "In breve: st'applicazione è stu situ ùn racoglienu dati persunali, ùn mostranu publicità è ùn adupranu servizii d'analisi o di seguitu."
-      sections:
-        - heading: "Cosa accade quandu aprite una pagina"
-          body: "Quandu aprite una pagina, u vostru apparechju manda per forza à u servore u so indirizzu IP, l'indirizzu dumandatu è u tippu di navigatore. U servore scrive questu in un ghjurnale tecnicu per truvà i sbagli è impedisce l'abusi. Ùn hè micca cumbinatu cù altri dati nè trasmessu à terzi."
-        - heading: "Cookie è dati lucali"
-          body: "Un cookie di sessione tecnicamente necessariu si ricorda di u statu federale sceltu è di u prugressu di l'esame di prova, per ch'ellu funziuneghji; spariscia quandu chjudite u navigatore. S'è vo sciglite una lingua, un secondu cookie si ricorda di sta scelta per un annu. Nisunu vi identifica persunalmente. E vostre risposte d'eserciziu ùn sò micca arregistrate. Per chì e pagine visitate sianu dispunibule ancu fora di linea, u navigatore e cunserva in a so propria memoria, chì ferma nantu à u vostru apparechju."
-        - heading: "Nisunu terzu"
-          body: "U situ ùn carica nè caratteri, nè script, nè fiure d'altri servori. Ùn ci sò conti, nè cunnessione, nè formularii induve duvete scrive infurmazioni persunali."
-        - heading: "Fonte di e dumande"
-          body: "E dumande è e risposte venenu da u catalogu ufficiale “Leben in Deutschland” di l'Uffiziu Federale per a Migrazione è i Rifugiati (BAMF). Stu serviziu ùn hè micca gestitu da u BAMF."
-        - heading: "I vostri diritti"
-          body: "Avete u dirittu d'accede, currege, squassà è limità u trattamentu di i vostri dati, è di lagnà vi à un'autorità di prutezzione di i dati. Siccomu nisunu datu nantu à voi cum'è persona hè cunservatu, di solitu ùn ci hè nunda à cumunicà."
-      contact_heading: "Persona rispunsevule"
-      contact_missing: "Nisunu indirizzu di cuntattu hè statu definitu per st'installazione."
   questions:
     home:
       title: "Accolta"

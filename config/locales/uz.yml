@@ -36,7 +36,6 @@
     source_code: "Manba kodi (MIT litsenziyasi)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Mustaqil mashq vositasi. U Migratsiya va qochqinlar federal idorasi (BAMF) bilan bogʻliq emas, idora uni yuritmaydi, tekshirmagan va maʼqullamagan. “Leben in Deutschland” toʻplamidagi savol, javob va rasmlarga barcha huquqlar BAMFga tegishli. Kafolat berilmaydi; faqat rasmiy test hisobga olinadi."
   areas:
     democracy: "Demokratiyada yashash"
     history: "Tarix va masʼuliyat"
@@ -55,24 +54,6 @@
     gesellschaft: "Oila, kundalik hayot va birga yashash"
     religion: "Din, bayramlar va madaniyat"
     landeskunde: "Federal yerga oid savollar"
-  pages:
-    privacy:
-      title: "Maxfiylik"
-      heading: "Maxfiylik siyosati"
-      intro: "Qisqasi: bu ilova va sayt shaxsiy maʼlumot yigʻmaydi, reklama koʻrsatmaydi va tahlil yoki kuzatuv xizmatlaridan foydalanmaydi."
-      sections:
-        - heading: "Sahifani ochganingizda nima boʻladi"
-          body: "Sahifani ochganingizda qurilmangiz IP manzilingiz, soʻralgan manzil va brauzer turini serverga albatta yuboradi. Server xatolarni topish va suiisteʼmolning oldini olish uchun buni ish jurnaliga yozadi. Bu boshqa maʼlumotlar bilan birlashtirilmaydi va uchinchi shaxslarga berilmaydi."
-        - heading: "Cookie va mahalliy maʼlumotlar"
-          body: "Texnik jihatdan zarur seans cookie fayli tanlangan federal yeringiz va joriy sinov testining borishini eslab qoladi; brauzer yopilganda u oʻchadi. Agar til tanlasangiz, ikkinchi cookie bu tanlovni bir yil eslab qoladi. Ularning hech biri sizning shaxsingizni aniqlamaydi. Mashq javoblaringiz saqlanmaydi. Koʻrilgan sahifalar oflayn ham ochilishi uchun brauzer ularni oʻz keshida saqlaydi, kesh qurilmangizda qoladi."
-        - heading: "Uchinchi tomonlar yoʻq"
-          body: "Sayt boshqa serverlardan shrift, skript yoki rasm yuklamaydi. Hisob qaydnomalari, tizimga kirish va shaxsiy maʼlumot kiritiladigan shakllar yoʻq."
-        - heading: "Savollar manbasi"
-          body: "Savol va javoblar Migratsiya va qochqinlar federal idorasining (BAMF) rasmiy “Leben in Deutschland” savollar toʻplamidan olingan. Bu xizmatni BAMF yuritmaydi."
-        - heading: "Huquqlaringiz"
-          body: "Siz maʼlumotlaringiz bilan tanishish, ularni tuzatish, oʻchirish va qayta ishlashni cheklash hamda maʼlumotlarni himoya qilish organiga shikoyat qilish huquqiga egasiz. Shaxs sifatida siz haqingizda maʼlumot saqlanmagani uchun odatda oshkor qiladigan narsa boʻlmaydi."
-      contact_heading: "Masʼul shaxs"
-      contact_missing: "Ushbu oʻrnatma uchun aloqa manzili koʻrsatilmagan."
   questions:
     home:
       title: "Boshlash"

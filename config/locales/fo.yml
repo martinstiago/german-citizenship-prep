@@ -36,7 +36,6 @@
     source_code: "Keldukota (MIT-loyvi)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Óheft venjingaramboð. Tað er ikki knýtt at, rikið, eftirkannað ella góðkent av týsku sambandsstovuni fyri flyting og flóttafólk (BAMF). BAMF eigur øll rættindi til spurningarnar, svarini og myndirnar í skránni “Leben in Deutschland”. Eingin ábyrgd; bert almenna royndin telur."
   areas:
     democracy: "At liva í einum fólkaræði"
     history: "Søga og ábyrgd"
@@ -55,24 +54,6 @@
     gesellschaft: "Familja, gerandisdagur og samlív"
     religion: "Átrúnaður, hátíðir og mentan"
     landeskunde: "Spurningar um sambandslandið"
-  pages:
-    privacy:
-      title: "Privatlív"
-      heading: "Privatlívspolitikkur"
-      intro: "Í stuttum: hetta appið og heimasíðan savna ongar persónsupplýsingar, vísa ongar lýsingar og nýta ongar greiningar- ella sporingartænastur."
-      sections:
-        - heading: "Hvat hendir, tá ið tú letur eina síðu upp"
-          body: "Tá ið tú letur eina síðu upp, sendir tólið hjá tær neyðturviliga IP-adressuna, umbidnu adressuna og kagaraslagið til ambætaran. Ambætarin skrivar hetta í eina rakstrarlogg fyri at finna feilir og verja móti misnýtslu. Tað verður ikki samankoyrt við aðrar dátur og ikki latið øðrum."
-        - heading: "Farspor og lokalar dátur"
-          body: "Eitt tøkniliga neyðugt setufarspor minnist valda sambandslandið og framgongdina í verandi venjingarroyndini, so hon virkar; tað fer úr gildi, tá ið tú letur kagaran aftur. Velur tú eitt mál, minnist eitt annað farspor valið í eitt ár. Hvørki farsporið eyðmerkir teg persónliga. Venjingarsvarini hjá tær verða ikki goymd. Fyri at vitjaðar síður eisini skulu vera tøkar uttan net, goymir kagarin tær í egnum goymsluminni, sum verður verandi á tólinum."
-        - heading: "Eingir triðju partar"
-          body: "Síðan heintar ongar stavasnið, skriptir ella myndir frá øðrum ambætarum. Har eru ongar kontur, eingin innritan og eingin oyðubløð, har tú skalt skriva persónligar upplýsingar."
-        - heading: "Kelda spurninganna"
-          body: "Spurningarnir og svarini stava frá almennu spurningaskránni “Leben in Deutschland” hjá sambandsstovuni fyri flyting og flóttafólk (BAMF). Henda tænastan verður ikki rikin av BAMF."
-        - heading: "Tíni rættindi"
-          body: "Tú hevur rætt til innlit í, rætting, striking og avmarking av viðgerð av tínum dátum og at klaga til dátueftirlit. Av tí at ongar dátur um teg sum persón verða goymdar, er vanliga einki at upplýsa."
-      contact_heading: "Ábyrgdari"
-      contact_missing: "Eingin sambandsadressa er sett fyri hesa innlegging."
   questions:
     home:
       title: "Byrjan"

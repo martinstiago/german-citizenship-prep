@@ -36,7 +36,6 @@
     source_code: "Code tumu (parau fa’ati’a MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "E mauiha’a fa’ata’a’ira’a ti’ama. Aita e tū’atira’a i te Pū Hau Fētera no te ratere e te ta’ata horo (BAMF), e ’ere nā rātou e fa’atere, e hi’opo’a ’aore rā e fa’ati’a. Nā te BAMF te mau ti’ara’a ato’a i ni’a i te mau uira’a, pāhonora’a e te hōho’a o te tāpura “Leben in Deutschland”. Aita e parau fafau; o te hi’opo’ara’a mana ana’e te tai’ohia."
   areas:
     democracy: "Orara’a i roto i te fa’aterera’a manahune"
     history: "’Ā’amu e te hōpoi’a"
@@ -55,24 +54,6 @@
     gesellschaft: "’Utuāfare, orara’a i te mau mahana e te orara’a ’āmui"
     religion: "Ha’apa’ora’a, mahana ’ōro’a e te hīro’a"
     landeskunde: "Uira’a no te fenua fētera"
-  pages:
-    privacy:
-      title: "Parau huna"
-      heading: "Ture parau huna"
-      intro: "Poto noa: aita teie ’api itenati e te porotarama e ’ohi i te parau ta’ata iho, aita e fa’a’itera’a ho’o e aita e tāvini hi’opo’a ’aore rā ’āpe’e."
-      sections:
-        - heading: "Eaha te tupu ’ia ’iriti ’oe i te ’api"
-          body: "’Ia ’iriti ’oe i te ’api, e tono tā ’oe mātini i te vāhi IP, te vāhi i anihia e te huru hi’o itenati i te tāvini. E pāpa’i te tāvini i te reira no te ’imi i te hape e no te pāruru. Aita e tāhō’ēhia i te tahi atu parau e aita e hōroa hia vētahi ’ē."
-        - heading: "Cookie e te parau i roto i te mātini"
-          body: "Te ha’amana’o ra te hō’ē cookie faufa’a roa i tā ’oe fenua fētera i mā’itihia e te haerera’a o te hi’opo’ara’a tāmatamata; e mou ’ia ’ōpani ’oe i te hi’o itenati. ’Ia mā’iti ’oe i te reo, e ha’amana’o te piti o te cookie hō’ē matahiti. Aita e fa’a’ite ra o vai ’oe. Aita tā ’oe mau pāhonora’a e vaiihohia. ’Ia roa’a te mau ’api mā te natirara ’ore, e vaiiho te hi’o itenati i te reira i roto i tāna afata, i ni’a i tā ’oe mātini."
-        - heading: "Aita e ta’ata ’ē"
-          body: "Aita te ’api e uta mai i te reta, porotarama ’aore rā hōho’a mai te tahi atu tāvini. Aita e tāpura i’oa, tomora’a ’aore rā parau e fa’a’ī."
-        - heading: "Tumu o te mau uira’a"
-          body: "No roto mai te mau uira’a e te pāhonora’a i te tāpura mana “Leben in Deutschland” a te Pū Hau Fētera (BAMF). E ’ere nā te BAMF e fa’atere nei i teie tāvini."
-        - heading: "Tō ’oe mau ti’ara’a"
-          body: "E ti’ara’a tō ’oe ’ia hi’o, fa’ati’ati’a, tūmā e fa’ata’a i te fa’a’ohipara’a o tā ’oe parau, e ’ia horo i te hau pāruru parau. No te mea aita e parau no ’oe e vaiihohia, aita pinepine e mea e fa’a’ite."
-      contact_heading: "Ta’ata hōpoi’a"
-      contact_missing: "Aita e vāhi farereira’a i fa’ata’ahia no teie fa’aurura’a."
   questions:
     home:
       title: "Ha’amata"

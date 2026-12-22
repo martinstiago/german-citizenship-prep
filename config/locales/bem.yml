@@ -36,7 +36,6 @@
     source_code: "Kodi ya ntulo (laiseni ya MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Icibombelo ca kupekanya icaiminina cine. Tacakumana na Ofesi ikalamba iya bakakuukila na babutukile (BAMF), tabacibomfya, tabacilolekesha nangu ukucisuminisha. BAMF ebakwete insambu shonse pa mepusho, mayasuko ne fikope fya mu buuku “Leben in Deutschland”. Takuli ukulaya; ishindano lya buteko lyeka e lipendwa."
   areas:
     democracy: "Ukwikala mu demokrase"
     history: "Ilyashi lya kale no mulimo"
@@ -55,24 +54,6 @@
     gesellschaft: "Ulupwa, ubumi bwa cila bushiku no kwikala pamo"
     religion: "Imipepele, inshiku shikalamba ne ntambi"
     landeskunde: "Amepusho ya citungu"
-  pages:
-    privacy:
-      title: "Inkama"
-      heading: "Ifunde lya nkama"
-      intro: "Mu kwipifya: ino app na webusaiti tafisenda ifya muntu, tafilanga ifyakushitisha, kabili tafibomfya imilimo ya kupituluka nangu ukukonka abantu."
-      sections:
-        - heading: "Cinshi cicitika nga mwaisula ibula"
-          body: "Nga mwaisula ibula, icibombelo cenu cilatuma IP adresi, adresi balombele no musango wa browser kuli server. Server ilalemba ifi pa kusanga ifilubo no kubinda ukubomfya bubi. Tafisankanishiwa na fimbi kabili tafipeelwa ku bambi."
-        - heading: "Cookie ne fya pa cibombelo"
-          body: "Cookie ya session iikabilwa ilaibukisha icitungu mwasalile no kuya pa ntanshi kwe shindano lya kweshako, pakuti libombe; ilapwa nga mwaisala browser. Nga mwasala ululimi, cookie ya cibili ilaibukisha ukusala uko umwaka umo. Takuli cookie iimwishiba pa bwenu. Amayasuko yenu aya kupekanya tayasungwa. Pakuti amabula mwamona yasangwe na lintu takuli intaneti, browser ilayasunga mu cache yaiko, iisheala pa cibombelo cenu."
-        - heading: "Takuli bambi"
-          body: "Webusaiti taisenda ifilembo, scripts nangu ifikope ukufuma ku maseva yambi. Takuli ma akaunti, takuli ukwingila, kabili takuli mafomu ya kulembamo ifya pa bwenu."
-        - heading: "Intulo ya mepusho"
-          body: "Amepusho na mayasuko yafuma mu buuku lya mepusho ilya buteko “Leben in Deutschland” ilya Ofesi ikalamba iya bakakuukila na babutukile (BAMF). Uyu mulimo tabaubomfya aba BAMF."
-        - heading: "Insambu shenu"
-          body: "Mulikwata insambu sha kumona, ukuwamya, ukufuta no kucefya imibombele ya fyebo fyenu, no kuilishanya ku bacingilila ifyebo. Apo takuli ifyebo fyenu ifisungwa, ilingi takuli ica kulanga."
-      contact_heading: "Umuntu uwasenda icipe"
-      contact_missing: "Takuli adresi ya kulandilapo iyapekanishiwa pali ici."
   questions:
     home:
       title: "Ukutendeka"

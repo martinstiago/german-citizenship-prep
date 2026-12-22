@@ -36,7 +36,6 @@
     source_code: "Code source (lisanse MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Esaleli ya komimeka oyo eza na lipanda. Ezali na boyokani te na Biro ya federale mpo na bapaya mpe bakimi bitumba (BAMF), mpe BAMF etambwisaka yango te, etali yango te mpe endimi yango te. BAMF nde azali na makoki nyonso ya mituna, biyano mpe bililingi ya mokanda “Leben in Deutschland”. Ndanga ezali te; kaka ekzame ya solo nde etangamaka."
   areas:
     democracy: "Kovivre na demokrasi"
     history: "Lisolo ya kala mpe mokumba"
@@ -55,24 +54,6 @@
     gesellschaft: "Libota, bomoi ya mokolo na mokolo mpe kofanda elongo"
     religion: "Losambo, bafete mpe kulture"
     landeskunde: "Mituna ya etuka"
-  pages:
-    privacy:
-      title: "Sekele ya moto"
-      heading: "Politiki ya kobatela sekele"
-      intro: "Na mokuse: apli mpe site oyo esangisaka te basango ya moto, elakisaka te piblisite mpe esalelaka te misala ya analyse to ya kolandela."
-      sections:
-        - heading: "Likambo nini esalemaka soki ofungoli lokasa"
-          body: "Soki ofungoli lokasa, aparɛyi na yo esengeli kotinda na serveur adresse IP na yango, adresse oyo osengi mpe lolenge ya navigateur. Serveur ekomaka yango na buku ya misala mpo na komona mabunga mpe kopekisa bosaleli mabe. Basangisaka yango te na basango mosusu mpe bapesaka yango te na bato mosusu."
-        - heading: "Ba cookie mpe basango na aparɛyi"
-          body: "Cookie ya session oyo esengeli mpo na teknike ebombaka etuka oyo oponi mpe esika okomi na ekzame ya komimeka, mpo esala malamu; esilaka ntango okangi navigateur. Soki oponi monoko, cookie ya mibale ebombaka maponi wana mbula mobimba. Cookie moko te eyebaka nani yo ozali. Biyano na yo ya komimeka ebombamaka te. Mpo nkasa oyo osili kotala ezala mpe soki Internet ezali te, navigateur ebombaka yango na cache na yango, oyo etikalaka na aparɛyi na yo."
-        - heading: "Bato mosusu te"
-          body: "Site ezwaka te ba police, ba script to bililingi na baserveur mosusu. Ezali te na bakonti, kokota to baformilere oyo osengeli kokoma basango na yo."
-        - heading: "Esika mituna euti"
-          body: "Mituna mpe biyano euti na mokanda ya solo “Leben in Deutschland” ya Biro ya federale mpo na bapaya mpe bakimi bitumba (BAMF). BAMF nde atambwisaka mosala oyo te."
-        - heading: "Makoki na yo"
-          body: "Ozali na makoki ya kotala, kobongisa, kolongola mpe kondima te kosalela basango na yo, mpe kofunda epai ya bakonzi ya kobatela basango. Lokola basango ya moto na yo ebombamaka te, mbala mingi ezalaka na eloko te ya koyebisa."
-      contact_heading: "Moto oyo azali na mokumba"
-      contact_missing: "Adresse ya kosolola na bango epesami te mpo na botye oyo."
   questions:
     home:
       title: "Ebandeli"

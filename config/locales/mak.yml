@@ -36,7 +36,6 @@
     source_code: "Kode sumber (Lisensi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Pakkakasa' latihang mandiri. Tena hubunganna siagang Kantoro' Federal untu' Migrasi siagang Pangungsi (BAMF), siagang tena nakelola, naparessa, iareka naiyoi ri BAMF. BAMF ampunna sikontu hak pakkutaknang, pappiali, siagang gambara' ri katalog “Leben in Deutschland”. Tena jaminang; ujiang resmi mami nirekeng."
   areas:
     democracy: "Attallasa' ri nagara demokrasi"
     history: "Sajara siagang tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kulawarga, katallassang allo-allo, siagang attallasa' siagang-agang"
     religion: "Agama, allo lompo, siagang budaya"
     landeskunde: "Pakkutaknang nagara bageang"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kabijakang privasi"
-      intro: "Singkaminna: anne aplikasia siagang situsia tena nappasse're data pribadi, tena nappaccini' iklan, siagang tena nappake layanan analisis iareka palacakang."
-      sections:
-        - heading: "Apa kajariang punna nubukai halaman"
-          body: "Punna nubukai halaman, pakkakasa'nu musti nakirim alamat IP-na, alamat nipala'a, siagang rupanna browser mange ri server. Server nacatatki ri log operasional untu' nuboya kasalang siagang nutahang pappake salah. Anjo data tena nigabung siagang data maraeng siagang tena nisare mange ri pihak makatallu."
-        - heading: "Cookie siagang data lokal"
-          body: "Cookie sesi parallu sacara teknis naingaki nagara bageang nupilea siagang kamajuanna ujiang latihang kamma-kamma anne, sollanna akkulle ajjama; labbusu'i punna nutongkoki browser. Punna nupile basa, cookie makaruaya naingaki anjo pilianga sattaung. Tena cookie angngasseng kalennu sacara pribadi. Pappialinu ri latihang tena nisimpan. Sollanna halaman le'baka nubuka akkulle nibuka offline, browser napattanangi ri cache-na, ia tuli ri pakkakasa'nu."
-        - heading: "Tena pihak makatallu"
-          body: "Situs tena nammuat font, skrip, iareka gambara' battu ri server maraeng. Tena akun, login, iareka formulir musti nuisi informasi pribadi."
-        - heading: "Sumber pakkutaknang"
-          body: "Pakkutaknang siagang pappiali battui ri katalog pakkutaknang resmi “Leben in Deutschland” battu ri Kantoro' Federal untu' Migrasi siagang Pangungsi (BAMF). Anne layanan tena nakelola ri BAMF."
-        - heading: "Hak-haknu"
-          body: "Niak haknu untu' nupaccini', nubaji'i, nupela', siagang nubatasi pangngolahang datanu, siagang a'ngadu mange ri otoritas palindungang data. Ka tena data passala kalennu nisimpan, biasana tena apa-apa musti nipaumang."
-      contact_heading: "Tau tanggung jawab"
-      contact_missing: "Tena alamat kontak niatoro' untu' anne pamasangang."
   questions:
     home:
       title: "Pakkaramulang"

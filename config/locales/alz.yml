@@ -36,7 +36,6 @@
     source_code: "Code ma giketho (twero mir MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Gin mir ponjiri ma cungo kende. Etie ku kubri ku Ofis mi gavumenti madit mi wotho i ng'om ku juringi (BAMF) ngo, gitiyo kude ngo, ginene ngo dok giyee ngo. BAMF re ma tie ku twero ceke wi apeny, lagam ku cal mi buku “Leben in Deutschland”. Gwoko umbe; peny mi gavumenti kende re ma kwanere."
   areas:
     democracy: "Kwo i demokrasi"
     history: "Lembe ma ukadho ku tic ma cikere timo"
@@ -55,24 +54,6 @@
     gesellschaft: "Juruot, kwo mir nindo ceke ku bedo karacelo"
     religion: "Dini, nindo mir karama ku kite mir kwo"
     landeskunde: "Apeny mi dul ng'om"
-  pages:
-    privacy:
-      title: "Mung"
-      heading: "Cik mi mung"
-      intro: "Ma cek: app man ku websait man gicoko ng'eyo mi dhanu ngo, ginyutho adokere ngo, dok gitiyo ku tic mir neno kadi lubo kor dhanu ngo."
-      sections:
-        - heading: "Ang'o ma timere ka iyabu wi karatas"
-          body: "Ka iyabu wi karatas, nyonyo peri ubiro ooro IP address pere, address ma ipenjo ku kite mi browser bot server. Server ndiko man i buku mir tic mi nwang'o bal ku juko tic ma rac. Girubu ku ng'eyo mange ngo de gimiyo bot ju mange ngo."
-        - heading: "Cookie ku ng'eyo ma i nyonyo"
-          body: "Cookie mir session ma mite poy kum dul ng'om ma iyiero ku kaka idong'o iye i peny mir amoma, kara eti; ethum ka iloro browser. Ka iyiero dhok, cookie mir ario poy kum yiero maeno pi oro acel. Cookie moko ng'eyi calu dhanu ngo. Lagam peri mir ponjiri gigwoko ngo. Kara wi karatas ma ineno ebed ma umbe intanet, browser gwokogi i cache pere, ma dong' i nyonyo peri."
-        - heading: "Ju mange umbe"
-          body: "Websait kwanyo ngo coc, script kadi cal ku i server mange. Akaunt umbe, donjo iye umbe, dok foom ma cikere iket iye ng'eyo peri umbe."
-        - heading: "Kaka apeny oaye iye"
-          body: "Apeny ku lagam oaye ku i buku mir apeny mi gavumenti “Leben in Deutschland” mi Ofis mi gavumenti mi wotho i ng'om ku juringi (BAMF). BAMF re ma tiyo ku tic maeni ngo."
-        - heading: "Twero peri"
-          body: "Itie ku twero mir neno, yiko, kwanyo ku juko tic ku ng'eyo peri, ku mir koko bot dul ma gwoko ng'eyo. Kum gigwoko ng'eyo moro wi in calu dhanu ngo, pol kare gin moro mir nyutho umbe."
-      contact_heading: "Ng'atu ma cungo pire"
-      contact_missing: "Address mir kubri giketho ngo pi keto maeni."
   questions:
     home:
       title: "Acaki"

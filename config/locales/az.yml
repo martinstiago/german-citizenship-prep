@@ -36,7 +36,6 @@
     source_code: "Mənbə kodu (MIT lisenziyası)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Müstəqil məşq aləti. Federal Miqrasiya və Qaçqınlar İdarəsi (BAMF) ilə əlaqəli deyil, onun tərəfindən idarə olunmur, yoxlanılmayıb və təsdiqlənməyib. “Leben in Deutschland” kataloqunun sual, cavab və şəkillərinə bütün hüquqlar BAMF-a məxsusdur. Heç bir zəmanət yoxdur; yalnız rəsmi test nəzərə alınır."
   areas:
     democracy: "Demokratiyada yaşamaq"
     history: "Tarix və məsuliyyət"
@@ -55,24 +54,6 @@
     gesellschaft: "Ailə, gündəlik həyat və birgəyaşayış"
     religion: "Din, bayramlar və mədəniyyət"
     landeskunde: "Federal torpaq sualları"
-  pages:
-    privacy:
-      title: "Məxfilik"
-      heading: "Məxfilik siyasəti"
-      intro: "Qısaca: bu tətbiq və veb-sayt heç bir şəxsi məlumat toplamır, reklam göstərmir və analitika və ya izləmə xidmətlərindən istifadə etmir."
-      sections:
-        - heading: "Səhifə açdıqda nə baş verir"
-          body: "Səhifə açdıqda cihazınız zəruri olaraq IP ünvanını, sorğulanan ünvanı və brauzer növünü serverə göndərir. Server səhvləri tapmaq və sui-istifadənin qarşısını almaq üçün bunu əməliyyat jurnalına yazır. O, başqa məlumatlarla birləşdirilmir və üçüncü tərəflərə ötürülmür."
-        - heading: "Kukilər və lokal məlumatlar"
-          body: "Texniki cəhətdən zəruri sessiya kukisi seçdiyiniz federal torpağı və cari sınaq testinin gedişatını yadda saxlayır ki, test işləsin; brauzeri bağladıqda silinir. Dil seçsəniz, ikinci kuki bu seçimi bir il yadda saxlayır. Heç bir kuki sizi şəxsən tanımır. Məşq cavablarınız saxlanılmır. Baxdığınız səhifələr oflayn da əlçatan olsun deyə brauzer onları öz keşində saxlayır və keş cihazınızda qalır."
-        - heading: "Üçüncü tərəf yoxdur"
-          body: "Sayt başqa serverlərdən şrift, skript və ya şəkil yükləmir. Hesab, giriş və şəxsi məlumat daxil etməli olduğunuz formalar yoxdur."
-        - heading: "Sualların mənbəyi"
-          body: "Suallar və cavablar Federal Miqrasiya və Qaçqınlar İdarəsinin (BAMF) rəsmi “Leben in Deutschland” sual kataloqundan götürülüb. Bu xidmət BAMF tərəfindən idarə olunmur."
-        - heading: "Hüquqlarınız"
-          body: "Məlumatlarınıza baxmaq, onları düzəltmək, silmək və emalını məhdudlaşdırmaq, həmçinin məlumatların qorunması orqanına şikayət etmək hüququnuz var. Şəxs kimi sizin barənizdə heç bir məlumat saxlanılmadığından adətən açıqlanacaq bir şey olmur."
-      contact_heading: "Məsul şəxs"
-      contact_missing: "Bu quraşdırma üçün əlaqə ünvanı təyin edilməyib."
   questions:
     home:
       title: "Başlanğıc"

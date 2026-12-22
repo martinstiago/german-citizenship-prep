@@ -36,7 +36,6 @@
     source_code: "Çeşme kody (MIT ygtyýarnamasy)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Garaşsyz türgenleşik guraly. Ol Migrasiýa we bosgunlar boýunça federal edara (BAMF) bilen bagly däl, ol tarapyndan dolandyrylmaýar, barlanmaýar we tassyklanmaýar. “Leben in Deutschland” katalogyndaky soraglaryň, jogaplaryň we suratlaryň ähli hukuklary BAMF-a degişli. Kepillik berilmeýär; diňe resmi synag hasaba alynýar."
   areas:
     democracy: "Demokratiýada ýaşamak"
     history: "Taryh we jogapkärçilik"
@@ -55,24 +54,6 @@
     gesellschaft: "Maşgala, gündelik durmuş we bilelikde ýaşamak"
     religion: "Din, baýramlar we medeniýet"
     landeskunde: "Federal ýer soraglary"
-  pages:
-    privacy:
-      title: "Gizlinlik"
-      heading: "Gizlinlik syýasaty"
-      intro: "Gysgaça: bu programma we web sahypa şahsy maglumat ýygnamaýar, mahabat görkezmeýär, derňew ýa-da yzarlaýyş hyzmatlaryny ulanmaýar."
-      sections:
-        - heading: "Sahypany açanyňyzda näme bolýar"
-          body: "Sahypany açanyňyzda enjamyňyz IP salgysyny, soralan salgyny we brauzeriň görnüşini serwere hökman iberýär. Serwer säwlikleri tapmak we hyýanatçylygyň öňüni almak üçin muny iş žurnalyna ýazýar. Bu maglumatlar beýleki maglumatlar bilen birleşdirilmeýär we üçünji taraplara berilmeýär."
-        - heading: "Kukiler we ýerli maglumatlar"
-          body: "Tehniki taýdan zerur sessiýa kukisi saýlan federal ýeriňizi we häzirki synag synagynyň barşyny ýatda saklaýar; brauzeri ýapanyňyzda ol pozulýar. Dil saýlasaňyz, ikinji kuki bu saýlawy bir ýyllap ýatda saklaýar. Kukileriň hiç biri sizi şahsy taýdan kesgitlemeýär. Türgenleşik jogaplaryňyz saklanmaýar. Açylan sahypalar internetsiz hem elýeterli bolar ýaly, brauzer olary öz keşinde saklaýar, ol bolsa enjamyňyzda galýar."
-        - heading: "Üçünji taraplar ýok"
-          body: "Sahypa beýleki serwerlerden şrift, skript ýa-da surat ýüklemeýär. Hasap, giriş we şahsy maglumat girizmeli formalar ýok."
-        - heading: "Soraglaryň çeşmesi"
-          body: "Soraglar we jogaplar Migrasiýa we bosgunlar boýunça federal edaranyň (BAMF) resmi “Leben in Deutschland” soraglar katalogyndan alyndy. Bu hyzmaty BAMF dolandyrmaýar."
-        - heading: "Siziň hukuklaryňyz"
-          body: "Maglumatlaryňyzy görmäge, düzetmäge, pozmaga we işlenmegini çäklendirmäge, şeýle hem maglumat goraýyş edarasyna şikaýat etmäge hukugyňyz bar. Şahs hökmünde siz barada maglumat saklanmaýandygy üçin, adatça aýan etmeli zat ýok."
-      contact_heading: "Jogapkär şahs"
-      contact_missing: "Bu gurnama üçin aragatnaşyk salgysy bellenilmedi."
   questions:
     home:
       title: "Başlangyç"

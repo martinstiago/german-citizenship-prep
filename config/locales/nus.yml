@@ -36,7 +36,6 @@
     source_code: "Code (laithɛn MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Duɔ̱ɔ̱r ŋi̱i̱cä mi cuŋ kɛ rɔde. /Ci̱ mat kɛ, /ci̱ lät, /ci̱ guic kiɛ /ci̱ gam ɛ Federal Office for Migration and Refugees (BAMF). BAMF te kɛ cuɔŋ diaal kɛ thiecni, loc kɛnɛ cieec buk “Leben in Deutschland”. Thiɛle tɛ̈ath; tëm in thuɔ̱k kärɔa a kuɛn."
   areas:
     democracy: "Te̱k rɛy democracy"
     history: "Luɔth kɛnɛ lät"
@@ -55,24 +54,6 @@
     gesellschaft: "Ji̱ cieŋ, te̱k cäŋ kɛl kɛl kɛnɛ te̱k kɛɛl"
     religion: "Ŋäth, cäŋ liw kɛnɛ ciaŋ"
     landeskunde: "Thiecni wec federal"
-  pages:
-    privacy:
-      title: "Ŋɛc rɔ"
-      heading: "Ŋut ŋɛc rɔ"
-      intro: "Mi ci̱ŋ: app ɛmɛ kɛnɛ website /ca̱ ruac naath dol, /ca̱ adverti nyuɔth kɛnɛ /ca̱ duɔ̱ɔ̱r gɔri lät."
-      sections:
-        - heading: "Ŋu mi tuɔ̱ɔ̱k ni̱ lip ji̱ pɛ̈k"
-          body: "Ni̱ lip ji̱ pɛ̈k, duɔ̱ɔ̱rdu jäkɛ IP, adɛrɛth mi ca thiec kɛnɛ cak browser server. Server gɔ̱rɛ ɛmɛ kɛ ɣöö bi̱ duer jek kɛnɛ gaŋ lät mi jiääk. /Ca̱ mat kɛ ruac tin ko̱kiɛn kɛnɛ /ca̱ kä naath ti̱ ko̱kiɛn."
-        - heading: "Cookie kɛnɛ ruac rɛy duɔ̱ɔ̱r"
-          body: "Cookie mi go̱o̱rɛ tim bɛ wec federal mi ci̱ ji̱ kuany kɛnɛ wä nhial tëm ŋi̱i̱cä tim, kɛ ɣöö bi̱ lät; bɛ thuk ni̱ gak ji̱ browser. Ni̱ kuany ji̱ thok, cookie in da̱ŋ rɛw bɛ kuany ɛmɛ tim kɛ ruɔ̱n kɛl. Thiɛle cookie mi ŋäc ji̱. Loc ŋi̱i̱cädu /ca̱ kɛ tɛ̈ɛ̈. Kɛ ɣöö bi̱ pɛ̈k ti̱ ci̱ guic jek ni̱ thiɛle intanɛt, browser tɛ̈ɛ̈ kɛ rɛy cache de, mi ciaŋ rɛy duɔ̱ɔ̱rdu."
-        - heading: "Thiɛle naath ti̱ ko̱kiɛn"
-          body: "Website ɛmɛ /ci̱ font, script kiɛ cieec kan ni̱ server ti̱ ko̱kiɛn. Thiɛle account, thiɛle wa̱ rɛy kɛnɛ thiɛle forom ti̱ bi̱ ji̱ ruacdu gɔ̱r thi̱n."
-        - heading: "Guäth bi̱ thiecni thi̱n"
-          body: "Thiecni kɛnɛ loc bɛ buk thiecni mi la “Leben in Deutschland” mi Federal Office for Migration and Refugees (BAMF). Lät ɛmɛ /ci̱ BAMF lät."
-        - heading: "Cuɔŋniku"
-          body: "Te ji̱ kɛ cuɔŋ guic, ŋaac, wuɔc kɛnɛ gaŋ lät ruacdu, kɛnɛ ca̱mdu kä jin gaŋ ruac. Kɛ ɣöö thiɛle ruac kɔ̱n ji̱ mi ca tɛ̈ɛ̈, thiɛle ŋu mi bi̱ nyuɔth."
-      contact_heading: "Ram mi te kɛ lät"
-      contact_missing: "Thiɛle adɛrɛth mat mi ca tɛ̈ɛ̈ kɛ ɛmɛ."
   questions:
     home:
       title: "Tok"

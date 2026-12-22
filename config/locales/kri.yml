@@ -36,7 +36,6 @@
     source_code: "Sɔs kɔd (MIT Laysɛns)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Praktis tul we de stand in yon. I nɔ gɛt natin fɔ du wit di Fɛdɛral Ɔfis fɔ Maigreshɔn ɛn Rɛfyuji (BAMF), ɛn dɛn nɔ de rɔn am, chɛk am ɔ gri fɔ am. BAMF gɛt ɔl di rayt fɔ di kwɛstyɔn, ansa ɛn pikchɔ dɛm na di buk “Leben in Deutschland”. Nɔ garanti; na di ɔfishal tɛst nɔmɔ kin kɔnt."
   areas:
     democracy: "Fɔ liv na dɛmɔkrasi"
     history: "Istri ɛn rispɔnsibiliti"
@@ -55,24 +54,6 @@
     gesellschaft: "Famili, ɛvride layf ɛn fɔ liv togɛda"
     religion: "Rilijɔn, ɔlide ɛn kɔlchɔ"
     landeskunde: "Fɛdɛral stet kwɛstyɔn dɛm"
-  pages:
-    privacy:
-      title: "Praivesi"
-      heading: "Praivesi pɔlisi"
-      intro: "Fɔ tɔk am shɔt: dis ap ɛn wɛbsayt nɔ de gɛda pɔsin infɔmeshɔn, nɔ de sho advatayzmɛnt ɛn nɔ de yuz ɛni savis fɔ chɛk ɔ fala pipul."
-      sections:
-          - heading: "Wetin kin apin we yu opin pej"
-            body: "We yu opin pej, yu divays fɔ sɛn in IP adrɛs, di adrɛs we yu aks fɔ ɛn di kayn brawza to di sava. Di sava kin rayt dɛn tin ya na lɔg fɔ fɛn mistek ɛn stɔp bad yus. Dɛn nɔ de miks am wit ɔda data ɛn dɛn nɔ de gi am to ɔda pipul."
-          - heading: "Kuki ɛn data na yu divays"
-            body: "Wan sɛshɔn kuki we impɔtant fɔ mek di tin wok de mɛmba di fɛdɛral stet we yu pik ɛn aw fa yu dɔn go na di praktis tɛst; i kin dɔn we yu lɔk di brawza. If yu pik langwej, wan sɛkɔn kuki kin mɛmba am fɔ wan ia. Ɛni wan pan di kuki nɔ de no udat yu bi. Dɛn nɔ de kip yu praktis ansa dɛm. So dat di pej dɛm we yu visit go de we intanɛt nɔ de, di brawza de kip dɛm na in yon kash, we de stay na yu divays."
-          - heading: "Nɔ ɔda pati"
-            body: "Di sayt nɔ de lod fɔnt, skript ɔ pikchɔ frɔm ɔda sava. Nɔ akawnt, nɔ sayn-in ɛn nɔ fɔm we yu fɔ put yu yon infɔmeshɔn."
-          - heading: "Usay di kwɛstyɔn dɛm kɔmɔt"
-            body: "Di kwɛstyɔn ɛn ansa dɛm kɔmɔt frɔm di ɔfishal buk “Leben in Deutschland” fɔ di Fɛdɛral Ɔfis fɔ Maigreshɔn ɛn Rɛfyuji (BAMF). Nɔto BAMF de rɔn dis savis."
-          - heading: "Yu rayt dɛm"
-            body: "Yu gɛt rayt fɔ si, kɔrɛkt, dilit ɛn stɔp aw dɛn de yuz yu data, ɛn fɔ kɔmplen to di data protɛkshɔn atɔriti. Bikɔs dɛn nɔ de kip ɛni data bɔt yu as pɔsin, natin nɔ kin de fɔ sho."
-      contact_heading: "Di pɔsin we de bia di lod"
-      contact_missing: "Dɛn nɔ put ɛni kɔntakt adrɛs fɔ dis instɔleshɔn."
   questions:
     home:
       title: "Bigin"

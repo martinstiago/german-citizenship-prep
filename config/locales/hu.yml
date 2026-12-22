@@ -36,7 +36,6 @@
     source_code: "Forráskód (MIT licenc)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Független gyakorlóeszköz. Nem áll kapcsolatban a Szövetségi Migrációs és Menekültügyi Hivatallal (BAMF), azt nem a BAMF üzemelteti, ellenőrzi vagy támogatja. A “Leben in Deutschland” katalógus kérdéseinek, válaszainak és képeinek minden joga a BAMF-ot illeti. Garancia nincs; csak a hivatalos teszt számít."
   areas:
     democracy: "Élet a demokráciában"
     history: "Történelem és felelősség"
@@ -55,24 +54,6 @@
     gesellschaft: "Család, mindennapok és együttélés"
     religion: "Vallás, ünnepek és kultúra"
     landeskunde: "Kérdések a tartományról"
-  pages:
-    privacy:
-      title: "Adatvédelem"
-      heading: "Adatvédelmi tájékoztató"
-      intro: "Röviden: ez az alkalmazás és weboldal nem gyűjt személyes adatokat, nem jelenít meg hirdetéseket, és nem használ elemző vagy követő szolgáltatásokat."
-      sections:
-        - heading: "Mi történik, amikor megnyit egy oldalt"
-          body: "Amikor megnyit egy oldalt, az eszköze szükségszerűen elküldi a szervernek az IP-címét, a kért címet és a böngésző típusát. A szerver ezt üzemeltetési naplóba írja a hibák felderítése és a visszaélések elhárítása érdekében. Az adatokat nem kapcsoljuk össze más adatokkal, és nem adjuk át harmadik félnek."
-        - heading: "Sütik és helyi adatok"
-          body: "Egy technikailag szükséges munkamenet-süti megjegyzi a kiválasztott tartományt és az aktuális próbateszt állását, hogy a teszt működjön; a böngésző bezárásakor lejár. Ha nyelvet választ, egy második süti egy évig megjegyzi a választását. Egyik süti sem azonosítja Önt személy szerint. A gyakorlás során adott válaszait nem tároljuk. Hogy a meglátogatott oldalak offline is elérhetők legyenek, a böngésző a saját gyorsítótárában őrzi őket, amely az eszközén marad."
-        - heading: "Nincsenek harmadik felek"
-          body: "Az oldal nem tölt be betűtípusokat, szkripteket vagy képeket más szerverekről. Nincsenek fiókok, nincs bejelentkezés, és nincsenek űrlapok, amelyeken személyes adatokat kellene megadnia."
-        - heading: "A kérdések forrása"
-          body: "A kérdések és válaszok a Szövetségi Migrációs és Menekültügyi Hivatal (BAMF) “Leben in Deutschland” hivatalos kérdéskatalógusából származnak. Ezt a szolgáltatást nem a BAMF üzemelteti."
-        - heading: "Az Ön jogai"
-          body: "Joga van az adataihoz való hozzáféréshez, azok helyesbítéséhez, törléséhez és kezelésük korlátozásához, valamint panaszt tehet egy adatvédelmi hatóságnál. Mivel Önről mint személyről nem tárolunk adatot, általában nincs mit közölni."
-      contact_heading: "Felelős személy"
-      contact_missing: "Ehhez a telepítéshez nincs megadva kapcsolattartási cím."
   questions:
     home:
       title: "Kezdőlap"

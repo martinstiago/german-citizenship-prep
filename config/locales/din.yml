@@ -36,7 +36,6 @@
     source_code: "Code de luɔi (MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Kë de piööc tɔ̈ ye rot. Acïn mat kek Pan de Mac de Jäl ku Kɔc cï kat (BAMF), ku acie keek muk, acie keek caath, acie keek gam. BAMF amuk yith ebën de thiëc, bɛ̈ɛ̈r ku thurai de athör “Leben in Deutschland”. Acïn gam; them yic de akuma yen aye kuëën."
   areas:
     democracy: "Pïïr në demokrathï yic"
     history: "Käk theer ku luɔi"
@@ -55,24 +54,6 @@
     gesellschaft: "Macthok, pïïr de aköl ku rëër etök"
     religion: "Yam, aköl dït ku ciɛɛŋ"
     landeskunde: "Thiëc de baai thiin"
-  pages:
-    privacy:
-      title: "Käk du"
-      heading: "Löŋ de käk du"
-      intro: "Në wel lik: app kënë ku website acie käk raan kut, acie alän nyuɔɔth, ku acie kë de kuany kɔc cök luɔɔi."
-      sections:
-        - heading: "Kë loi rot të lɛ̈p yïn pɛ̈m"
-          body: "Të lɛ̈p yïn pɛ̈m, mac du atooc IP de, thɔ̈ŋ cï thiëëc ku browser tënë server. Server agät kë kënë bï awoc yök ku gël luɔi rac. Acïï mat kek käk kɔ̈k ku acïï gäm kɔc kɔ̈k."
-        - heading: "Cookie ku käk tɔ̈ në mac yic"
-          body: "Cookie wïc apɛi atak baai thiin cï lɔc ku cath de them de piööc; aye thök të thïïk yïn browser. Na lɛc yïn thok, cookie dɛ̈t atak ye kënë run tök. Acïn tök ŋic yïn. Bɛ̈ɛ̈r du de piööc aciï muk. Bï pɛ̈m cï woi bɛ̈n ke cïn intanet, browser amuk keek në mac du yic."
-        - heading: "Acïn raan dɛ̈t"
-          body: "Website acie font, script wala thura bëëi në server kɔ̈k. Acïn akaun, acïn lɔ thïn, acïn athör bï käk du gɔ̈t thïn."
-        - heading: "Tɛ̈ bɔ̈ thiëc thïn"
-          body: "Thiëc ku bɛ̈ɛ̈r aa bɔ̈ në athör de akuma “Leben in Deutschland” de BAMF. Luɔi kënë acie BAMF yen caath ë ye."
-        - heading: "Yithku"
-          body: "Yïn anɔŋ yith ba käk du woi, cɔk lɔ cït, nyaai, peen luɔi de, ku ba arɛ̈m lɔ tënë akuma tiit käk kɔc. Acïn käk du cï muk, ku acïn kë bï nyuɔɔth."
-      contact_heading: "Raan muk luɔi"
-      contact_missing: "Acïn thɔ̈ŋ de jam cï tääu."
   questions:
     home:
       title: "Cak"

@@ -36,7 +36,6 @@
     source_code: "Kode sumber (lisénsi MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Piranti latihan mandiri. Nénten mapaiketan sareng Kantor Federal Migrasi lan Pengungsi (BAMF), nénten kajalanang, kapariksa utawi kadukung olih ipun. BAMF madué sami hak indik pitaken, pasaur lan gambar katalog “Leben in Deutschland”. Nénten wénten jaminan; wantah tés resmi sané kaétang."
   areas:
     democracy: "Urip ring démokrasi"
     history: "Sajarah lan tanggung jawab"
@@ -55,24 +54,6 @@
     gesellschaft: "Kulawarga, urip sadina-dina lan urip sareng-sareng"
     religion: "Agama, rahina suci lan kabudayan"
     landeskunde: "Pitaken indik negara bagian"
-  pages:
-    privacy:
-      title: "Privasi"
-      heading: "Kebijakan privasi"
-      intro: "Cutetnyane: aplikasi lan situs web puniki nénten ngumpulang data pribadi, nénten ngedengang iklan lan nénten nganggén layanan analisis utawi palacakan."
-      sections:
-        - heading: "Napi sané kalaksanayang ri kala muka kaca"
-          body: "Ri kala muka kaca, piranti ragané janten ngirim alamat IP, alamat sané katunas miwah soroh browser ka server. Server nyurat punika ring log operasional anggén ngrereh kaiwangan lan nolak panyalahgunaan. Nénten kagabungang sareng data tiosan lan nénten kaserahang ring pihak katiga."
-        - heading: "Cookie lan data lokal"
-          body: "Cookie sési sané kabuatang sacara téknis ngélingang negara bagian sané kapilih lan kamajuan tés latihan mangkin, mangda prasida mamargi; ical ri kala browser katutup. Yéning ragané milih basa, cookie kaping kalih ngélingang pilihan punika asasih tengah taun jangkep, awarsa. Nénten wénten cookie sané nyinahang ragané secara pribadi. Pasaur latihan ragané nénten kasimpen. Mangda kaca sané sampun kacingak prasida kabuka luring, browser nyimpen ipun ring cache padéwék, sané tetep ring piranti ragané."
-        - heading: "Nénten wénten pihak katiga"
-          body: "Situs nénten ngamuat font, skrip utawi gambar saking server tiosan. Nénten wénten akun, nénten wénten log in lan nénten wénten formulir sané musti isinin antuk data pribadi."
-        - heading: "Wit pitaken"
-          body: "Pitaken miwah pasaur punika saking katalog pitaken resmi “Leben in Deutschland” duén Kantor Federal Migrasi lan Pengungsi (BAMF). Layanan puniki nénten kajalanang olih BAMF."
-        - heading: "Hak ragané"
-          body: "Ragané madué hak nyingak, nguweh, ngapus lan ngwatesin pangolahan data ragané, miwah ngaturang pasadu ring otoritas panyaga data. Santukan nénten wénten data indik ragané sané kasimpen, biasané nénten wénten sané prasida kaedengang."
-      contact_heading: "Anak sané nanggung jawab"
-      contact_missing: "Durung wénten alamat kontak anggén pamasangan puniki."
   questions:
     home:
       title: "Kawit"

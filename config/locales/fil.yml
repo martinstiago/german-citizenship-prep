@@ -36,7 +36,6 @@
     source_code: "Source code (Lisensyang MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Malayang kasangkapan sa pagsasanay. Hindi ito kaanib, pinatatakbo, sinuri o inendorso ng Pederal na Tanggapan para sa Migrasyon at mga Refugee (BAMF). Hawak ng BAMF ang lahat ng karapatan sa mga tanong, sagot at larawan ng katalogong “Leben in Deutschland”. Walang garantiya; ang opisyal na pagsusulit lamang ang may bisa."
   areas:
     democracy: "Pamumuhay sa demokrasya"
     history: "Kasaysayan at pananagutan"
@@ -55,24 +54,6 @@
     gesellschaft: "Pamilya, araw-araw na buhay at pakikipamuhay"
     religion: "Relihiyon, mga pista at kultura"
     landeskunde: "Mga tanong tungkol sa pederal na estado"
-  pages:
-    privacy:
-      title: "Pagkapribado"
-      heading: "Patakaran sa pagkapribado"
-      intro: "Sa madaling salita: ang app at website na ito ay hindi nangongolekta ng personal na datos, walang ipinapakitang patalastas at hindi gumagamit ng analytics o pagsubaybay."
-      sections:
-        - heading: "Ang nangyayari kapag nagbukas ka ng pahina"
-          body: "Kapag nagbukas ka ng pahina, kailangang ipadala ng iyong device sa server ang IP address nito, ang hinihinging address at ang uri ng browser. Isinusulat ito ng server sa talaan ng operasyon upang makita ang mga error at mapigilan ang pang-aabuso. Hindi ito isinasama sa ibang datos at hindi ibinibigay sa iba."
-        - heading: "Mga cookie at lokal na datos"
-          body: "Isang teknikal na kinakailangang session cookie ang tumatanda sa pinili mong pederal na estado at sa pag-usad ng kasalukuyang pagsasanay na pagsusulit upang gumana ito; natatapos ito kapag isinara mo ang browser. Kung pipili ka ng wika, isa pang cookie ang tatanda sa piniling iyon nang isang taon. Wala sa dalawa ang kumikilala sa iyo nang personal. Hindi iniimbak ang iyong mga sagot sa pagsasanay. Upang magamit offline ang mga nabisitang pahina, itinatago ang mga ito ng browser sa sarili nitong cache na nananatili sa iyong device."
-        - heading: "Walang ikatlong partido"
-          body: "Hindi naglo-load ang site ng mga font, script o larawan mula sa ibang server. Walang account, pag-sign in o mga form na kailangan mong punan ng personal na impormasyon."
-        - heading: "Pinagmulan ng mga tanong"
-          body: "Ang mga tanong at sagot ay mula sa opisyal na katalogong “Leben in Deutschland” ng Pederal na Tanggapan para sa Migrasyon at mga Refugee (BAMF). Hindi ang BAMF ang nagpapatakbo ng serbisyong ito."
-        - heading: "Ang iyong mga karapatan"
-          body: "May karapatan kang ma-access, itama, burahin at limitahan ang pagproseso ng iyong datos, at magreklamo sa awtoridad sa proteksyon ng datos. Dahil walang datos tungkol sa iyo bilang tao ang iniimbak, karaniwang walang maibibigay."
-      contact_heading: "Taong responsable"
-      contact_missing: "Walang itinakdang contact address para sa instalasyong ito."
   questions:
     home:
       title: "Simula"

@@ -36,7 +36,6 @@
     source_code: "Dɔwɔɖoɖoa ƒe kɔda (MIT mɔɖegbalẽ)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Nusɔsrɔ̃ dɔwɔnu si le eɖokui si. Medo ƒome kple Dukɔa ƒe Ʋuʋu Yi Dukɔ Bubu me kple Sitsoƒedilawo ƒe Dɔwɔƒe (BAMF) o, eye menye woawoe le edzi kpɔm, lée kpɔ alo da asi ɖe edzi o. BAMF tɔe nye gome ɖesiaɖe le “Leben in Deutschland” ƒe biabiawo, ŋuɖoɖowo kple nɔnɔmetatawo ŋu. Kakaɖedzi aɖeke meli o; dodokpɔ ŋutɔ koe nye nyateƒe."
   areas:
     democracy: "Agbenɔnɔ le demokrasi me"
     history: "Ŋutinya kple agbanɔamedzi"
@@ -55,24 +54,6 @@
     gesellschaft: "Ƒome, gbesiagbegbe kple nɔviwɔwɔ"
     religion: "Subɔsubɔ, ŋkekenyuiwo kple dekɔnu"
     landeskunde: "Nutome gã ŋuti biabiawo"
-  pages:
-    privacy:
-      title: "Ame ŋutɔ ƒe nyawo"
-      heading: "Ame ŋutɔ ƒe nyawo ŋuti ɖoɖo"
-      intro: "Le kpuie me: app kple nyatakakadzraɖoƒe sia meƒoa ame ŋutɔ ƒe nyatakaka aɖeke nu ƒu o, meɖea boblododo fiana o, eye mezãa numekuku alo amedzodzodɔwɔnu aɖeke o."
-      sections:
-        - heading: "Nu si dzɔna ne èʋu axa aɖe"
-          body: "Ne èʋu axa aɖe la, wò mɔ̃a ɖoa eƒe IP adrɛs, adrɛs si nèbia kple browser ƒomevi ɖe server la. Server la ŋlɔa esiawo da ɖi be wòake ɖe vodadawo ŋu eye wòaxe mɔ ɖe ezazã gbegblẽ nu. Womewɔa wo ɖeka kple nyatakaka bubuwo o eye womenaa wo ame bubuwo o."
-        - heading: "Cookie kple nyatakaka siwo le mɔ̃a dzi"
-          body: "Cookie si hiã vevie ɖoa ŋku nutome gã si nètia kple afi si nède le dodokpɔ tsɔsrɔ̃nu me dzi; enu vɔna ne ètu browser la. Ne ètia gbe aɖe la, cookie evelia ɖoa ŋku edzi ƒe ɖeka. Wo dometɔ aɖeke medzea si wò ŋutɔ o. Womedzraa wò nusɔsrɔ̃ ŋuɖoɖowo ɖo o. Be nàte ŋu akpɔ axa siwo nèkpɔ internet manɔmee la, browser la dzraa wo ɖo ɖe wò mɔ̃a dzi."
-        - heading: "Ame bubu aɖeke meli o"
-          body: "Nyatakakadzraɖoƒea mexɔa ŋɔŋlɔdzesiwo, script alo nɔnɔmetatawo tso server bubuwo dzi o. Akɔnta, gegeɖeme alo agbalẽ si me nàŋlɔ wò ŋutɔ nyawo ɖo aɖeke meli o."
-        - heading: "Afi si biabiawo tso"
-          body: "Biabiawo kple ŋuɖoɖoawo tso BAMF ƒe agbalẽ tɔxɛ “Leben in Deutschland” me. Menye BAMF ye le dɔ sia wɔm o."
-        - heading: "Wò gomekpɔkpɔwo"
-          body: "Mɔ li na wò be nàkpɔ wò nyatakakawo, aɖɔ wo ɖo, atutu wo, aɖo seɖoƒe na wo zazã, eye nàtsɔ nya ɖe dziɖuɖu si kpɔa nyatakakawo ta la gbɔ. Esi womedzraa nyatakaka aɖeke ɖo tso ŋuwò o ta la, zi geɖe naneke meli woagblɔ o."
-      contact_heading: "Ame si tsɔ agbaa"
-      contact_missing: "Womeɖo kadodo adrɛs aɖeke na ɖoɖo sia o."
   questions:
     home:
       title: "Gɔmedzedze"

@@ -36,7 +36,6 @@
     source_code: "Code source (licence MIT)"
     source_url: "https://github.com/martinstiago/german-citizenship-prep"
     copyright_html: "© 2026 %{author} · %{source}"
-    disclaimer: "Jumtukaayu tàggatu bu moom boppam. Amul lu mu bokk ak Office fédéral bu migration ak réfugiés (BAMF), du ñoom ñoo ko yor, xool ko wala nangu ko. BAMF moo moom yelleefi laaj yi, tontu yi ak nataal yi ci catalogue “Leben in Deutschland”. Amul garantie; examen ofisel rekk a am solo."
   areas:
     democracy: "Dund ci demokaraasi"
     history: "Taarix ak wareef"
@@ -55,24 +54,6 @@
     gesellschaft: "Njaboot, dundu bés bu nekk ak dundandoo"
     religion: "Diine, bési fête ak aada"
     landeskunde: "Laaji diiwaan bi"
-  pages:
-    privacy:
-      title: "Sutura"
-      heading: "Politigu sutura"
-      intro: "Ci gàtt: aplikaasioŋ bii ak site bii duñu dajale done nit, duñu wone publicité te duñu jëfandikoo jumtukaayi analyse wala topp nit."
-      sections:
-        - heading: "Lan mooy xew soo ubbee ab xët"
-          body: "Soo ubbee ab xët, sa appareil dafay yónnee serveur bi sa adresse IP, adresse bi nga laaj ak xeetu navigateur bi. Serveur bi dafa koy bind ci téere liggéey ngir gis njuumte yi te fàggu ci jëfandikoo bu bon. Duñu ko boole ak yeneen done te duñu ko jox keneen."
-        - heading: "Cookie yi ak done yi ci sa appareil"
-          body: "Am cookie session bu jar ngir mu dox dafay fàttaliku diiwaan bi nga tànn ak fi nga tollu ci examen blanc bi; dafay jeex soo tëjee navigateur bi. Soo tànnee làkk, beneen cookie dafay denc sa tànneef at mu lëmm. Benn ci ñoom du la xàmmee yaw ci sa bopp. Sa tontu yu tàggatu duñu leen denc. Ngir xët yi nga xool mën a dox su amul internet, navigateur bi dafa leen di denc ci cache boppam, mu des ci sa appareil."
-        - heading: "Amul ñeneen"
-          body: "Site bi du yeb police, script wala nataal yu jóge ci yeneen serveur. Amul compte, amul connexion, amul formulaire boo wara dugal say mbir."
-        - heading: "Fi laaj yi jóge"
-          body: "Laaj yi ak tontu yi ci catalogue ofisel “Leben in Deutschland” bu Office fédéral bu migration ak réfugiés (BAMF) lañu jóge. Du BAMF moo yor sarwiis bii."
-        - heading: "Say yelleef"
-          body: "Am nga sañ-sañu gis, jubbanti, far ak wàññi jëfandikoo say done, ak ñaxtu ci kilifag aar done yi. Ndegam duñu denc done ci yaw, amul dara lu ñu la mëna wax."
-      contact_heading: "Ki ko yor"
-      contact_missing: "Amul adresse jokkoo bu ñu defal installation bii."
   questions:
     home:
       title: "Tàmbali"
