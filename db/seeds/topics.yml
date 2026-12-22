@@ -1,4 +1,4 @@
-# Subject tags for the question catalogue. BAMF publishes no per-question topics, so the
+# Subject tags for the question catalog. BAMF publishes no per-question topics, so the
 # assignments in question_topics.csv are our own grouping. Areas follow BAMF's three
 # headings for the general questions; state questions all belong to "Landeskunde".
 - slug: grundrechte
