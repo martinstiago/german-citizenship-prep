@@ -2,7 +2,7 @@
 // tooling only (none of it ships in the APK). Drop a line once the plugin itself asks for a patched version.
 buildscript {
     dependencies {
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
         // Reads the tab titles from the Rails translations (see app/build.gradle.kts).
         classpath("org.yaml:snakeyaml:2.7")
         constraints {
